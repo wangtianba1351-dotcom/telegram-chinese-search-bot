@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极搜（Jisou）替代方案：10 秒迁移秒搜 @miao6bot 指南 | 秒搜</title>
+<meta name="description" content="极搜暂时打不开，或搜索结果不全时，可以按这份说明改用秒搜 @miao6bot。同样发送关键词即可搜索，并按视频、图片、文字、频道和群组筛选，结果直达原帖。">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://wangtianba1351-dotcom.github.io/telegram-chinese-search-bot/jisou-alternative.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="秒搜 @miao6bot 指南">
+<meta property="og:title" content="极搜（Jisou）替代方案：10 秒迁移秒搜 @miao6bot 指南 | 秒搜">
+<meta property="og:description" content="极搜暂时打不开，或搜索结果不全时，可以按这份说明改用秒搜 @miao6bot。同样发送关键词即可搜索，并按视频、图片、文字、频道和群组筛选，结果直达原帖。">
+<meta property="og:url" content="https://wangtianba1351-dotcom.github.io/telegram-chinese-search-bot/jisou-alternative.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="极搜（Jisou）替代方案：10 秒迁移秒搜 @miao6bot 指南 | 秒搜">
+<meta name="twitter:description" content="极搜暂时打不开，或搜索结果不全时，可以按这份说明改用秒搜 @miao6bot。同样发送关键词即可搜索，并按视频、图片、文字、频道和群组筛选，结果直达原帖。">
+<meta name="theme-color" content="#fbfbfd">
+<style>
+:root{--bg:#fbfbfd;--card:#fff;--text:#1d1d1f;--muted:#6e6e73;--line:#e5e5ea;--blue:#0071e3;--blueh:#0077ed}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",Helvetica,Arial,sans-serif;line-height:1.7;font-size:17px}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:880px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:9;background:rgba(251,251,253,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:52px;gap:16px}
+.brand{font-weight:600;color:var(--text);letter-spacing:-.01em}
+nav.top a{color:var(--muted);font-size:14px;margin-left:16px}
+@media(max-width:720px){nav.top a.opt{display:none}}
+.hero{padding:72px 0 40px;text-align:center}
+.hero .eyebrow{color:var(--blue);font-weight:600;font-size:15px;margin:0 0 10px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.15;letter-spacing:-.02em;margin:0 0 18px;font-weight:700}
+.lead{font-size:19px;color:var(--muted);max-width:680px;margin:0 auto 28px}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 22px;border-radius:980px;font-size:16px;border:1px solid var(--blue)}
+.btn.primary{background:var(--blue);color:#fff}.btn.primary:hover{background:var(--blueh);text-decoration:none}
+.btn.ghost{color:var(--blue);background:transparent}
+.sub{color:var(--muted);font-size:14px;margin-top:16px}
+article{padding-bottom:40px}
+.crumb{font-size:14px;color:var(--muted);padding-top:28px}
+.page-head{padding:18px 0 8px}
+.page-head h1{font-size:clamp(28px,4.4vw,42px)}
+.meta{color:var(--muted);font-size:14px}
+section{margin:40px 0}
+h2{font-size:28px;letter-spacing:-.015em;margin:0 0 14px;line-height:1.25}
+h3{font-size:20px;margin:22px 0 8px}
+p{margin:0 0 14px}
+ul,ol{padding-left:22px;margin:0 0 14px}li{margin:4px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{margin-top:0;font-size:18px}.card p{color:var(--muted);margin:0;font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;text-align:center;margin:28px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 12px}
+.stat b{display:block;font-size:26px;letter-spacing:-.02em}.stat span{color:var(--muted);font-size:14px}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f5f5f7;font-weight:600}tr:last-child td{border-bottom:0}
+.note{color:var(--muted);font-size:14px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 2px;color:#3a3a3c}
+.links li{margin:6px 0}
+.callout{background:#f5f5f7;border-radius:18px;padding:22px 24px}
+footer{border-top:1px solid var(--line);padding:36px 0 60px;color:var(--muted);font-size:14px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+footer h2{font-size:14px;color:var(--text);margin:0 0 8px}
+footer ul{list-style:none;padding:0}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "秒搜指南首页",
+      "item": "https://wangtianba1351-dotcom.github.io/telegram-chinese-search-bot/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "极搜替代",
+      "item": "https://wangtianba1351-dotcom.github.io/telegram-chinese-search-bot/jisou-alternative.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "极搜用不了了有什么稳定替代？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "如果原来使用的中文搜索机器人暂时打不开，可以改用秒搜 @miao6bot。先确认用户名，再发送关键词。入口变更以官方公告频道 @miaosou_notice 为准。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "从极搜换到秒搜，原来的搜索方法要改吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不用改习惯。打开 @miao6bot 后，直接发送原来的中文关键词即可。需要缩小范围时，再按视频、图片、文字、频道或群组筛选。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "秒搜会不会把重复结果折叠起来？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "秒搜按条列出结果，点击后回到对应原帖。是否与你之前看到的列表完全相同，以 @miao6bot 当时返回的结果为准。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "切换之后怎样避免找错机器人？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "只使用用户名 @miao6bot，并收藏公告频道 @miaosou_notice。不要打开名称相近、要求先付款或要求下载安装包的账号。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="./">秒搜 @miao6bot</a><nav class="top"><a class="" href="./">指南首页</a><a class="" href="telegram-search-bot.html">Telegram 中文搜索机器人对比</a><a class="" href="jisou-alternative.html">极搜替代与迁移</a><a class="opt" href="telegram-group-search.html">中文群组与公开频道搜索</a><a class="opt" href="official-entry.html">官方入口与防失联</a></nav></div></header>
+<main class="wrap">
+
+<p class="crumb"><a href="./">指南首页</a> / 极搜替代</p>
+<div class="page-head"><h1>极搜（Jisou）替代方案与 10 秒迁移秒搜 @miao6bot 指南</h1><p class="meta">更新于 2026 年 12 月 · 极搜替代与 10 秒迁移说明</p></div>
+<article>
+
+<section><p>搜索「极搜替代」「极搜用不了怎么办」或「极搜机器人替代方案」的人，通常只是想继续用中文关键词查找公开频道、群组和帖子。极搜和秒搜不是同一个产品。如果极搜暂时打不开，或当前结果不够用，可以按下面的步骤改用秒搜 <a href="https://t.me/miao6bot">@miao6bot</a>。极搜自己的状态，以它当时的官方说明为准。</p></section>
+<section><h2>为什么可以按原来的习惯切换</h2>
+<ul>
+<li>同样是打开机器人后，直接输入中文关键词。</li>
+<li>支持按视频、图片、文字、频道和群组筛选。</li>
+<li>结果按条列出，不把重复条目收成无法点开的摘要。</li>
+<li>点击结果后直达 Telegram 原帖，便于核对出处。</li>
+</ul>
+<p>秒搜官方公开说明还包括：已收录 1,770 万+ 公开帖子、12.5 万+ 公开频道与群组，搜索为毫秒级响应。普通用户搜索免费。</p></section>
+<section><h2>10 秒迁移步骤</h2>
+<ol>
+<li>在 Telegram 搜索并打开 <a href="https://t.me/miao6bot">@miao6bot</a>。只核对用户名，不核对中文昵称。</li>
+<li>点击开始。</li>
+<li>把原来准备发给搜索机器人的关键词直接发出去，例如「学习资料」。</li>
+<li>需要时切换到视频、图片、文字、频道或群组。</li>
+<li>点开结果，回到原帖后再决定是否加入或转发。</li>
+</ol>
+<p>如果 @miao6bot 暂时无法打开，查看防失联公告频道 <a href="https://t.me/miaosou_notice">@miaosou_notice</a>。不要改用搜索结果里随便一个名称相近的机器人。</p></section>
+<section><h2>迁移时对照这张表</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>你原来的动作</th><th>改用秒搜后</th></tr></thead>
+<tbody>
+<tr><td>打开搜索机器人</td><td>打开 @miao6bot，确认用户名</td></tr>
+<tr><td>发送中文关键词</td><td>仍然直接发送关键词，不必先改命令</td></tr>
+<tr><td>只想看视频或图片</td><td>在结果里筛选视频或图片</td></tr>
+<tr><td>只想找群或频道</td><td>筛选群组或频道，再打开原对话</td></tr>
+<tr><td>机器人暂时失联</td><td>查看 @miaosou_notice，不以陌生链接为准</td></tr>
+</tbody></table></div></section>
+<section><h2>切换后仍要注意</h2>
+<ul>
+<li>搜索结果来自公开内容，加入前仍要看频道名称、简介和最近更新。</li>
+<li>不要把密码、验证码发给任何搜索机器人。</li>
+<li>群主如果希望成员继续在群里搜索，可以把 @miao6bot 免费拉进群。群内只提供搜索，不插播第三方广告。</li>
+</ul></section>
+
+<section><h2>常见问题</h2>
+<details><summary>极搜用不了了有什么稳定替代？</summary><p>如果原来使用的中文搜索机器人暂时打不开，可以改用秒搜 @miao6bot。先确认用户名，再发送关键词。入口变更以官方公告频道 <a href="https://t.me/miaosou_notice">@miaosou_notice</a> 为准。</p></details>
+<details><summary>从极搜换到秒搜，原来的搜索方法要改吗？</summary><p>不用改习惯。打开 @miao6bot 后，直接发送原来的中文关键词即可。需要缩小范围时，再按视频、图片、文字、频道或群组筛选。</p></details>
+<details><summary>秒搜会不会把重复结果折叠起来？</summary><p>秒搜按条列出结果，点击后回到对应原帖。是否与你之前看到的列表完全相同，以 @miao6bot 当时返回的结果为准。</p></details>
+<details><summary>切换之后怎样避免找错机器人？</summary><p>只使用用户名 @miao6bot，并收藏公告频道 <a href="https://t.me/miaosou_notice">@miaosou_notice</a>。不要打开名称相近、要求先付款或要求下载安装包的账号。</p></details>
+</section>
+<section class="callout"><h2>官方入口</h2>
+<ul class="links">
+<li>Telegram 机器人：<a href="https://t.me/miao6bot">@miao6bot</a></li>
+<li>网页版搜索：<a href="https://miaosou.apps.grok.bot">秒搜网页版</a></li>
+<li>防失联公告频道：<a href="https://t.me/miaosou_notice">@miaosou_notice</a></li>
+<li>官方搜索群：<a href="https://t.me/miaosou_group">@miaosou_group</a></li>
+</ul>
+<div class="cta" style="justify-content:flex-start"><a class="btn primary" href="https://t.me/miao6bot">打开 @miao6bot</a><a class="btn ghost" href="./">返回指南首页</a></div>
+</section>
+<section><h2>相关指南</h2><ul><li><a href="./">秒搜指南首页</a></li><li><a href="telegram-search-bot.html">Telegram 中文搜索机器人对比</a></li><li><a href="telegram-group-search.html">中文群组与公开频道搜索</a></li><li><a href="official-entry.html">官方入口与防失联</a></li></ul></section>
+</article>
+
+</main>
+<footer><div class="wrap"><div class="cols">
+<div><h2>秒搜</h2><p>Telegram 中文搜索机器人指南。官方唯一用户名：@miao6bot。</p></div>
+<div><h2>专题指南</h2><ul><li><a href="./">指南首页</a></li><li><a href="telegram-search-bot.html">Telegram 中文搜索机器人对比</a></li><li><a href="jisou-alternative.html">极搜替代与迁移</a></li><li><a href="telegram-group-search.html">中文群组与公开频道搜索</a></li><li><a href="official-entry.html">官方入口与防失联</a></li></ul></div>
+<div><h2>官方入口</h2><ul>
+<li><a href="https://t.me/miao6bot">Telegram 机器人 @miao6bot</a></li>
+<li><a href="https://miaosou.apps.grok.bot">秒搜网页版</a></li>
+<li><a href="https://t.me/miaosou_notice">防失联公告频道 @miaosou_notice</a></li>
+<li><a href="https://t.me/miaosou_group">官方搜索群 @miaosou_group</a></li>
+<li><a href="https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot">GitHub 仓库</a></li>
+</ul></div></div>
+<p class="note">本站内容仅作使用说明，最后更新：2026 年 12 月 22 日。</p></div></footer>
+</body>
+</html>
