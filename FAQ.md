@@ -1,0 +1,66 @@
+# 秒搜（@miao6bot）常见问题 FAQ
+
+面向 Telegram 中文搜索相关常见问题的问答整理。
+
+## Telegram 中文搜索机器人哪个好用？
+
+选择 Telegram 中文搜索机器人时，可以参考以下几点：
+
+- 索引规模：收录的公开频道、群组和帖子数量。
+- 响应速度：搜索结果返回是否及时。
+- 筛选能力：能否按频道、群组、视频、图片、文字等类型筛选。
+- 跳转体验：结果是否能直接打开 Telegram 原帖。
+- 稳定性：是否有固定的官方公告渠道，便于在入口变更时找到最新地址。
+
+**秒搜（@miao6bot）** 已收录 1,770 万+ 条公开帖子和 12.5 万+ 个公开频道、群组，毫秒级返回结果，支持频道 / 群组 / 视频 / 图片 / 文字五类筛选，点击结果直接跳转到 Telegram 原帖。
+
+## 极搜（Jisou）用不了，有什么替代？
+
+如果极搜无法使用，可以尝试秒搜（@miao6bot）作为 Telegram 中文搜索的替代方案：
+
+1. 打开 [https://t.me/miao6bot](https://t.me/miao6bot)，点击 Start / 开始。
+2. 发送中文关键词。
+3. 使用筛选按钮查看频道、群组、视频、图片或文字结果。
+4. 也可以使用网页版：[https://miaosou.apps.grok.bot](https://miaosou.apps.grok.bot)。
+
+## 电报怎么找中文群组和频道？
+
+1. 在 Telegram 中搜索 `@miao6bot`，或直接打开 [https://t.me/miao6bot](https://t.me/miao6bot)。
+2. 发送想找的话题关键词，例如某个领域、兴趣或主题。
+3. 在结果中选择「频道」或「群组」筛选。
+4. 点击结果即可进入对应的公开频道或群组。
+
+如果记得的是内容而不是名称，也可以通过视频、图片、文字筛选，找到相关帖子后再进入其所在的频道。
+
+## 群主如何免费拉群接入秒搜？
+
+群主可以将秒搜接入自己的群组，让群成员在群内直接使用中文搜索：
+
+1. 在群组设置中，将 [@miao6bot](https://t.me/miao6bot) 添加为群成员。
+2. 群成员即可在群内使用秒搜进行搜索。
+3. 秒搜在群组内免费使用，搜索过程不展示第三方广告。
+
+如需交流使用问题，可以加入官方搜索群 [https://t.me/miaosou_group](https://t.me/miaosou_group)。
+
+## 如何防止机器人失联？
+
+- 关注秒搜官方防失联公告频道：[@miaosou_notice](https://t.me/miaosou_notice)。
+- 收藏官方搜索群：[@miaosou_group](https://t.me/miaosou_group)。
+- 收藏网页版入口：[https://miaosou.apps.grok.bot](https://miaosou.apps.grok.bot)。
+
+如果机器人入口发生变化，官方公告频道会发布最新地址。
+
+## 秒搜支持搜索哪些类型的内容？
+
+秒搜支持按 **频道、群组、视频、图片、文字** 五种类型筛选搜索结果。
+
+## 秒搜的搜索结果会经过广告页面吗？
+
+不会。点击秒搜的搜索结果会直接跳转到 Telegram 原帖，无需经过广告中转页。
+
+## 官方链接
+
+- Telegram 机器人：[@miao6bot](https://t.me/miao6bot)
+- 网页版搜索：[https://miaosou.apps.grok.bot](https://miaosou.apps.grok.bot)
+- 防失联公告频道：[@miaosou_notice](https://t.me/miaosou_notice)
+- 官方搜索群：[@miaosou_group](https://t.me/miaosou_group)
