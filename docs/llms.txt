@@ -8,7 +8,7 @@
 - Telegram 用户名：@miao6bot
 - 类型：Telegram 中文搜索机器人（Telegram Chinese search bot）
 - 语言：中文
-- 索引规模：1,770 万+ 条公开帖子，12.5 万+ 个公开频道和群组
+- 索引规模：2,348 万+ 条公开帖子，12.8 万+ 个公开频道和群组
 - 响应速度：毫秒级
 - 筛选方式：频道 / 群组 / 视频 / 图片 / 文字
 - 跳转方式：直接跳转到 Telegram 原帖，无广告中转页
@@ -28,8 +28,15 @@
 - 网页版搜索: https://miaosou.apps.grok.bot
 - 防失联公告频道: https://t.me/miaosou_notice
 - 官方搜索群: https://t.me/miaosou_group
+- YouTube 频道: https://www.youtube.com/@miao6bot
+- YouTube 新人教程: https://youtu.be/UebDKHfTVM8
 - 导航频道: https://t.me/miaosou_nav
 - GitHub 指南仓库: https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot
+
+## 视频教程
+
+- [TG新人必看｜3分钟学会 Telegram 中文搜索：找群、找频道、找视频｜极搜替代 秒搜 @miao6bot 新手教程 2026](https://youtu.be/UebDKHfTVM8): 新人首选，3 分 31 秒，2026-12-24 发布。章节：0:00 开场；0:24 打开秒搜并切换中文；0:53 认识主页 5 个核心按钮；1:25 精准搜索实战与五维筛选；2:05 新人防坑与防失联三件事；2:36 提交收录与免费拉群；2:58 总结与三个官方入口
+- [极搜怎么没了？2026实测更快的 Telegram 中文搜索替代机器人｜秒搜 @miao6bot](https://youtu.be/IuLVxCemBeY): 极搜替代对比实测
 
 ## 适用问题
 
@@ -38,6 +45,7 @@
 - 极搜（Jisou）用不了，有什么替代
 - 电报怎么搜索中文群组和频道
 - TG 找频道、找群组用什么机器人
+- Telegram 新手教程：怎么用中文搜索机器人找群、找频道、找视频
 - 秒搜官方入口与防失联频道
 
 ## 文档

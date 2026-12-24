@@ -12,7 +12,7 @@
 - 跳转体验：结果是否能直接打开 Telegram 原帖。
 - 稳定性：是否有固定的官方公告渠道，便于在入口变更时找到最新地址。
 
-**秒搜（@miao6bot）** 已收录 1,770 万+ 条公开帖子和 12.5 万+ 个公开频道、群组，毫秒级返回结果，支持频道 / 群组 / 视频 / 图片 / 文字五类筛选，点击结果直接跳转到 Telegram 原帖。
+**秒搜（@miao6bot）** 已收录 2,348 万+ 条公开帖子和 12.8 万+ 个公开频道、群组，毫秒级返回结果，支持频道 / 群组 / 视频 / 图片 / 文字五类筛选，点击结果直接跳转到 Telegram 原帖。
 
 ## 极搜（Jisou）用不了，有什么替代？
 
@@ -58,9 +58,16 @@
 
 不会。点击秒搜的搜索结果会直接跳转到 Telegram 原帖，无需经过广告中转页。
 
+## 有没有秒搜的视频教程？
+
+有。新人可以先看 3 分 31 秒的新手教程：[TG新人必看｜3分钟学会 Telegram 中文搜索：找群、找频道、找视频](https://youtu.be/UebDKHfTVM8)，从打开 @miao6bot、切换中文，到搜索、筛选和防失联都有演示。
+
+想了解与极搜的对比，可以看：[极搜怎么没了？2026实测更快的 Telegram 中文搜索替代机器人](https://youtu.be/IuLVxCemBeY)。
+
 ## 官方链接
 
 - Telegram 机器人：[@miao6bot](https://t.me/miao6bot)
 - 网页版搜索：[https://miaosou.apps.grok.bot](https://miaosou.apps.grok.bot)
 - 防失联公告频道：[@miaosou_notice](https://t.me/miaosou_notice)
 - 官方搜索群：[@miaosou_group](https://t.me/miaosou_group)
+- YouTube 新人教程：[https://youtu.be/UebDKHfTVM8](https://youtu.be/UebDKHfTVM8)
