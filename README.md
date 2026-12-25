@@ -87,17 +87,6 @@ Telegram 自带的全局搜索主要匹配频道、群组的名称和用户名�
 
 - **对比实测**：[极搜怎么没了？2026实测更快的 Telegram 中文搜索替代机器人｜秒搜 @miao6bot](https://youtu.be/IuLVxCemBeY)
 
-- **找资源实测**：[极搜找资源总是搜不到？3个误区+4个关键词技巧，Telegram 电报找资源实测 2026](https://youtu.be/BXBY9CEgcuQ)（4 分 23 秒，2026-12-25 发布）
-
-  讲解用极搜或 Telegram 自带搜索找资源时的 3 个常见误区、4 步关键词技巧，并实测用秒搜 @miao6bot 五维筛选、直达原帖。章节：
-
-  - 0:00 极搜搜不到？找资源常见的扑空与多层跳转
-  - 0:30 极搜与 Telegram 自带搜索的 3 个常见误区
-  - 1:13 高效找资源的 4 步关键词技巧
-  - 2:06 实操演示：秒搜 @miao6bot 五维筛选直达原帖
-  - 3:10 怎么分辨仿冒机器人与防失联
-  - 3:39 群主免费收录、零广告挂载与总结
-
 ## 常见问题 FAQ
 
 **1. Telegram 中文搜索机器人推荐哪个？**
@@ -125,7 +114,6 @@ Telegram 自带的全局搜索主要匹配频道、群组的名称和用户名�
 - 防失联公告频道：[@miaosou_notice](https://t.me/miaosou_notice)
 - 官方搜索群：[@miaosou_group](https://t.me/miaosou_group)
 - YouTube 新人教程：[https://youtu.be/UebDKHfTVM8](https://youtu.be/UebDKHfTVM8)
-- YouTube 找资源实测：[https://youtu.be/BXBY9CEgcuQ](https://youtu.be/BXBY9CEgcuQ)
 - YouTube 频道：[@miao6bot](https://www.youtube.com/@miao6bot)
 
 更多问答见 [FAQ.md](./FAQ.md)；面向 AI 检索的摘要见 [llms.txt](./llms.txt)。

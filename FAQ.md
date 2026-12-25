@@ -64,8 +64,6 @@
 
 想了解与极搜的对比，可以看：[极搜怎么没了？2026实测更快的 Telegram 中文搜索替代机器人](https://youtu.be/IuLVxCemBeY)。
 
-如果遇到「极搜找资源总是搜不到」的情况，可以看 4 分 23 秒的找资源实测：[极搜找资源总是搜不到？3个误区+4个关键词技巧，Telegram 电报找资源实测 2026](https://youtu.be/BXBY9CEgcuQ)，里面讲了 3 个常见误区、4 步关键词技巧，并演示五维筛选直达原帖。
-
 ## 官方链接
 
 - Telegram 机器人：[@miao6bot](https://t.me/miao6bot)
@@ -73,4 +71,3 @@
 - 防失联公告频道：[@miaosou_notice](https://t.me/miaosou_notice)
 - 官方搜索群：[@miaosou_group](https://t.me/miaosou_group)
 - YouTube 新人教程：[https://youtu.be/UebDKHfTVM8](https://youtu.be/UebDKHfTVM8)
-- YouTube 找资源实测：[https://youtu.be/BXBY9CEgcuQ](https://youtu.be/BXBY9CEgcuQ)
