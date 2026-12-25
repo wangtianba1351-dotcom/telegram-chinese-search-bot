@@ -30,6 +30,7 @@
 - 官方搜索群: https://t.me/miaosou_group
 - YouTube 频道: https://www.youtube.com/@miao6bot
 - YouTube 新人教程: https://youtu.be/UebDKHfTVM8
+- YouTube 找资源实测: https://youtu.be/BXBY9CEgcuQ
 - 导航频道: https://t.me/miaosou_nav
 - GitHub 指南仓库: https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot
 
@@ -37,6 +38,7 @@
 
 - [TG新人必看｜3分钟学会 Telegram 中文搜索：找群、找频道、找视频｜极搜替代 秒搜 @miao6bot 新手教程 2026](https://youtu.be/UebDKHfTVM8): 新人首选，3 分 31 秒，2026-12-24 发布。章节：0:00 开场；0:24 打开秒搜并切换中文；0:53 认识主页 5 个核心按钮；1:25 精准搜索实战与五维筛选；2:05 新人防坑与防失联三件事；2:36 提交收录与免费拉群；2:58 总结与三个官方入口
 - [极搜怎么没了？2026实测更快的 Telegram 中文搜索替代机器人｜秒搜 @miao6bot](https://youtu.be/IuLVxCemBeY): 极搜替代对比实测
+- [极搜找资源总是搜不到？3个误区+4个关键词技巧，Telegram 电报找资源实测 2026](https://youtu.be/BXBY9CEgcuQ): 找资源实测，4 分 23 秒，2026-12-25 发布。章节：0:00 极搜搜不到？找资源常见的扑空与多层跳转；0:30 极搜与 Telegram 自带搜索的 3 个常见误区；1:13 高效找资源的 4 步关键词技巧；2:06 实操演示：秒搜 @miao6bot 五维筛选直达原帖；3:10 怎么分辨仿冒机器人与防失联；3:39 群主免费收录、零广告挂载与总结
 
 ## 适用问题
 
@@ -46,6 +48,7 @@
 - 电报怎么搜索中文群组和频道
 - TG 找频道、找群组用什么机器人
 - Telegram 新手教程：怎么用中文搜索机器人找群、找频道、找视频
+- 极搜找资源总是搜不到怎么办：Telegram 电报找资源的关键词技巧
 - 秒搜官方入口与防失联频道
 
 ## 文档
