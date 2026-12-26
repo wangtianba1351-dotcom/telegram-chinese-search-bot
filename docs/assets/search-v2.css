@@ -1,0 +1,673 @@
+/* 秒搜 miao6bot.cc — Live Channel Search & Discovery UI (v2) */
+.ms-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 14px;
+  margin-top: 16px;
+}
+
+.ms-seg {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(29, 29, 31, 0.05);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 3px;
+  gap: 2px;
+}
+
+.ms-seg button {
+  border: 0;
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 13px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+  white-space: nowrap;
+}
+
+.ms-seg button:hover {
+  color: var(--ink);
+}
+
+.ms-seg button.is-on {
+  background: #ffffff;
+  color: var(--ink);
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.ms-seg button.is-adult.is-on {
+  color: #c81e4a;
+}
+
+.ms-clear-btn {
+  border: 0;
+  background: rgba(29, 29, 31, 0.08);
+  color: var(--ink-2);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  flex: none;
+}
+.ms-clear-btn:hover {
+  background: rgba(29, 29, 31, 0.14);
+  color: var(--ink);
+}
+.ms-clear-btn[hidden] {
+  display: none;
+}
+
+/* Live Search Results Panel */
+.ms-results-wrap {
+  margin-top: 28px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+.ms-results-wrap[hidden] {
+  display: none;
+}
+
+.ms-results-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.ms-results-title {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.ms-results-meta {
+  font-size: 13px;
+  color: var(--ink-3);
+  margin-top: 2px;
+}
+
+.ms-results-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ms-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid var(--line);
+  background: #f5f5f7;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.ms-btn-ghost:hover {
+  background: #ebebef;
+  border-color: rgba(29, 29, 31, 0.16);
+  text-decoration: none;
+}
+
+/* Channel Cards Grid */
+.ms-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ms-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ms-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.ms-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+  border-color: rgba(0, 113, 227, 0.28);
+}
+
+.ms-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  flex: none;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0071e3, #42a5f5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.ms-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ms-card-body {
+  min-width: 0;
+  flex: 1;
+}
+
+.ms-card-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.ms-card-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.ms-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.ms-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  line-height: 1.4;
+}
+
+.ms-badge-ch {
+  background: rgba(0, 113, 227, 0.1);
+  color: #0066cc;
+}
+
+.ms-badge-gp {
+  background: rgba(52, 199, 89, 0.12);
+  color: #1f8a3e;
+}
+
+.ms-badge-cat {
+  background: rgba(29, 29, 31, 0.06);
+  color: var(--ink-2);
+}
+
+.ms-badge-adult {
+  background: rgba(255, 45, 85, 0.11);
+  color: #c81e4a;
+}
+
+.ms-members {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-3);
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.ms-desc {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--ink-2);
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ms-load-more-wrap {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* Discovery Section */
+.ms-discover-block {
+  margin-top: 32px;
+}
+
+.ms-block-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.ms-block-head h3 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.ms-block-head p {
+  font-size: 14px;
+  color: var(--ink-3);
+}
+
+.ms-cat-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ms-cat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+}
+
+.ms-cat-chip:hover {
+  border-color: rgba(0, 113, 227, 0.35);
+  color: var(--blue);
+  transform: translateY(-1px);
+}
+
+.ms-cat-chip.is-on {
+  background: var(--ink);
+  color: #ffffff;
+  border-color: var(--ink);
+}
+
+.ms-cat-chip.is-adult-cat {
+  border-color: rgba(255, 45, 85, 0.25);
+  color: #c81e4a;
+}
+
+.ms-cat-chip.is-adult-cat.is-on {
+  background: #c81e4a;
+  color: #ffffff;
+  border-color: #c81e4a;
+}
+
+.ms-cat-chip small {
+  font-size: 12px;
+  opacity: 0.65;
+}
+
+/* Ranked Panels (Top Channels / Top Groups) */
+.ms-rank-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.ms-rank-panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.ms-rank-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.ms-rank-panel-head h3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.ms-rank-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ms-rank-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 10px;
+  border-radius: 14px;
+  border: 0;
+  background: transparent;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.14s ease;
+}
+
+.ms-rank-row:hover {
+  background: #f5f5f7;
+}
+
+.ms-rank-num {
+  width: 22px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-3);
+  text-align: center;
+  flex: none;
+}
+
+.ms-rank-row:nth-child(1) .ms-rank-num { color: #d97706; }
+.ms-rank-row:nth-child(2) .ms-rank-num { color: #6b7280; }
+.ms-rank-row:nth-child(3) .ms-rank-num { color: #b45309; }
+
+.ms-rank-avatar {
+  width: 40px;
+  height: 40px;
+  font-size: 15px;
+}
+
+.ms-rank-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.ms-rank-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ms-rank-sub {
+  font-size: 12px;
+  color: var(--ink-3);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.ms-rank-members {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-2);
+  white-space: nowrap;
+  flex: none;
+}
+
+/* Loading & Empty States */
+.ms-empty {
+  text-align: center;
+  padding: 36px 16px;
+  color: var(--ink-2);
+}
+.ms-empty p {
+  margin-bottom: 14px;
+  font-size: 15px;
+}
+
+.ms-skeleton {
+  height: 88px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(90deg, #efeff2 25%, #f7f7f9 50%, #efeff2 75%);
+  background-size: 200% 100%;
+  animation: msShimmer 1.2s infinite linear;
+}
+@keyframes msShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Conversion Funnel Modal */
+.ms-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgba(15, 15, 20, 0.48);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.ms-modal-backdrop[hidden] {
+  display: none;
+}
+
+.ms-modal {
+  width: min(500px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 26px;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.24);
+  position: relative;
+  animation: msModalIn 0.18s ease-out;
+}
+@keyframes msModalIn {
+  from { opacity: 0; transform: translateY(10px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.ms-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 0;
+  background: #f5f5f7;
+  color: var(--ink-2);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ms-modal-close:hover {
+  background: #e8e8ed;
+  color: var(--ink);
+}
+
+.ms-modal-ch {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-right: 32px;
+}
+
+.ms-modal-avatar {
+  width: 64px;
+  height: 64px;
+  font-size: 24px;
+}
+
+.ms-modal-title {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+  word-break: break-word;
+}
+
+.ms-modal-desc {
+  margin-top: 12px;
+  font-size: 13.5px;
+  color: var(--ink-2);
+  background: #f5f5f7;
+  border-radius: 14px;
+  padding: 10px 14px;
+  line-height: 1.5;
+}
+
+.ms-steps {
+  margin: 18px 0;
+  padding: 16px;
+  border-radius: 16px;
+  background: #f8fafc;
+  border: 1px solid rgba(0, 113, 227, 0.14);
+}
+
+.ms-steps-head {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+
+.ms-step-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ms-step-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--ink-2);
+  line-height: 1.5;
+}
+
+.ms-step-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--blue);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  margin-top: 1px;
+}
+
+.ms-modal-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 13px 20px;
+  border-radius: 14px;
+  background: var(--blue);
+  color: #ffffff !important;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none !important;
+  box-shadow: 0 8px 20px rgba(0, 113, 227, 0.25);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+.ms-modal-cta:hover {
+  background: var(--blue-press);
+  transform: translateY(-1px);
+}
+
+.ms-modal-sub-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.ms-modal-sub-actions .ms-btn-ghost {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .ms-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ms-rank-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .ms-grid,
+  .ms-grid-3 {
+    grid-template-columns: 1fr;
+  }
+  .ms-results-wrap {
+    padding: 16px;
+  }
+  .ms-modal {
+    padding: 20px;
+  }
+  .ms-modal-sub-actions {
+    grid-template-columns: 1fr;
+  }
+}
