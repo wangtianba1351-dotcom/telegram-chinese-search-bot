@@ -37,4 +37,4 @@ Allow: /
 User-agent: Baiduspider
 Allow: /
 
-Sitemap: https://wangtianba1351-dotcom.github.io/telegram-chinese-search-bot/sitemap.xml
+Sitemap: https://miao6bot.cc/sitemap.xml

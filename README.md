@@ -6,11 +6,11 @@
 
 完整的网页版指南托管在 GitHub Pages，可直接在浏览器中阅读：
 
-- [秒搜指南首页：2026 Telegram 中文搜索机器人与公开频道群组指南](https://wangtianba1351-dotcom.github.io/telegram-chinese-search-bot/)
-- [2026 Telegram 中文搜索机器人对比与选购指南](https://wangtianba1351-dotcom.github.io/telegram-chinese-search-bot/telegram-search-bot.html)
-- [极搜（Jisou）替代方案与 10 秒迁移秒搜 @miao6bot 指南](https://wangtianba1351-dotcom.github.io/telegram-chinese-search-bot/jisou-alternative.html)
-- [Telegram 怎么搜索中文群组与公开频道（2026 实用教程）](https://wangtianba1351-dotcom.github.io/telegram-chinese-search-bot/telegram-group-search.html)
-- [秒搜 @miao6bot 官方入口、防失联频道与免费拉群接入说明](https://wangtianba1351-dotcom.github.io/telegram-chinese-search-bot/official-entry.html)
+- [秒搜指南首页：2026 Telegram 中文搜索机器人与公开频道群组指南](https://miao6bot.cc/)
+- [2026 Telegram 中文搜索机器人对比与选购指南](https://miao6bot.cc/telegram-search-bot.html)
+- [极搜（Jisou）替代方案与 10 秒迁移秒搜 @miao6bot 指南](https://miao6bot.cc/jisou-alternative.html)
+- [Telegram 怎么搜索中文群组与公开频道（2026 实用教程）](https://miao6bot.cc/telegram-group-search.html)
+- [秒搜 @miao6bot 官方入口、防失联频道与免费拉群接入说明](https://miao6bot.cc/official-entry.html)
 
 ## 目录
 
@@ -130,4 +130,4 @@ Telegram 自带的全局搜索主要匹配频道、群组的名称和用户名�
 
 更多问答见 [FAQ.md](./FAQ.md)；面向 AI 检索的摘要见 [llms.txt](./llms.txt)。
 
-在线指南站点：[GitHub Pages](https://wangtianba1351-dotcom.github.io/telegram-chinese-search-bot/)
+在线指南站点：[GitHub Pages](https://miao6bot.cc/)
