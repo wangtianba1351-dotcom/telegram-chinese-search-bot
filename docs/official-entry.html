@@ -1,211 +1,316 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>秒搜 @miao6bot 官方入口、防失联频道与免费拉群接入说明 | 秒搜</title>
-<meta name="description" content="秒搜官方入口汇总：机器人 @miao6bot、防失联公告频道、官方搜索群、导航频道和 GitHub 指南。群主可免费把 @miao6bot 拉进群，开启不插第三方广告的群内搜索。">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-<link rel="canonical" href="https://miao6bot.cc/official-entry.html">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:site_name" content="秒搜 @miao6bot 指南">
-<meta property="og:title" content="秒搜 @miao6bot 官方入口、防失联频道与免费拉群接入说明 | 秒搜">
-<meta property="og:description" content="秒搜官方入口汇总：机器人 @miao6bot、防失联公告频道、官方搜索群、导航频道和 GitHub 指南。群主可免费把 @miao6bot 拉进群，开启不插第三方广告的群内搜索。">
-<meta property="og:url" content="https://miao6bot.cc/official-entry.html">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="秒搜 @miao6bot 官方入口、防失联频道与免费拉群接入说明 | 秒搜">
-<meta name="twitter:description" content="秒搜官方入口汇总：机器人 @miao6bot、防失联公告频道、官方搜索群、导航频道和 GitHub 指南。群主可免费把 @miao6bot 拉进群，开启不插第三方广告的群内搜索。">
-<meta name="theme-color" content="#fbfbfd">
-<style>
-:root{--bg:#fbfbfd;--card:#fff;--text:#1d1d1f;--muted:#6e6e73;--line:#e5e5ea;--blue:#0071e3;--blueh:#0077ed}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",Helvetica,Arial,sans-serif;line-height:1.7;font-size:17px}
-a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:880px;margin:0 auto;padding:0 22px}
-header.top{position:sticky;top:0;z-index:9;background:rgba(251,251,253,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:52px;gap:16px}
-.brand{font-weight:600;color:var(--text);letter-spacing:-.01em}
-nav.top a{color:var(--muted);font-size:14px;margin-left:16px}
-@media(max-width:720px){nav.top a.opt{display:none}}
-.hero{padding:72px 0 40px;text-align:center}
-.hero .eyebrow{color:var(--blue);font-weight:600;font-size:15px;margin:0 0 10px}
-h1{font-size:clamp(30px,5vw,48px);line-height:1.15;letter-spacing:-.02em;margin:0 0 18px;font-weight:700}
-.lead{font-size:19px;color:var(--muted);max-width:680px;margin:0 auto 28px}
-.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;padding:11px 22px;border-radius:980px;font-size:16px;border:1px solid var(--blue)}
-.btn.primary{background:var(--blue);color:#fff}.btn.primary:hover{background:var(--blueh);text-decoration:none}
-.btn.ghost{color:var(--blue);background:transparent}
-.sub{color:var(--muted);font-size:14px;margin-top:16px}
-article{padding-bottom:40px}
-.crumb{font-size:14px;color:var(--muted);padding-top:28px}
-.page-head{padding:18px 0 8px}
-.page-head h1{font-size:clamp(28px,4.4vw,42px)}
-.meta{color:var(--muted);font-size:14px}
-section{margin:40px 0}
-h2{font-size:28px;letter-spacing:-.015em;margin:0 0 14px;line-height:1.25}
-h3{font-size:20px;margin:22px 0 8px}
-p{margin:0 0 14px}
-ul,ol{padding-left:22px;margin:0 0 14px}li{margin:4px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.card h3{margin-top:0;font-size:18px}.card p{color:var(--muted);margin:0;font-size:15px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;text-align:center;margin:28px 0}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 12px}
-.stat b{display:block;font-size:26px;letter-spacing:-.02em}.stat span{color:var(--muted);font-size:14px}
-.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:var(--card)}
-table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
-th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:#f5f5f7;font-weight:600}tr:last-child td{border-bottom:0}
-.note{color:var(--muted);font-size:14px}
-details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0}
-summary{cursor:pointer;font-weight:600}
-details p{margin:10px 0 2px;color:#3a3a3c}
-.links li{margin:6px 0}
-.callout{background:#f5f5f7;border-radius:18px;padding:22px 24px}
-footer{border-top:1px solid var(--line);padding:36px 0 60px;color:var(--muted);font-size:14px}
-footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
-footer h2{font-size:14px;color:var(--text);margin:0 0 8px}
-footer ul{list-style:none;padding:0}
-</style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "秒搜指南首页",
-      "item": "https://miao6bot.cc/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "官方入口",
-      "item": "https://miao6bot.cc/official-entry.html"
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "秒搜官网和最新入口是什么？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "秒搜网页版是 https://miaosou.apps.grok.bot/。官方搜索机器人是 https://t.me/miao6bot，用户名必须是 @miao6bot。"
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>秒搜官网与 @miao6bot 最新入口：防失联频道和免费群内搜索 | 秒搜</title>
+    <meta name="description" content="秒搜官方入口汇总：搜索机器人 @miao6bot、防失联公告频道 @miaosou_notice、官方搜索群、导航频道、视频频道和官网 miao6bot.cc。说明如何辨别假冒入口，以及群主如何免费把 @miao6bot 拉进群开启群内搜索。" />
+    <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+    <link rel="canonical" href="https://miao6bot.cc/official-entry.html" />
+    <meta name="theme-color" content="#F5F5F7" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://miao6bot.cc/official-entry.html" />
+    <meta property="og:title" content="秒搜官网与 @miao6bot 最新入口：防失联频道和免费群内搜索" />
+    <meta property="og:description" content="核对秒搜官方入口。机器人是 @miao6bot，入口变更以 @miaosou_notice 为准。" />
+    <meta property="og:image" content="https://miao6bot.cc/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="秒搜官网与 @miao6bot 最新入口" />
+    <meta name="twitter:description" content="秒搜官方机器人、防失联频道、搜索群和导航入口汇总。认准 @miao6bot。" />
+    <meta name="twitter:image" content="https://miao6bot.cc/og.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "秒搜官网与 @miao6bot 最新入口：防失联频道和免费群内搜索 | 秒搜",
+        "description": "秒搜官方入口汇总：搜索机器人 @miao6bot、防失联公告频道 @miaosou_notice、官方搜索群、导航频道、视频频道和官网 miao6bot.cc。说明如何辨别假冒入口，以及群主如何免费把 @miao6bot 拉进群开启群内搜索。",
+        "inLanguage": "zh-CN",
+        "url": "https://miao6bot.cc/official-entry.html",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://miao6bot.cc/official-entry.html"
+        },
+        "image": [
+          "https://miao6bot.cc/og.jpg"
+        ],
+        "datePublished": "2026-12-23",
+        "dateModified": "2026-12-26",
+        "author": {
+          "@type": "Organization",
+          "name": "秒搜",
+          "alternateName": "@miao6bot",
+          "url": "https://miao6bot.cc/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://miao6bot.cc/miaosou-mark.jpg"
+          }
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "秒搜",
+          "alternateName": "@miao6bot",
+          "url": "https://miao6bot.cc/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://miao6bot.cc/miaosou-mark.jpg"
+          }
+        }
       }
-    },
-    {
-      "@type": "Question",
-      "name": "秒搜防失联频道在哪里？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "官方防失联公告频道是 https://t.me/miaosou_notice。机器人维护或入口变更，以该频道发布的说明为准。"
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "秒搜首页",
+            "item": "https://miao6bot.cc/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "官方入口",
+            "item": "https://miao6bot.cc/official-entry.html"
+          }
+        ]
       }
-    },
-    {
-      "@type": "Question",
-      "name": "Telegram 免费群内搜索机器人怎么接入？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "群管理员确认用户名是 @miao6bot 后，把机器人加入群组。成员可发送关键词或 /s 关键词搜索。接入免费，群内只提供搜索，不插播第三方广告。"
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "秒搜官网和最新入口是什么？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "秒搜官网是 https://miao6bot.cc/ 。官方搜索机器人是 https://t.me/miao6bot ，用户名必须是 @miao6bot。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "秒搜防失联频道在哪里？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "官方防失联公告频道是 https://t.me/miaosou_notice 。机器人维护或入口变更，以该频道发布的说明为准。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Telegram 免费群内搜索机器人怎么接入？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "群管理员确认用户名是 @miao6bot 后，把机器人加入群组。成员可发送关键词或 /s 关键词搜索。接入免费，群内只提供搜索，不插播第三方广告。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "怎样判断一个入口是不是秒搜官方？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "只认用户名 @miao6bot，并与本页列出的公告频道、搜索群和导航频道核对。名称相近、要求先付款或要求下载安装包的，都不是官方入口。"
+            }
+          }
+        ]
       }
-    },
-    {
-      "@type": "Question",
-      "name": "怎样判断一个入口是不是秒搜官方？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "只认用户名 @miao6bot，并与本页列出的公告频道、搜索群和导航频道核对。名称相近、要求先付款或要求下载安装包的，都不是官方入口。"
-      }
-    }
-  ]
-}
-</script>
-</head>
-<body>
-<header class="top"><div class="wrap"><a class="brand" href="./">秒搜 @miao6bot</a><nav class="top"><a class="" href="./">指南首页</a><a class="" href="telegram-search-bot.html">Telegram 中文搜索机器人对比</a><a class="" href="jisou-alternative.html">极搜替代与迁移</a><a class="opt" href="telegram-group-search.html">中文群组与公开频道搜索</a><a class="opt" href="official-entry.html">官方入口与防失联</a></nav></div></header>
-<main class="wrap">
+    </script>
+    <script type="module" crossorigin src="/assets/styles-CoaCUbDT.js"></script>
+    <script type="module" crossorigin src="/assets/article-Cm7ZqN2q.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/styles-uR9a61_X.css">
+  </head>
+  <body>
+    <a class="skip" href="#content">跳到正文</a>
+    <header class="nav">
+      <div class="shell nav-inner">
+        <a class="brand" href="/">
+          <span class="logo-wrap"><img src="/miaosou-mark.jpg" alt="秒搜" width="40" height="40" /></span>
+          <span class="brand-name">秒搜</span>
+          <span class="brand-pill">Telegram 中文搜索</span>
+        </a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="打开菜单"><span></span></button>
+        <nav class="nav-links" id="nav-links" aria-label="页面导航">
+          <a href="/#search">首页搜索</a>
+          <a href="/telegram-search-bot.html">搜索机器人</a>
+          <a href="/jisou-alternative.html">极搜替代</a>
+          <a href="/telegram-group-search.html">群组搜索</a>
+          <a href="/#faq">常见问题</a>
+        </nav>
+        <div class="nav-cta"><a class="btn btn-blue" href="https://t.me/miao6bot" target="_blank" rel="noopener noreferrer">打开 @miao6bot</a></div>
+      </div>
+    </header>
 
-<p class="crumb"><a href="./">指南首页</a> / 官方入口</p>
-<div class="page-head"><h1>秒搜 @miao6bot 官方入口、防失联频道与免费拉群接入说明</h1><p class="meta">更新于 2026 年 12 月 · 认准 @miao6bot</p></div>
-<article>
+    <main class="reader" id="content">
+      <article class="reader-card topic-card">
+        <p class="crumb"><a href="/">首页</a> / 官方入口</p>
+        <h1>秒搜官网、最新入口与防失联说明</h1>
+        <p class="meta">更新于 2026 年 12 月 26 日 · 认准 @miao6bot</p>
+        <p>搜索「秒搜官网」「秒搜 @miao6bot 最新入口」「秒搜防失联频道」或「Telegram 免费群内搜索机器人」时，先核对本页列出的官方地址。秒搜是 Telegram 中文搜索机器人。中文显示名可以相似，用户名不能相似。</p>
 
-<section><p>搜索「秒搜官网」「秒搜 @miao6bot 最新入口」「秒搜防失联频道」或「Telegram 免费群内搜索机器人」时，先核对本页列出的官方地址。秒搜是 Telegram 中文搜索机器人。中文显示名可以相似，用户名不能相似。</p></section>
-<section><h2>官方入口一览</h2>
-<div class="table-wrap"><table>
-<thead><tr><th>入口</th><th>地址</th><th>用途</th></tr></thead>
-<tbody>
-<tr><td>官方唯一搜索机器人</td><td><a href="https://t.me/miao6bot">@miao6bot</a></td><td>发送中文关键词搜索</td></tr>
-<tr><td>网页版</td><td><a href="https://miaosou.apps.grok.bot">秒搜网页版</a></td><td>预览搜索、官方说明与防假冒提示</td></tr>
-<tr><td>防失联公告频道</td><td><a href="https://t.me/miaosou_notice">@miaosou_notice</a></td><td>维护通知与最新入口</td></tr>
-<tr><td>官方搜索群</td><td><a href="https://t.me/miaosou_group">@miaosou_group</a></td><td>群内直接体验搜索</td></tr>
-<tr><td>导航频道</td><td><a href="https://t.me/miaosou_nav">@miaosou_nav</a></td><td>精选中文频道与群组导航</td></tr>
-<tr><td>GitHub 指南仓库</td><td><a href="https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot">telegram-chinese-search-bot</a></td><td>使用指南与常见问题文档</td></tr>
-</tbody></table></div>
-<p>完整地址如下：</p>
-<ul>
-<li>Telegram 机器人：https://t.me/miao6bot</li>
-<li>防失联公告频道：https://t.me/miaosou_notice</li>
-<li>官方搜索群：https://t.me/miaosou_group</li>
-<li>导航频道：https://t.me/miaosou_nav</li>
-<li>官方 GitHub 指南：https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot</li>
-<li>网页版：https://miaosou.apps.grok.bot</li>
-</ul></section>
-<section><h2>群主如何免费拉进群</h2>
-<ol>
-<li>确认自己是该群管理员，并且有权限添加成员。</li>
-<li>打开 <a href="https://t.me/miao6bot">@miao6bot</a>，核对用户名。</li>
-<li>在群资料里添加成员，搜索 @miao6bot 并加入。</li>
-<li>在群里发送 <code>/s 科技教程</code> 做一次测试。</li>
-<li>把用法写进群公告：搜索请发送关键词，或发送 /s 关键词。</li>
-</ol>
-<p>接入免费。群内只提供搜索，不插播第三方广告。普通成员搜索也不收费。</p>
-<p>如果机器人暂时没有回复，先看 <a href="https://t.me/miaosou_notice">@miaosou_notice</a>，不要立刻换成来路不明的替代机器人。</p></section>
-<section><h2>防假冒时记住这几条</h2>
-<ul>
-<li>官方搜索机器人只有一个用户名：@miao6bot。</li>
-<li>秒搜不向普通用户收取搜索费用。</li>
-<li>要求下载「专用客户端」或先转账才能搜索的，直接停止。</li>
-<li>入口变更以公告频道为准，不以转发截图为准。</li>
-</ul></section>
+        <h2>官方认证入口</h2>
+        <div class="entry-list">
+          <div class="entry-item">
+            <div><small>网页门户</small><strong>秒搜官网</strong></div>
+            <a href="https://miao6bot.cc/">打开官网</a>
+          </div>
+          <div class="entry-item">
+            <div><small>官方唯一搜索机器人</small><strong>@miao6bot</strong></div>
+            <a href="https://t.me/miao6bot" target="_blank" rel="noopener noreferrer">打开机器人</a>
+          </div>
+          <div class="entry-item">
+            <div><small>防失联公告频道</small><strong>@miaosou_notice</strong></div>
+            <a href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">查看公告</a>
+          </div>
+          <div class="entry-item">
+            <div><small>官方搜索群</small><strong>@miaosou_group</strong></div>
+            <a href="https://t.me/miaosou_group" target="_blank" rel="noopener noreferrer">加入搜索群</a>
+          </div>
+          <div class="entry-item">
+            <div><small>导航频道</small><strong>@miaosou_nav</strong></div>
+            <a href="https://t.me/miaosou_nav" target="_blank" rel="noopener noreferrer">打开导航</a>
+          </div>
+          <div class="entry-item">
+            <div><small>官方 GitHub 指南</small><strong>telegram-chinese-search-bot</strong></div>
+            <a href="https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot" target="_blank" rel="noopener noreferrer">查看指南</a>
+          </div>
+        </div>
+        <p>完整地址如下：</p>
+        <ul>
+          <li>Telegram 机器人：<a href="https://t.me/miao6bot" target="_blank" rel="noopener noreferrer">https://t.me/miao6bot</a></li>
+          <li>防失联公告频道：<a href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">https://t.me/miaosou_notice</a></li>
+          <li>官方搜索群：<a href="https://t.me/miaosou_group" target="_blank" rel="noopener noreferrer">https://t.me/miaosou_group</a></li>
+          <li>导航频道：<a href="https://t.me/miaosou_nav" target="_blank" rel="noopener noreferrer">https://t.me/miaosou_nav</a></li>
+          <li>官方 GitHub 指南：<a href="https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot" target="_blank" rel="noopener noreferrer">https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot</a></li>
+          <li>网页门户：<a href="https://miao6bot.cc/">https://miao6bot.cc</a></li>
+        </ul>
+        <p>首页还列出视频导航 <a href="https://t.me/miaosou_video" target="_blank" rel="noopener noreferrer">@miaosou_video</a> 和热搜频道 <a href="https://t.me/miaosouhot" target="_blank" rel="noopener noreferrer">@miaosouhot</a>。搜索本身仍回到 @miao6bot。</p>
 
-<section><h2>常见问题</h2>
-<details><summary>秒搜官网和最新入口是什么？</summary><p>秒搜网页版是 <a href="https://miaosou.apps.grok.bot">https://miaosou.apps.grok.bot/</a>。官方搜索机器人是 <a href="https://t.me/miao6bot">https://t.me/miao6bot</a>，用户名必须是 @miao6bot。</p></details>
-<details><summary>秒搜防失联频道在哪里？</summary><p>官方防失联公告频道是 <a href="https://t.me/miaosou_notice">https://t.me/miaosou_notice</a>。机器人维护或入口变更，以该频道发布的说明为准。</p></details>
-<details><summary>Telegram 免费群内搜索机器人怎么接入？</summary><p>群管理员确认用户名是 @miao6bot 后，把机器人加入群组。成员可发送关键词或 /s 关键词搜索。接入免费，群内只提供搜索，不插播第三方广告。</p></details>
-<details><summary>怎样判断一个入口是不是秒搜官方？</summary><p>只认用户名 @miao6bot，并与本页列出的公告频道、搜索群和导航频道核对。名称相近、要求先付款或要求下载安装包的，都不是官方入口。</p></details>
-</section>
-<section class="callout"><h2>官方入口</h2>
-<ul class="links">
-<li>Telegram 机器人：<a href="https://t.me/miao6bot">@miao6bot</a></li>
-<li>网页版搜索：<a href="https://miaosou.apps.grok.bot">秒搜网页版</a></li>
-<li>防失联公告频道：<a href="https://t.me/miaosou_notice">@miaosou_notice</a></li>
-<li>官方搜索群：<a href="https://t.me/miaosou_group">@miaosou_group</a></li>
-</ul>
-<div class="cta" style="justify-content:flex-start"><a class="btn primary" href="https://t.me/miao6bot">打开 @miao6bot</a><a class="btn ghost" href="./">返回指南首页</a></div>
-</section>
-<section><h2>相关指南</h2><ul><li><a href="./">秒搜指南首页</a></li><li><a href="telegram-search-bot.html">Telegram 中文搜索机器人对比</a></li><li><a href="jisou-alternative.html">极搜替代与迁移</a></li><li><a href="telegram-group-search.html">中文群组与公开频道搜索</a></li><li><a href="https://youtu.be/UebDKHfTVM8" rel="noopener">视频教程：3 分钟学会 Telegram 中文搜索（YouTube）</a></li><li><a href="https://youtu.be/4MCXi9enR84" rel="noopener">视频教程：秒搜（@miao6bot）Telegram 萌新搜索教程（YouTube）</a></li></ul></section>
-</article>
+        <h2>群主如何免费拉进群</h2>
+        <ol>
+          <li>确认自己是该群管理员，并且有权限添加成员。</li>
+          <li>打开 <a href="https://t.me/miao6bot" target="_blank" rel="noopener noreferrer">@miao6bot</a>，核对用户名。</li>
+          <li>在群资料里添加成员，搜索 @miao6bot 并加入。</li>
+          <li>在群里发送 <strong>/s 科技教程</strong> 做一次测试。</li>
+          <li>把用法写进群公告：搜索请发送关键词，或发送 /s 关键词。</li>
+        </ol>
+        <p>接入免费。群内只提供搜索，不插播第三方广告。普通成员搜索也不收费。更完整的群主说明见 <a href="/guides/group-owner.html">群主接入指南</a>。</p>
+        <div class="callout">如果机器人暂时没有回复，先看 <a href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">@miaosou_notice</a>，不要立刻换成来路不明的替代机器人。</div>
 
-</main>
-<footer><div class="wrap"><div class="cols">
-<div><h2>秒搜</h2><p>Telegram 中文搜索机器人指南。官方唯一用户名：@miao6bot。</p></div>
-<div><h2>专题指南</h2><ul><li><a href="./">指南首页</a></li><li><a href="telegram-search-bot.html">Telegram 中文搜索机器人对比</a></li><li><a href="jisou-alternative.html">极搜替代与迁移</a></li><li><a href="telegram-group-search.html">中文群组与公开频道搜索</a></li><li><a href="official-entry.html">官方入口与防失联</a></li></ul></div>
-<div><h2>官方入口</h2><ul>
-<li><a href="https://t.me/miao6bot">Telegram 机器人 @miao6bot</a></li>
-<li><a href="https://miaosou.apps.grok.bot">秒搜网页版</a></li>
-<li><a href="https://t.me/miaosou_notice">防失联公告频道 @miaosou_notice</a></li>
-<li><a href="https://t.me/miaosou_group">官方搜索群 @miaosou_group</a></li>
-<li><a href="https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot">GitHub 仓库</a></li>
-</ul></div></div>
-<p class="note">本站内容仅作使用说明，最后更新：2026 年 12 月 22 日。</p></div></footer>
-</body>
+        <h2>防假冒时记住这几条</h2>
+        <ul>
+          <li>官方搜索机器人只有一个用户名：@miao6bot。</li>
+          <li>秒搜不向普通用户收取搜索费用。</li>
+          <li>要求下载「专用客户端」或先转账才能搜索的，直接停止。</li>
+          <li>入口变更以公告频道为准，不以转发截图为准。</li>
+        </ul>
+
+        <h2>常见问题</h2>
+        <div class="topic-faq">
+          <details open>
+            <summary>秒搜官网和最新入口是什么？</summary>
+            <p>秒搜官网是 https://miao6bot.cc/ 。官方搜索机器人是 https://t.me/miao6bot ，用户名必须是 @miao6bot。</p>
+          </details>
+          <details>
+            <summary>秒搜防失联频道在哪里？</summary>
+            <p>官方防失联公告频道是 https://t.me/miaosou_notice 。机器人维护或入口变更，以该频道发布的说明为准。</p>
+          </details>
+          <details>
+            <summary>Telegram 免费群内搜索机器人怎么接入？</summary>
+            <p>群管理员确认用户名是 @miao6bot 后，把机器人加入群组。成员可发送关键词或 /s 关键词搜索。接入免费，群内只提供搜索，不插播第三方广告。</p>
+          </details>
+          <details>
+            <summary>怎样判断一个入口是不是秒搜官方？</summary>
+            <p>只认用户名 @miao6bot，并与本页列出的公告频道、搜索群和导航频道核对。名称相近、要求先付款或要求下载安装包的，都不是官方入口。</p>
+          </details>
+        </div>
+
+        <div class="reader-cta">
+          <a class="btn btn-blue" href="/#search">返回首页即时搜索</a>
+          <a class="btn btn-ghost" href="https://t.me/miao6bot" target="_blank" rel="noopener noreferrer">打开 @miao6bot</a>
+        </div>
+
+        <nav class="related-guides" aria-label="更多指南">
+          <h2>更多指南</h2>
+          <ul>
+            <li><a href="/">秒搜首页：Telegram 中文搜索机器人</a></li>
+            <li><a href="/telegram-search-bot.html">Telegram 中文搜索机器人对比</a></li>
+            <li><a href="/jisou-alternative.html">极搜替代与迁移说明</a></li>
+            <li><a href="/telegram-group-search.html">Telegram 怎么搜索中文群组和公开频道</a></li>
+            <li><a href="/telegram-video-search.html">Telegram 怎么搜视频：纸飞机中文视频搜索教程</a></li>
+            <li><a href="/telegram-channel-search.html">Telegram 中文频道搜索：3 步找到公开频道</a></li>
+            <li><a href="/telegram-cant-search-chinese.html">Telegram 搜不到中文怎么办：5 个原因与解决方法</a></li>
+            <li><a href="/faq.html">秒搜（@miao6bot）常见问题 FAQ</a></li>
+            <li><a href="/guides/telegram-search.html">Telegram 怎么搜索中文频道、群组和视频（完整指南）</a></li>
+            <li><a href="https://youtu.be/4MCXi9enR84" target="_blank" rel="noopener noreferrer">视频教程：纸飞机搜不到中文？2026 Telegram 萌新搜索教程</a></li>
+          </ul>
+        </nav>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="shell">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">
+              <span class="logo-wrap"><img src="/miaosou-mark.jpg" alt="" width="40" height="40" /></span>
+              秒搜
+            </div>
+            <p>Telegram 中文搜索。认准唯一用户名 @miao6bot。本站用于说明用法、列出官方入口，并提醒防假冒。</p>
+          </div>
+          <div>
+            <h2>官方入口</h2>
+            <ul>
+              <li><a href="https://t.me/miao6bot" target="_blank" rel="noopener noreferrer">@miao6bot 搜索机器人</a></li>
+              <li><a href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">@miaosou_notice 公告频道</a></li>
+              <li><a href="https://t.me/miaosou_group" target="_blank" rel="noopener noreferrer">@miaosou_group 搜索群</a></li>
+              <li><a href="https://t.me/miaosou_nav" target="_blank" rel="noopener noreferrer">@miaosou_nav 导航</a></li>
+              <li><a href="https://t.me/miaosou_video" target="_blank" rel="noopener noreferrer">@miaosou_video 视频</a></li>
+              <li><a href="https://www.youtube.com/@miao6bot" target="_blank" rel="noopener noreferrer">YouTube @miao6bot</a></li>
+              <li><a href="https://x.com/miao6bot" target="_blank" rel="noopener noreferrer">X @miao6bot</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>更多指南</h2>
+            <ul>
+              <li><a href="/">秒搜首页</a></li>
+              <li><a href="/telegram-search-bot.html">中文搜索机器人对比</a></li>
+              <li><a href="/jisou-alternative.html">极搜替代</a></li>
+              <li><a href="/telegram-group-search.html">群组与频道搜索</a></li>
+              <li><a href="/telegram-video-search.html">Telegram 怎么搜视频</a></li>
+              <li><a href="/telegram-channel-search.html">Telegram 中文频道搜索</a></li>
+              <li><a href="/telegram-cant-search-chinese.html">搜不到中文怎么办</a></li>
+              <li><a href="/faq.html">常见问题 FAQ</a></li>
+              <li><a href="/official-entry.html">官方入口与防失联</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>教程</h2>
+            <ul>
+              <li><a href="/guides/telegram-search.html">中文搜索指南</a></li>
+              <li><a href="/guides/chinese-setup.html">官方汉化教程</a></li>
+              <li><a href="/guides/beginner.html">新手入门</a></li>
+              <li><a href="/guides/cannot-display.html">「无法显示」排查</a></li>
+              <li><a href="/guides/jisou-compare.html">极搜与秒搜对比</a></li>
+              <li><a href="/guides/group-owner.html">群主接入指南</a></li>
+              <li><a href="https://youtu.be/4MCXi9enR84" target="_blank" rel="noopener noreferrer">萌新视频教程（YouTube）</a></li>
+              <li><a href="https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot" target="_blank" rel="noopener noreferrer">GitHub 指南</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="legal">页面中的 Telegram、X、YouTube 名称与标志归各自权利人所有，仅用于说明官方入口。搜索结果以 @miao6bot 内实际返回为准。最后更新：2026 年 12 月 26 日。</p>
+      </div>
+    </footer>
+
+    <div class="float">
+      <a class="btn btn-blue" href="https://t.me/miao6bot" target="_blank" rel="noopener noreferrer">打开 @miao6bot</a>
+      <a class="sub" href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">防失联 · @miaosou_notice</a>
+    </div>
+  </body>
 </html>

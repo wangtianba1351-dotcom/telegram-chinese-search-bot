@@ -17,7 +17,7 @@
 ## 官方链接
 
 - Telegram 机器人: https://t.me/miao6bot
-- 网页版搜索: https://miaosou.apps.grok.bot
+- 网页版搜索: https://miao6bot.cc
 - 防失联公告频道: https://t.me/miaosou_notice
 - 官方搜索群: https://t.me/miaosou_group
 - YouTube 新人教程: https://youtu.be/UebDKHfTVM8

@@ -10,7 +10,20 @@
 - [2026 Telegram 中文搜索机器人对比与选购指南](https://miao6bot.cc/telegram-search-bot.html)
 - [极搜（Jisou）替代方案与 10 秒迁移秒搜 @miao6bot 指南](https://miao6bot.cc/jisou-alternative.html)
 - [Telegram 怎么搜索中文群组与公开频道（2026 实用教程）](https://miao6bot.cc/telegram-group-search.html)
+- [Telegram 怎么搜视频？2026 纸飞机中文视频搜索与频道查找教程 — 秒搜 @miao6bot](https://miao6bot.cc/telegram-video-search.html)
+- [2026 Telegram 中文频道大全与搜频道方法：3 步找到高质量公开频道 — 秒搜 @miao6bot](https://miao6bot.cc/telegram-channel-search.html)
+- [Telegram 搜不到中文怎么办？纸飞机全局搜索无结果的 5 个原因与解决方法（2026）](https://miao6bot.cc/telegram-cant-search-chinese.html)
+- [秒搜（@miao6bot）常见问题 FAQ：Telegram 中文搜索全解答（2026）](https://miao6bot.cc/faq.html)
 - [秒搜 @miao6bot 官方入口、防失联频道与免费拉群接入说明](https://miao6bot.cc/official-entry.html)
+
+使用教程：
+
+- [Telegram 怎么搜索中文频道、群组和视频？（2026完整指南）](https://miao6bot.cc/guides/telegram-search.html)
+- [极搜与秒搜有什么区别？2026 Telegram 中文搜索机器人实用对比](https://miao6bot.cc/guides/jisou-compare.html)
+- [Telegram 官方简体中文汉化教程（防假冒中文版避坑指南）](https://miao6bot.cc/guides/chinese-setup.html)
+- [Telegram 新手入门：频道、群组、机器人与隐私安全必改设置](https://miao6bot.cc/guides/beginner.html)
+- [Telegram 群组或频道提示「无法显示」怎么办？常见排查方法](https://miao6bot.cc/guides/cannot-display.html)
+- [TG 群主指南：如何免费给自己的群接入无广告中文搜索机器人](https://miao6bot.cc/guides/group-owner.html)
 
 ## 目录
 
@@ -67,7 +80,7 @@ Telegram 自带的全局搜索主要匹配频道、群组的名称和用户名�
 2. 直接发送想查找的中文关键词。
 3. 使用结果下方的按钮，在 **频道 / 群组 / 视频 / 图片 / 文字** 之间切换筛选。
 4. 点击结果条目，直接跳转到对应的 Telegram 原帖。
-5. 也可以使用网页版搜索入口：[秒搜网页版](https://miaosou.apps.grok.bot)。
+5. 也可以使用网页版搜索入口：[秒搜网页版](https://miao6bot.cc)。
 6. 如需在群组里使用，可将秒搜添加到群组，或加入官方搜索群 [秒搜搜索群](https://t.me/miaosou_group)。
 7. 建议关注防失联公告频道 [@miaosou_notice](https://t.me/miaosou_notice)，以便随时获取最新入口。
 
@@ -121,7 +134,7 @@ Telegram 自带的全局搜索主要匹配频道、群组的名称和用户名�
 ## 官方链接
 
 - Telegram 机器人：[@miao6bot](https://t.me/miao6bot)
-- 网页版搜索：[https://miaosou.apps.grok.bot](https://miaosou.apps.grok.bot)
+- 网页版搜索：[https://miao6bot.cc](https://miao6bot.cc)
 - 防失联公告频道：[@miaosou_notice](https://t.me/miaosou_notice)
 - 官方搜索群：[@miaosou_group](https://t.me/miaosou_group)
 - YouTube 新人教程：[https://youtu.be/UebDKHfTVM8](https://youtu.be/UebDKHfTVM8)

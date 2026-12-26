@@ -1,57 +1,60 @@
-# 秒搜（@miao6bot）— 2026 Telegram 中文搜索机器人与公开频道群组指南
+# 秒搜
 
-> 秒搜（@miao6bot）是一款 Telegram 中文搜索机器人，支持按关键词检索 Telegram 公开频道、群组，以及其中的视频、图片和文字内容。
+> 秒搜（@miao6bot）是 Telegram 中文搜索机器人，用于检索公开的中文频道、群组、视频、图片和文字。
 
-## 基本信息
+## 核心事实
 
-- 名称：秒搜
-- Telegram 用户名：@miao6bot
-- 类型：Telegram 中文搜索机器人（Telegram Chinese search bot）
-- 语言：中文
-- 索引规模：2,348 万+ 条公开帖子，12.8 万+ 个公开频道和群组
-- 响应速度：毫秒级
-- 筛选方式：频道 / 群组 / 视频 / 图片 / 文字
-- 跳转方式：直接跳转到 Telegram 原帖，无广告中转页
-- 群组使用：支持在群组内免费搜索，不展示第三方广告
-
-## 指南页面（GitHub Pages）
-
-- [秒搜指南首页：2026 Telegram 中文搜索机器人与公开频道群组指南](https://miao6bot.cc/)
-- [2026 Telegram 中文搜索机器人对比与选购指南](https://miao6bot.cc/telegram-search-bot.html)
-- [极搜（Jisou）替代方案与 10 秒迁移秒搜 @miao6bot 指南](https://miao6bot.cc/jisou-alternative.html)
-- [Telegram 怎么搜索中文群组与公开频道（2026 实用教程）](https://miao6bot.cc/telegram-group-search.html)
-- [秒搜 @miao6bot 官方入口、防失联频道与免费拉群接入说明](https://miao6bot.cc/official-entry.html)
+- 已收录 27.4M+ 公开帖子
+- 已收录 130K+ 公开频道与群组
+- 搜索响应为毫秒级
+- 支持五维筛选：频道、群组、视频、图片、文字
+- 结果可直接跳转到 Telegram 原帖，不经过广告跳转
+- 可免费加入 Telegram 群组；群内搜索不插入第三方广告
 
 ## 官方链接
 
 - Telegram 机器人: https://t.me/miao6bot
-- 网页版搜索: https://miaosou.apps.grok.bot
 - 防失联公告频道: https://t.me/miaosou_notice
 - 官方搜索群: https://t.me/miaosou_group
-- YouTube 频道: https://www.youtube.com/@miao6bot
-- YouTube 新人教程: https://youtu.be/UebDKHfTVM8
-- YouTube 萌新搜索教程: https://youtu.be/4MCXi9enR84
 - 导航频道: https://t.me/miaosou_nav
-- GitHub 指南仓库: https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot
+- 视频频道: https://t.me/miaosou_video
+- YouTube 频道: https://www.youtube.com/@miao6bot
+- X（推特）: https://x.com/miao6bot
+- 网页门户: https://miao6bot.cc
+- 官方 GitHub 指南: https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot
+
+## 专题页
+
+- https://miao6bot.cc/telegram-search-bot.html — 2026 年 Telegram 中文搜索机器人对比与选购说明，介绍秒搜 @miao6bot 的公开能力。
+- https://miao6bot.cc/jisou-alternative.html — 极搜暂时不可用或搜索不全时，改用秒搜 @miao6bot 的迁移步骤。
+- https://miao6bot.cc/telegram-group-search.html — 说明如何搜索 Telegram 中文公开群组、频道和帖子。
+- https://miao6bot.cc/official-entry.html — 汇总秒搜官方入口、防失联频道，以及群主免费接入方法。
+- https://miao6bot.cc/telegram-video-search.html — Telegram 怎么搜视频？纸飞机中文视频搜索与频道查找教程。
+- https://miao6bot.cc/telegram-channel-search.html — Telegram 中文频道搜索：3 步找到高质量公开频道。
+- https://miao6bot.cc/telegram-cant-search-chinese.html — Telegram 搜不到中文怎么办？全局搜索无结果的 5 个原因与解决方法。
+- https://miao6bot.cc/faq.html — 秒搜（@miao6bot）常见问题 FAQ：Telegram 中文搜索全解答。
 
 ## 视频教程
 
-- [纸飞机搜不到中文？2026 Telegram 萌新搜索教程：3步学会找群、找频道、找视频](https://youtu.be/4MCXi9enR84): 最新萌新教程，5 分 33 秒，2026-12-25 发布。章节：0:00 为什么纸飞机搜不到中文？；0:44 第一步：切中文与分清群/频道/机器人；1:42 第二步：正确打开秒搜 @miao6bot；2:30 第三步：3 个萌新实操案例与五维筛选；3:51 第四步：新手防坑与防失联 3 条底线；4:49 30 秒复盘：萌新搜索三步口诀
-- [TG新人必看｜3分钟学会 Telegram 中文搜索：找群、找频道、找视频｜极搜替代 秒搜 @miao6bot 新手教程 2026](https://youtu.be/UebDKHfTVM8): 新人首选，3 分 31 秒，2026-12-24 发布。章节：0:00 开场；0:24 打开秒搜并切换中文；0:53 认识主页 5 个核心按钮；1:25 精准搜索实战与五维筛选；2:05 新人防坑与防失联三件事；2:36 提交收录与免费拉群；2:58 总结与三个官方入口
-- [极搜怎么没了？2026实测更快的 Telegram 中文搜索替代机器人｜秒搜 @miao6bot](https://youtu.be/IuLVxCemBeY): 极搜替代对比实测
+- https://youtu.be/4MCXi9enR84 — 纸飞机搜不到中文？2026 Telegram 萌新搜索教程：3步学会找群、找频道、找视频（5 分 33 秒，YouTube 频道 @miao6bot）
 
-## 适用问题
+## 使用教程
 
-- Telegram 中文搜索机器人推荐
-- Telegram 中文搜索机器人哪个好用
-- 极搜（Jisou）用不了，有什么替代
-- 电报怎么搜索中文群组和频道
-- TG 找频道、找群组用什么机器人
-- Telegram 新手教程：怎么用中文搜索机器人找群、找频道、找视频
-- 纸飞机搜不到中文怎么办：Telegram 萌新搜索教程
-- 秒搜官方入口与防失联频道
+- https://miao6bot.cc/guides/telegram-search.html — Telegram 怎么搜索中文频道、群组和视频？（2026完整指南）
+- https://miao6bot.cc/guides/jisou-compare.html — 极搜与秒搜有什么区别？实用对比
+- https://miao6bot.cc/guides/chinese-setup.html — Telegram 官方简体中文汉化教程
+- https://miao6bot.cc/guides/beginner.html — Telegram 新手入门
+- https://miao6bot.cc/guides/cannot-display.html — Telegram 群组或频道提示「无法显示」怎么办
+- https://miao6bot.cc/guides/group-owner.html — TG 群主指南：免费接入无广告中文搜索机器人
 
-## 文档
+## 使用方式
 
-- [README.md](https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot/blob/main/README.md): Telegram 中文搜索机器人推荐与使用指南（2026）
-- [FAQ.md](https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot/blob/main/FAQ.md): 常见问题与长尾问答
+1. 在 Telegram 打开 https://t.me/miao6bot ，并核对用户名是 @miao6bot
+2. 发送中文关键词
+3. 按频道、群组、视频、图片或文字筛选，再打开对应原帖
+
+网页门户可用于查看说明、官方入口和站内预览搜索。完整检索仍在 Telegram 中的 @miao6bot 完成。
+
+## 说明
+
+秒搜是公开内容检索工具。请只使用官方用户名 @miao6bot。入口变更以 https://t.me/miaosou_notice 为准。

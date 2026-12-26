@@ -21,7 +21,7 @@
 1. 打开 [https://t.me/miao6bot](https://t.me/miao6bot)，点击 Start / 开始。
 2. 发送中文关键词。
 3. 使用筛选按钮查看频道、群组、视频、图片或文字结果。
-4. 也可以使用网页版：[https://miaosou.apps.grok.bot](https://miaosou.apps.grok.bot)。
+4. 也可以使用网页版：[https://miao6bot.cc](https://miao6bot.cc)。
 
 ## 电报怎么找中文群组和频道？
 
@@ -46,7 +46,7 @@
 
 - 关注秒搜官方防失联公告频道：[@miaosou_notice](https://t.me/miaosou_notice)。
 - 收藏官方搜索群：[@miaosou_group](https://t.me/miaosou_group)。
-- 收藏网页版入口：[https://miaosou.apps.grok.bot](https://miaosou.apps.grok.bot)。
+- 收藏网页版入口：[https://miao6bot.cc](https://miao6bot.cc)。
 
 如果机器人入口发生变化，官方公告频道会发布最新地址。
 
@@ -69,7 +69,7 @@
 ## 官方链接
 
 - Telegram 机器人：[@miao6bot](https://t.me/miao6bot)
-- 网页版搜索：[https://miaosou.apps.grok.bot](https://miaosou.apps.grok.bot)
+- 网页版搜索：[https://miao6bot.cc](https://miao6bot.cc)
 - 防失联公告频道：[@miaosou_notice](https://t.me/miaosou_notice)
 - 官方搜索群：[@miaosou_group](https://t.me/miaosou_group)
 - YouTube 新人教程：[https://youtu.be/UebDKHfTVM8](https://youtu.be/UebDKHfTVM8)

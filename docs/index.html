@@ -1,428 +1,859 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>秒搜（@miao6bot）— 2026 Telegram 中文搜索机器人与公开频道群组指南</title>
-<meta name="description" content="秒搜（@miao6bot）是 Telegram 中文搜索机器人。发送中文关键词即可检索公开频道、群组、视频、图片和文字，结果直达原帖。本页提供功能对比、使用步骤、官方入口与常见问题。">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-<link rel="canonical" href="https://miao6bot.cc/">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:site_name" content="秒搜 @miao6bot 指南">
-<meta property="og:title" content="秒搜（@miao6bot）— 2026 Telegram 中文搜索机器人与公开频道群组指南">
-<meta property="og:description" content="秒搜（@miao6bot）是 Telegram 中文搜索机器人。发送中文关键词即可检索公开频道、群组、视频、图片和文字，结果直达原帖。本页提供功能对比、使用步骤、官方入口与常见问题。">
-<meta property="og:url" content="https://miao6bot.cc/">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="秒搜（@miao6bot）— 2026 Telegram 中文搜索机器人与公开频道群组指南">
-<meta name="twitter:description" content="秒搜（@miao6bot）是 Telegram 中文搜索机器人。发送中文关键词即可检索公开频道、群组、视频、图片和文字，结果直达原帖。本页提供功能对比、使用步骤、官方入口与常见问题。">
-<meta name="theme-color" content="#fbfbfd">
-<style>
-:root{--bg:#fbfbfd;--card:#fff;--text:#1d1d1f;--muted:#6e6e73;--line:#e5e5ea;--blue:#0071e3;--blueh:#0077ed}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",Helvetica,Arial,sans-serif;line-height:1.7;font-size:17px}
-a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:880px;margin:0 auto;padding:0 22px}
-header.top{position:sticky;top:0;z-index:9;background:rgba(251,251,253,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:52px;gap:16px}
-.brand{font-weight:600;color:var(--text);letter-spacing:-.01em}
-nav.top a{color:var(--muted);font-size:14px;margin-left:16px}
-@media(max-width:720px){nav.top a.opt{display:none}}
-.hero{padding:72px 0 40px;text-align:center}
-.hero .eyebrow{color:var(--blue);font-weight:600;font-size:15px;margin:0 0 10px}
-h1{font-size:clamp(30px,5vw,48px);line-height:1.15;letter-spacing:-.02em;margin:0 0 18px;font-weight:700}
-.lead{font-size:19px;color:var(--muted);max-width:680px;margin:0 auto 28px}
-.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;padding:11px 22px;border-radius:980px;font-size:16px;border:1px solid var(--blue)}
-.btn.primary{background:var(--blue);color:#fff}.btn.primary:hover{background:var(--blueh);text-decoration:none}
-.btn.ghost{color:var(--blue);background:transparent}
-.sub{color:var(--muted);font-size:14px;margin-top:16px}
-article{padding-bottom:40px}
-.crumb{font-size:14px;color:var(--muted);padding-top:28px}
-.page-head{padding:18px 0 8px}
-.page-head h1{font-size:clamp(28px,4.4vw,42px)}
-.meta{color:var(--muted);font-size:14px}
-section{margin:40px 0}
-h2{font-size:28px;letter-spacing:-.015em;margin:0 0 14px;line-height:1.25}
-h3{font-size:20px;margin:22px 0 8px}
-p{margin:0 0 14px}
-ul,ol{padding-left:22px;margin:0 0 14px}li{margin:4px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.card h3{margin-top:0;font-size:18px}.card p{color:var(--muted);margin:0;font-size:15px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;text-align:center;margin:28px 0}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 12px}
-.stat b{display:block;font-size:26px;letter-spacing:-.02em}.stat span{color:var(--muted);font-size:14px}
-.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:var(--card)}
-table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
-th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:#f5f5f7;font-weight:600}tr:last-child td{border-bottom:0}
-.note{color:var(--muted);font-size:14px}
-details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0}
-summary{cursor:pointer;font-weight:600}
-details p{margin:10px 0 2px;color:#3a3a3c}
-.links li{margin:6px 0}
-.callout{background:#f5f5f7;border-radius:18px;padding:22px 24px}
-footer{border-top:1px solid var(--line);padding:36px 0 60px;color:var(--muted);font-size:14px}
-footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
-footer h2{font-size:14px;color:var(--text);margin:0 0 8px}
-footer ul{list-style:none;padding:0}
-</style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "秒搜",
-  "alternateName": [
-    "@miao6bot",
-    "MiaoSou",
-    "秒搜 Telegram 中文搜索机器人"
-  ],
-  "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "Telegram",
-  "inLanguage": "zh-CN",
-  "url": "https://t.me/miao6bot",
-  "sameAs": [
-    "https://miaosou.apps.grok.bot",
-    "https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot",
-    "https://t.me/miaosou_notice",
-    "https://t.me/miaosou_group"
-  ],
-  "description": "秒搜（@miao6bot）是一款 Telegram 中文搜索机器人，支持按关键词检索 Telegram 公开频道、群组，以及其中的视频、图片和文字内容。",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "秒搜 @miao6bot 指南",
-  "url": "https://miao6bot.cc/",
-  "inLanguage": "zh-CN"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Telegram 中文搜索机器人推荐哪个？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "秒搜（@miao6bot）是一款 Telegram 中文搜索机器人，已收录 2,348 万+ 条公开帖子和 12.8 万+ 个公开频道、群组，支持按频道、群组、视频、图片、文字筛选。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "极搜（Jisou）用不了了，有什么替代？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "可以尝试秒搜（@miao6bot），打开 https://t.me/miao6bot 发送关键词即可搜索中文公开频道、群组和内容。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "电报怎么搜索中文群组和频道？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "在 Telegram 中打开 @miao6bot，发送中文关键词，然后选择「频道」或「群组」筛选即可。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "秒搜搜索结果会跳转到广告页吗？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "不会。点击结果会直接跳转到 Telegram 原帖，不经过广告中转页。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "秒搜可以在群组里使用吗？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "可以。秒搜支持在群组内免费搜索，且搜索过程不展示第三方广告。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "如何防止秒搜机器人失联？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "关注官方防失联公告频道 @miaosou_notice（https://t.me/miaosou_notice），即可获取最新入口信息。"
-      }
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "VideoObject",
-      "name": "纸飞机搜不到中文？2026 Telegram 萌新搜索教程：3步学会找群、找频道、找视频",
-      "description": "萌新搜索教程：5 分 33 秒讲解纸飞机搜不到中文的原因，并演示用秒搜 @miao6bot 切换简体中文、分清频道/群组/机器人、用真实关键词实操并五维筛选，以及新手防坑与防失联底线。",
-      "thumbnailUrl": [
-        "https://i.ytimg.com/vi/4MCXi9enR84/hqdefault.jpg"
-      ],
-      "uploadDate": "2026-12-25T02:24:07-08:00",
-      "duration": "PT5M33S",
-      "embedUrl": "https://www.youtube.com/embed/4MCXi9enR84",
-      "contentUrl": "https://youtu.be/4MCXi9enR84",
-      "inLanguage": "zh-CN",
-      "url": "https://youtu.be/4MCXi9enR84",
-      "hasPart": [
-        {
-          "@type": "Clip",
-          "name": "为什么纸飞机搜不到中文？",
-          "startOffset": 0,
-          "endOffset": 44,
-          "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=0s"
-        },
-        {
-          "@type": "Clip",
-          "name": "第一步：切中文与分清群/频道/机器人",
-          "startOffset": 44,
-          "endOffset": 102,
-          "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=44s"
-        },
-        {
-          "@type": "Clip",
-          "name": "第二步：正确打开秒搜 @miao6bot",
-          "startOffset": 102,
-          "endOffset": 150,
-          "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=102s"
-        },
-        {
-          "@type": "Clip",
-          "name": "第三步：3 个萌新实操案例与五维筛选",
-          "startOffset": 150,
-          "endOffset": 231,
-          "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=150s"
-        },
-        {
-          "@type": "Clip",
-          "name": "第四步：新手防坑与防失联 3 条底线",
-          "startOffset": 231,
-          "endOffset": 289,
-          "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=231s"
-        },
-        {
-          "@type": "Clip",
-          "name": "30 秒复盘：萌新搜索三步口诀",
-          "startOffset": 289,
-          "endOffset": 333,
-          "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=289s"
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>秒搜 @miao6bot — 2026 Telegram 中文搜索机器人 | 纸飞机中文频道群组视频检索</title>
+    <meta name="description" content="秒搜 @miao6bot 是 Telegram 中文搜索机器人。发送关键词即可检索公开频道、群组、视频、图片和文字，结果直达原帖。已收录 27.4M+ 公开帖子、130K+ 公开频道与群组。搜索免费，群组可免费接入，群内不插第三方广告。" />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://miao6bot.cc/" />
+    <meta name="theme-color" content="#F5F5F7" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://miao6bot.cc/" />
+    <meta property="og:title" content="秒搜 @miao6bot — 2026 Telegram 中文搜索机器人 | 纸飞机中文频道群组视频检索" />
+    <meta property="og:description" content="秒搜 @miao6bot 是 Telegram 中文搜索机器人。可按频道、群组、视频、图片和文字筛选公开结果，并直达原帖。官方入口：https://t.me/miao6bot" />
+    <meta property="og:image" content="https://miao6bot.cc/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="秒搜 @miao6bot — Telegram 中文搜索机器人" />
+    <meta name="twitter:description" content="Telegram 中文搜索机器人 @miao6bot。认准唯一用户名，搜索免费，结果直达原帖。" />
+    <meta name="twitter:image" content="https://miao6bot.cc/og.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "秒搜",
+        "alternateName": "@miao6bot",
+        "url": "https://miao6bot.cc/",
+        "description": "Telegram 中文搜索机器人官方介绍与使用门户",
+        "inLanguage": "zh-Hans",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://t.me/miao6bot",
+          "query-input": "required name=search_term_string"
         }
-      ]
-    },
-    {
-      "@type": "VideoObject",
-      "name": "TG新人必看｜3分钟学会 Telegram 中文搜索：找群、找频道、找视频｜极搜替代 秒搜 @miao6bot 新手教程 2026",
-      "description": "Telegram 新手教程：3 分 31 秒学会用秒搜 @miao6bot 进行 Telegram 中文搜索，找群、找频道、找视频和找图片，适合新人以及在找极搜替代的用户。",
-      "thumbnailUrl": [
-        "https://i.ytimg.com/vi/UebDKHfTVM8/hqdefault.jpg"
-      ],
-      "uploadDate": "2026-12-23T17:57:30-08:00",
-      "duration": "PT3M31S",
-      "embedUrl": "https://www.youtube.com/embed/UebDKHfTVM8",
-      "contentUrl": "https://youtu.be/UebDKHfTVM8",
-      "inLanguage": "zh-CN",
-      "url": "https://youtu.be/UebDKHfTVM8",
-      "hasPart": [
-        {
-          "@type": "Clip",
-          "name": "TG新人必看：3分钟学会 Telegram 中文搜索",
-          "startOffset": 0,
-          "endOffset": 24,
-          "url": "https://www.youtube.com/watch?v=UebDKHfTVM8&t=0s"
-        },
-        {
-          "@type": "Clip",
-          "name": "第一步：打开秒搜 @miao6bot 并切换中文",
-          "startOffset": 24,
-          "endOffset": 53,
-          "url": "https://www.youtube.com/watch?v=UebDKHfTVM8&t=24s"
-        },
-        {
-          "@type": "Clip",
-          "name": "第二步：认识主页 5 个核心按钮",
-          "startOffset": 53,
-          "endOffset": 85,
-          "url": "https://www.youtube.com/watch?v=UebDKHfTVM8&t=53s"
-        },
-        {
-          "@type": "Clip",
-          "name": "第三步：精准搜索实战与五维筛选",
-          "startOffset": 85,
-          "endOffset": 125,
-          "url": "https://www.youtube.com/watch?v=UebDKHfTVM8&t=85s"
-        },
-        {
-          "@type": "Clip",
-          "name": "第四步：新人防坑与防失联三件事",
-          "startOffset": 125,
-          "endOffset": 156,
-          "url": "https://www.youtube.com/watch?v=UebDKHfTVM8&t=125s"
-        },
-        {
-          "@type": "Clip",
-          "name": "第五步：提交收录与免费拉群",
-          "startOffset": 156,
-          "endOffset": 178,
-          "url": "https://www.youtube.com/watch?v=UebDKHfTVM8&t=156s"
-        },
-        {
-          "@type": "Clip",
-          "name": "总结与三个官方入口",
-          "startOffset": 178,
-          "endOffset": 211,
-          "url": "https://www.youtube.com/watch?v=UebDKHfTVM8&t=178s"
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "秒搜",
+        "alternateName": "@miao6bot",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Telegram",
+        "url": "https://miao6bot.cc/",
+        "installUrl": "https://t.me/miao6bot",
+        "description": "秒搜是 Telegram 中文搜索机器人。发送关键词可检索公开频道、群组、视频、图片和文字，结果直达原帖。",
+        "inLanguage": "zh-Hans",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
         }
-      ]
-    },
-    {
-      "@type": "VideoObject",
-      "name": "极搜怎么没了？2026实测更快的 Telegram 中文搜索替代机器人｜秒搜 @miao6bot",
-      "description": "对比实测：极搜用不了时，如何改用秒搜 @miao6bot 进行 Telegram 中文搜索。",
-      "thumbnailUrl": [
-        "https://i.ytimg.com/vi/IuLVxCemBeY/hqdefault.jpg"
-      ],
-      "uploadDate": "2026-12-22T15:45:24-08:00",
-      "duration": "PT57S",
-      "embedUrl": "https://www.youtube.com/embed/IuLVxCemBeY",
-      "contentUrl": "https://youtu.be/IuLVxCemBeY",
-      "inLanguage": "zh-CN",
-      "url": "https://youtu.be/IuLVxCemBeY"
-    }
-  ]
-}
-</script>
-</head>
-<body>
-<header class="top"><div class="wrap"><a class="brand" href="./">秒搜 @miao6bot</a><nav class="top"><a class="" href="./">指南首页</a><a class="" href="telegram-search-bot.html">Telegram 中文搜索机器人对比</a><a class="" href="jisou-alternative.html">极搜替代与迁移</a><a class="opt" href="telegram-group-search.html">中文群组与公开频道搜索</a><a class="opt" href="official-entry.html">官方入口与防失联</a></nav></div></header>
-<main class="wrap">
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Telegram 中文搜索机器人哪个好用？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "选择时先核对用户名，再看能否按频道、群组、视频、图片和文字筛选，以及结果能否回到原帖。秒搜的官方用户名是 @miao6bot，搜索免费，并提供这五类筛选。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "极搜用不了了有什么稳定替代？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "如果原来使用的中文搜索机器人暂时打不开，可以改用秒搜 @miao6bot。先确认用户名，再发送关键词。入口变更以官方公告频道 @miaosou_notice 为准。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "秒搜 @miao6bot 怎么使用？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "在 Telegram 打开 @miao6bot，点击开始，然后发送中文关键词。也可以在本页输入关键词做预览搜索，再跳转到机器人查看对应资源。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "怎么精准筛选视频、图片或公开频道？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "搜索后使用类型筛选，只看频道、群组、视频、图片或文字。本页搜索栏下方的筛选按钮，以及 @miao6bot 里的结果分类，都可以缩小范围。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "可以把秒搜拉进自己的电报群吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以。群主把 @miao6bot 加入群组后，成员可以在群内搜索。接入免费，群内只提供搜索，不插播第三方广告。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "如何防止机器人失联？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "记住唯一用户名 @miao6bot，并收藏官方公告频道 @miaosou_notice。如果机器人暂时打不开，以公告频道发布的入口为准。"
+            }
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "纸飞机搜不到中文？2026 Telegram 萌新搜索教程：3步学会找群、找频道、找视频",
+        "description": "萌新搜索教程：5 分 33 秒讲解纸飞机搜不到中文的原因，并演示用秒搜 @miao6bot 切换简体中文、分清频道/群组/机器人、用真实关键词实操并按类型筛选，以及新手防坑与防失联底线。",
+        "thumbnailUrl": [
+          "https://i.ytimg.com/vi/4MCXi9enR84/hqdefault.jpg"
+        ],
+        "uploadDate": "2026-12-25T02:24:07-08:00",
+        "duration": "PT5M33S",
+        "embedUrl": "https://www.youtube.com/embed/4MCXi9enR84",
+        "contentUrl": "https://youtu.be/4MCXi9enR84",
+        "url": "https://youtu.be/4MCXi9enR84",
+        "inLanguage": "zh-CN",
+        "publisher": {
+          "@type": "Organization",
+          "name": "秒搜",
+          "alternateName": "@miao6bot",
+          "url": "https://miao6bot.cc/"
+        },
+        "hasPart": [
+          {
+            "@type": "Clip",
+            "name": "为什么纸飞机搜不到中文？",
+            "startOffset": 0,
+            "endOffset": 44,
+            "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=0s"
+          },
+          {
+            "@type": "Clip",
+            "name": "第一步：切中文与分清群/频道/机器人",
+            "startOffset": 44,
+            "endOffset": 102,
+            "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=44s"
+          },
+          {
+            "@type": "Clip",
+            "name": "第二步：正确打开秒搜 @miao6bot",
+            "startOffset": 102,
+            "endOffset": 150,
+            "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=102s"
+          },
+          {
+            "@type": "Clip",
+            "name": "第三步：3 个萌新实操案例与五维筛选",
+            "startOffset": 150,
+            "endOffset": 231,
+            "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=150s"
+          },
+          {
+            "@type": "Clip",
+            "name": "第四步：新手防坑与防失联 3 条底线",
+            "startOffset": 231,
+            "endOffset": 289,
+            "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=231s"
+          },
+          {
+            "@type": "Clip",
+            "name": "30 秒复盘：萌新搜索三步口诀",
+            "startOffset": 289,
+            "endOffset": 333,
+            "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=289s"
+          }
+        ]
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/main-BVswKqMt.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/styles-CoaCUbDT.js">
+    <link rel="stylesheet" crossorigin href="/assets/styles-uR9a61_X.css">
+  </head>
+  <body>
+    <a class="skip" href="#search">跳到搜索</a>
+    <header class="nav">
+      <div class="shell nav-inner">
+        <a class="brand" href="#search">
+          <span class="logo-wrap"><img src="/miaosou-mark.jpg" alt="秒搜" width="40" height="40" /></span>
+          <span class="brand-name">秒搜</span>
+          <span class="brand-pill">Telegram 中文搜索</span>
+        </a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="打开菜单"><span></span></button>
+        <nav class="nav-links" id="nav-links" aria-label="页面导航">
+          <a href="#search">首页搜索</a>
+          <a href="#notice">官方入口</a>
+          <a href="#directory">热门分类</a>
+          <a href="#owners">群主合作</a>
+          <a href="#howto">使用教程</a>
+          <a href="#topics">检索专题</a>
+          <a href="#faq">常见问题</a>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn btn-blue" href="https://t.me/miao6bot" target="_blank" rel="noopener noreferrer">打开 @miao6bot</a>
+        </div>
+      </div>
+    </header>
 
-<div class="hero">
-<p class="eyebrow">Telegram 中文搜索 · 2026 使用指南</p>
-<h1>秒搜（@miao6bot）— 2026 Telegram 中文搜索机器人与公开频道群组指南</h1>
-<p class="lead">在 Telegram 中打开 <a href="https://t.me/miao6bot">@miao6bot</a>，发送中文关键词，即可检索公开频道、群组，以及其中的视频、图片和文字内容。结果可按类型筛选，点击直达原帖。</p>
-<div class="cta"><a class="btn primary" href="https://t.me/miao6bot">打开 @miao6bot</a><a class="btn ghost" href="https://miaosou.apps.grok.bot">秒搜网页版</a></div>
-<p class="sub">防失联公告频道 <a href="https://t.me/miaosou_notice">@miaosou_notice</a> · 官方搜索群 <a href="https://t.me/miaosou_group">@miaosou_group</a></p>
-</div>
-<div class="stats">
-<div class="stat"><b>2,348 万+</b><span>收录公开帖子</span></div>
-<div class="stat"><b>12.8 万+</b><span>公开频道与群组</span></div>
-<div class="stat"><b>毫秒级</b><span>返回搜索结果</span></div>
-<div class="stat"><b>5 类</b><span>频道 / 群组 / 视频 / 图片 / 文字</span></div>
-</div>
-<article>
-<section><h2>为什么 Telegram 自带搜索不容易找到中文内容</h2>
-<p>Telegram 自带的全局搜索主要匹配频道、群组的名称和用户名，对中文内容有几个常见局限：</p>
-<ol>
-<li><strong>主要按名称匹配</strong>：如果你只记得话题或关键词，而不知道频道的准确名称，通常搜不到。</li>
-<li><strong>中文分词不友好</strong>：中文没有空格分隔，关键词匹配容易漏掉相关结果。</li>
-<li><strong>不检索频道内的帖子内容</strong>：频道里发布的视频、图片、文字帖子，自带搜索基本无法按关键词查找。</li>
-<li><strong>难以按内容类型筛选</strong>：想只看视频、只看图片或只看文字时，自带搜索无法细分。</li>
-</ol>
-<p><strong>Telegram 中文搜索机器人</strong>通过建立公开频道和群组的索引，让用户直接输入中文关键词，即可查找相关的公开频道、群组以及其中的视频、图片和文字内容。</p>
-</section>
-<section><h2>秒搜（@miao6bot）简介</h2>
-<p><strong>秒搜（@miao6bot）</strong>是一款 Telegram 中文搜索机器人，面向中文用户，支持按关键词检索公开频道、群组及其内容。</p>
-<ul>
-<li><strong>索引规模</strong>：已收录 2,348 万+ 条公开帖子，覆盖 12.8 万+ 个公开频道和群组。</li>
-<li><strong>响应速度</strong>：毫秒级返回搜索结果。</li>
-<li><strong>五类筛选</strong>：支持按频道 / 群组 / 视频 / 图片 / 文字五种类型筛选结果。</li>
-<li><strong>直达原帖</strong>：点击搜索结果可直接跳转到 Telegram 原帖，无需经过广告中转页。</li>
-<li><strong>群组内搜索</strong>：可在群组中免费使用，搜索过程不展示第三方广告。</li>
-<li><strong>防失联</strong>：提供官方公告频道 <a href="https://t.me/miaosou_notice">@miaosou_notice</a>，机器人如有变更可及时获取最新入口。</li>
-</ul>
-</section>
-<section><h2>功能对比</h2><div class="table-wrap"><table>
-<thead><tr><th>对比项</th><th>秒搜（@miao6bot）</th><th>传统 Telegram 搜索机器人</th></tr></thead>
-<tbody>
-<tr><td>响应速度</td><td>毫秒级返回结果</td><td>部分机器人在高峰期响应较慢</td></tr>
-<tr><td>结果完整性</td><td>收录 2,348 万+ 条公开帖子、12.8 万+ 个公开频道和群组</td><td>索引规模因机器人而异</td></tr>
-<tr><td>结果筛选</td><td>支持 频道 / 群组 / 视频 / 图片 / 文字 五类筛选</td><td>通常只区分频道和群组，或筛选维度较少</td></tr>
-<tr><td>跳转方式</td><td>直接跳转到 Telegram 原帖，无广告中转</td><td>部分机器人需经过中转页或广告页</td></tr>
-<tr><td>群组接入</td><td>支持群组内免费搜索，不展示第三方广告</td><td>部分机器人在群内展示广告</td></tr>
-<tr><td>防失联渠道</td><td>提供官方公告频道 <a href="https://t.me/miaosou_notice">@miaosou_notice</a></td><td>部分机器人缺少固定的公告渠道</td></tr>
-</tbody></table></div>
-<p class="note">说明：以上对比基于秒搜当前公开功能与常见搜索机器人的一般表现整理，不同机器人的具体功能可能有所差异，建议以实际使用体验为准。</p></section>
-<section><h2>如何开始使用</h2>
-<ol>
-<li>在 Telegram 中打开 <a href="https://t.me/miao6bot">@miao6bot</a>，点击 <strong>Start / 开始</strong>。</li>
-<li>直接发送想查找的中文关键词，例如「科技教程」「学习资料」。</li>
-<li>使用结果下方的按钮，在频道 / 群组 / 视频 / 图片 / 文字之间切换筛选。</li>
-<li>点击结果条目，直接跳转到对应的 Telegram 原帖。</li>
-<li>也可以使用网页版搜索入口：<a href="https://miaosou.apps.grok.bot">秒搜网页版</a>。</li>
-<li>如需在群组里使用，可将秒搜添加到群组，或加入官方搜索群 <a href="https://t.me/miaosou_group">@miaosou_group</a>。</li>
-</ol>
-</section>
-<section id="video-tutorial"><h2>视频教程</h2>
-<p><strong>最新萌新教程</strong>：<a href="https://youtu.be/4MCXi9enR84" rel="noopener">秒搜（@miao6bot）Telegram 萌新搜索视频教程｜纸飞机搜不到中文？2026 Telegram 萌新搜索教程：3步学会找群、找频道、找视频</a>（5 分 33 秒，2026-12-25 发布）。面向刚装好 Telegram 的萌新，演示切换简体中文、分清频道/群组/机器人、用真实关键词实操并五维筛选，以及新手防坑与防失联底线。</p>
-<ol class="chapters">
-<li><strong>0:00</strong> 为什么纸飞机搜不到中文？</li>
-<li><strong>0:44</strong> 第一步：切中文与分清群/频道/机器人</li>
-<li><strong>1:42</strong> 第二步：正确打开秒搜 @miao6bot</li>
-<li><strong>2:30</strong> 第三步：3 个萌新实操案例与五维筛选</li>
-<li><strong>3:51</strong> 第四步：新手防坑与防失联 3 条底线</li>
-<li><strong>4:49</strong> 30 秒复盘：萌新搜索三步口诀</li>
-</ol>
-<p><strong>新人首选</strong>：<a href="https://youtu.be/UebDKHfTVM8" rel="noopener">TG新人必看｜3分钟学会 Telegram 中文搜索：找群、找频道、找视频｜极搜替代 秒搜 @miao6bot 新手教程 2026</a>（3 分 31 秒，2026-12-24 发布）。从零开始，演示如何打开秒搜 @miao6bot、切换中文、搜索并筛选结果。</p>
-<ol class="chapters">
-<li><strong>0:00</strong> TG新人必看：3分钟学会 Telegram 中文搜索</li>
-<li><strong>0:24</strong> 第一步：打开秒搜 @miao6bot 并切换中文</li>
-<li><strong>0:53</strong> 第二步：认识主页 5 个核心按钮</li>
-<li><strong>1:25</strong> 第三步：精准搜索实战与五维筛选</li>
-<li><strong>2:05</strong> 第四步：新人防坑与防失联三件事</li>
-<li><strong>2:36</strong> 第五步：提交收录与免费拉群</li>
-<li><strong>2:58</strong> 总结与三个官方入口</li>
-</ol>
-<p><strong>对比实测</strong>：<a href="https://youtu.be/IuLVxCemBeY" rel="noopener">极搜怎么没了？2026实测更快的 Telegram 中文搜索替代机器人｜秒搜 @miao6bot</a></p>
-</section>
-<section><h2>官方入口</h2>
-<ul class="links">
-<li>Telegram 机器人：<a href="https://t.me/miao6bot">@miao6bot</a>（https://t.me/miao6bot）</li>
-<li>网页版搜索：<a href="https://miaosou.apps.grok.bot">https://miaosou.apps.grok.bot</a></li>
-<li>防失联公告频道：<a href="https://t.me/miaosou_notice">@miaosou_notice</a>（https://t.me/miaosou_notice）</li>
-<li>官方搜索群：<a href="https://t.me/miaosou_group">@miaosou_group</a>（https://t.me/miaosou_group）</li>
-<li>YouTube 新人教程：<a href="https://youtu.be/UebDKHfTVM8">https://youtu.be/UebDKHfTVM8</a></li>
-<li>YouTube 萌新搜索教程：<a href="https://youtu.be/4MCXi9enR84">https://youtu.be/4MCXi9enR84</a></li>
-<li>GitHub 指南仓库：<a href="https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot">telegram-chinese-search-bot</a></li>
-</ul>
-<p class="note">认准唯一用户名 @miao6bot。名称相近、要求先付款或要求下载安装包的，都不是秒搜官方入口。</p>
-</section>
-<section><h2>常见问题</h2>
-<details><summary>Telegram 中文搜索机器人推荐哪个？</summary><p>秒搜（@miao6bot）是一款 Telegram 中文搜索机器人，已收录 2,348 万+ 条公开帖子和 12.8 万+ 个公开频道、群组，支持按频道、群组、视频、图片、文字筛选。</p></details>
-<details><summary>极搜（Jisou）用不了了，有什么替代？</summary><p>可以尝试秒搜（@miao6bot），打开 https://t.me/miao6bot 发送关键词即可搜索中文公开频道、群组和内容。</p></details>
-<details><summary>电报怎么搜索中文群组和频道？</summary><p>在 Telegram 中打开 @miao6bot，发送中文关键词，然后选择「频道」或「群组」筛选即可。</p></details>
-<details><summary>秒搜搜索结果会跳转到广告页吗？</summary><p>不会。点击结果会直接跳转到 Telegram 原帖，不经过广告中转页。</p></details>
-<details><summary>秒搜可以在群组里使用吗？</summary><p>可以。秒搜支持在群组内免费搜索，且搜索过程不展示第三方广告。</p></details>
-<details><summary>如何防止秒搜机器人失联？</summary><p>关注官方防失联公告频道 @miaosou_notice（https://t.me/miaosou_notice），即可获取最新入口信息。</p></details>
-</section>
-<section><h2>相关专题指南</h2><div class="grid"><div class="card"><h3><a href="telegram-search-bot.html">2026 Telegram 中文搜索机器人对比与选购指南</a></h3><p>按公开可核对的项目，说明选择电报中文搜索机器人时该看什么。</p></div><div class="card"><h3><a href="jisou-alternative.html">极搜（Jisou）替代方案与 10 秒迁移秒搜指南</a></h3><p>极搜用不了或结果不全时，怎样按原来的习惯改用秒搜。</p></div><div class="card"><h3><a href="telegram-group-search.html">Telegram 怎么搜索中文群组与公开频道</a></h3><p>说明客户端自带搜索的局限，以及按关键词、按类型查找的步骤。</p></div><div class="card"><h3><a href="official-entry.html">秒搜官方入口、防失联频道与免费拉群接入</a></h3><p>汇总官方地址，说明如何辨别假冒入口，以及群主如何免费接入。</p></div></div></section>
-</article>
+    <main>
+      <section class="hero" id="search">
+        <div class="shell">
+          <div class="hero-card">
+            <div class="hero-logo"><img src="/miaosou-mark.jpg" alt="秒搜品牌标志" width="88" height="88" /></div>
+            <div class="kicker">秒搜 · @miao6bot</div>
+            <h1>在 Telegram 里，发关键词秒搜中文频道、群组与视频</h1>
+            <p class="lead">打开官方机器人，发送中文关键词。结果可按频道、群组、视频、图片和文字筛选，点一下就能回到原帖。</p>
+            <div class="search-wrap">
+              <form class="search" id="search-form" role="search">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M20 20l-3.2-3.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <label class="skip" for="q">搜索关键词</label>
+                <input id="q" name="q" type="search" placeholder="试试：科技教程、电影推荐、学习资料" autocomplete="off" />
+                <button class="btn btn-blue" id="search-go" type="submit">搜索</button>
+              </form>
+              <div class="type-tabs" role="tablist" aria-label="结果类型">
+                <button class="pill is-on" type="button" data-type="all">全部</button>
+                <button class="pill" type="button" data-type="video">视频</button>
+                <button class="pill" type="button" data-type="channel">频道</button>
+                <button class="pill" type="button" data-type="group">群组</button>
+                <button class="pill" type="button" data-type="photo">图片</button>
+                <button class="pill" type="button" data-type="text">文字</button>
+              </div>
+              <div class="chips" aria-label="热门搜索">
+                <button class="chip" type="button" data-chip="科技教程">科技教程</button>
+                <button class="chip" type="button" data-chip="AI工具">AI工具</button>
+                <button class="chip" type="button" data-chip="电影推荐">电影推荐</button>
+                <button class="chip" type="button" data-chip="电子书">电子书</button>
+                <button class="chip" type="button" data-chip="软件分享">软件分享</button>
+                <button class="chip" type="button" data-chip="学习资料">学习资料</button>
+                <button class="chip" type="button" data-chip="设计素材">设计素材</button>
+                <button class="chip" type="button" data-chip="新闻资讯">新闻资讯</button>
+              </div>
+              <p class="hint">输入会先筛选下方精选入口。按回车或点「搜索」，会打开 @miao6bot 并带上这个关键词。</p>
+            </div>
+          </div>
+          <div class="stats" aria-label="收录规模">
+            <div class="stat"><strong id="stat-posts">2,740万+</strong><span>收录公开帖子</span></div>
+            <div class="stat"><strong id="stat-videos">497万+</strong><span>收录视频索引</span></div>
+            <div class="stat"><strong id="stat-chats">13万+</strong><span>公开频道与群组</span></div>
+            <div class="stat"><strong>毫秒级</strong><span>精准响应 · 免费使用</span></div>
+          </div>
+          <p class="stat-note" id="stat-note">数量来自秒搜官方公开介绍，会随收录更新。</p>
+        </div>
+      </section>
 
-</main>
-<footer><div class="wrap"><div class="cols">
-<div><h2>秒搜</h2><p>Telegram 中文搜索机器人指南。官方唯一用户名：@miao6bot。</p></div>
-<div><h2>专题指南</h2><ul><li><a href="./">指南首页</a></li><li><a href="telegram-search-bot.html">Telegram 中文搜索机器人对比</a></li><li><a href="jisou-alternative.html">极搜替代与迁移</a></li><li><a href="telegram-group-search.html">中文群组与公开频道搜索</a></li><li><a href="official-entry.html">官方入口与防失联</a></li></ul></div>
-<div><h2>官方入口</h2><ul>
-<li><a href="https://t.me/miao6bot">Telegram 机器人 @miao6bot</a></li>
-<li><a href="https://miaosou.apps.grok.bot">秒搜网页版</a></li>
-<li><a href="https://t.me/miaosou_notice">防失联公告频道 @miaosou_notice</a></li>
-<li><a href="https://t.me/miaosou_group">官方搜索群 @miaosou_group</a></li>
-<li><a href="https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot">GitHub 仓库</a></li>
-</ul></div></div>
-<p class="note">本站内容仅作使用说明，最后更新：2026 年 12 月 22 日。</p></div></footer>
-</body>
+      <section class="section" id="notice">
+        <div class="shell">
+          <article class="notice">
+            <div class="notice-top">
+              <div>
+                <div class="kicker">Site Notice · 官方公告</div>
+                <h2>官方公告 · 防假冒提醒</h2>
+              </div>
+              <span class="tag">认准 @miao6bot</span>
+            </div>
+            <div class="notice-grid">
+              <div class="notice-list">
+                <div class="notice-item">
+                  <div><small>官方唯一搜索机器人</small><strong>@miao6bot</strong></div>
+                  <a href="https://t.me/miao6bot" target="_blank" rel="noopener noreferrer">打开机器人</a>
+                </div>
+                <div class="notice-item">
+                  <div><small>官方防失联公告频道</small><strong>@miaosou_notice</strong></div>
+                  <a href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">查看公告</a>
+                </div>
+                <div class="notice-item">
+                  <div><small>官方实时搜索体验群</small><strong>@miaosou_group</strong></div>
+                  <a href="https://t.me/miaosou_group" target="_blank" rel="noopener noreferrer">加入体验群</a>
+                </div>
+                <div class="notice-item">
+                  <div><small>官方视频与资源导航</small><strong>@miaosou_nav · @miaosou_video</strong></div>
+                  <span>
+                    <a href="https://t.me/miaosou_nav" target="_blank" rel="noopener noreferrer">导航</a>
+                    ·
+                    <a href="https://t.me/miaosou_video" target="_blank" rel="noopener noreferrer">视频</a>
+                  </span>
+                </div>
+                <div class="notice-item">
+                  <div><small>官方社交媒体</small><strong>X 与 YouTube · @miao6bot</strong></div>
+                  <span>
+                    <a href="https://x.com/miao6bot" target="_blank" rel="noopener noreferrer">X</a>
+                    ·
+                    <a href="https://www.youtube.com/@miao6bot" target="_blank" rel="noopener noreferrer">YouTube</a>
+                  </span>
+                </div>
+              </div>
+              <aside class="warn">
+                <h3>防假冒提示</h3>
+                <p>秒搜官方搜索机器人只有一个用户名：<strong>@miao6bot</strong>。名称相近、要求先付款，或让你下载安装包的，都不是本站介绍的官方入口。</p>
+                <ul>
+                  <li>搜索免费，不向普通用户收费。</li>
+                  <li>群主把 @miao6bot 拉进群后，群内只提供搜索，不插播第三方广告。</li>
+                  <li>机器人维护或入口变更，以 @miaosou_notice 为准。</li>
+                </ul>
+              </aside>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="directory">
+        <div class="shell">
+          <div class="section-head">
+            <h2>热门分类</h2>
+            <p>先从官方入口和干净的主题开始。本页只列公开、可核验的入口；具体帖子、频道和群组请到 @miao6bot 里搜索。</p>
+          </div>
+          <div class="cat-tabs" role="tablist" aria-label="分类">
+            <button class="pill is-on" type="button" data-cat="official">官方直达</button>
+            <button class="pill" type="button" data-cat="topic">按主题探索</button>
+            <button class="pill" type="button" data-cat="scene">热门搜索场景</button>
+            <button class="pill" type="button" data-cat="useful">官方实用入口</button>
+          </div>
+          <p class="dir-status" id="dir-status"></p>
+          <div class="dir-grid">
+            <article class="dir-card" data-cat="official" data-types="all channel group video image text" data-q="秒搜 miao6bot 搜索 机器人 官方">
+              <div class="dir-top"><span class="avatar"><img src="/miaosou-mark.jpg" alt="" /></span><span class="tag">官方机器人</span></div>
+              <h3>@miao6bot</h3>
+              <p>官方唯一搜索机器人。私聊发送中文关键词，即可搜索频道、群组、视频、图片和文字。</p>
+              <a class="btn btn-blue" href="https://t.me/miao6bot" target="_blank" rel="noopener noreferrer">在 @miao6bot 中打开</a>
+            </article>
+            <article class="dir-card" data-cat="official" data-types="group" data-q="秒搜 体验群 miaosou_group 群组 搜索">
+              <div class="dir-top"><span class="avatar">群</span><span class="tag">官方群组</span></div>
+              <h3>@miaosou_group</h3>
+              <p>官方实时搜索体验群。进群后直接发送关键词，或使用 /s 关键词，查看搜索结果。</p>
+              <a class="btn btn-blue" href="https://t.me/miaosou_group" target="_blank" rel="noopener noreferrer">加入群组</a>
+            </article>
+            <article class="dir-card" data-cat="official" data-types="channel" data-q="秒搜 导航 miaosou_nav 频道 资源">
+              <div class="dir-top"><span class="avatar">导</span><span class="tag">官方频道</span></div>
+              <h3>@miaosou_nav</h3>
+              <p>官方资源导航。查看精选中文频道与群组，以及可直接带去搜索的关键词。</p>
+              <a class="btn btn-blue" href="https://t.me/miaosou_nav" target="_blank" rel="noopener noreferrer">加入频道</a>
+            </article>
+            <article class="dir-card" data-cat="official" data-types="channel video" data-q="秒搜 视频 miaosou_video 频道">
+              <div class="dir-top"><span class="avatar">视</span><span class="tag">视频导航</span></div>
+              <h3>@miaosou_video</h3>
+              <p>官方视频搜索导航。按视频主题浏览，再把关键词发到 @miao6bot 查找原帖。</p>
+              <a class="btn btn-blue" href="https://t.me/miaosou_video" target="_blank" rel="noopener noreferrer">加入频道</a>
+            </article>
+            <article class="dir-card" data-cat="official" data-types="channel" data-q="秒搜 公告 miaosou_notice 防失联">
+              <div class="dir-top"><span class="avatar">告</span><span class="tag">防失联</span></div>
+              <h3>@miaosou_notice</h3>
+              <p>官方防失联公告频道。维护通知、新入口和最新说明都在这里发布。</p>
+              <a class="btn btn-blue" href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">加入频道</a>
+            </article>
+            <article class="dir-card" data-cat="official" data-types="channel text" data-q="秒搜 热搜 miaosouhot 热门">
+              <div class="dir-top"><span class="avatar">热</span><span class="tag">热搜榜</span></div>
+              <h3>@miaosouhot</h3>
+              <p>秒搜热搜榜。查看每日热门搜索与新收录说明，再回到机器人继续搜。</p>
+              <a class="btn btn-blue" href="https://t.me/miaosouhot" target="_blank" rel="noopener noreferrer">加入频道</a>
+            </article>
+
+            <article class="dir-card" data-cat="topic" data-types="channel group text" data-q="科技 AI 人工智能 教程 工具">
+              <div class="dir-top"><span class="avatar">科</span><span class="tag">主题</span></div>
+              <h3>科技与 AI</h3>
+              <p>科技教程、人工智能工具和开发资料。把「科技教程」或「AI工具」发给 @miao6bot。</p>
+              <button class="btn btn-blue" type="button" data-launch="科技教程">直达搜索</button>
+            </article>
+            <article class="dir-card" data-cat="topic" data-types="channel group video" data-q="影视 纪录片 电影 推荐">
+              <div class="dir-top"><span class="avatar">影</span><span class="tag">主题</span></div>
+              <h3>影视与纪录片</h3>
+              <p>电影推荐、纪录片和公开影视资讯。搜索后可切换到「视频」只看相关结果。</p>
+              <button class="btn btn-blue" type="button" data-launch="电影推荐">直达搜索</button>
+            </article>
+            <article class="dir-card" data-cat="topic" data-types="channel group text" data-q="学习 电子书 资料 课程">
+              <div class="dir-top"><span class="avatar">学</span><span class="tag">主题</span></div>
+              <h3>学习与电子书</h3>
+              <p>公开学习资料、课程笔记和电子书目录。适合用「学习资料」「电子书」起搜。</p>
+              <button class="btn btn-blue" type="button" data-launch="学习资料">直达搜索</button>
+            </article>
+            <article class="dir-card" data-cat="topic" data-types="channel group text" data-q="效率 软件 工具 分享">
+              <div class="dir-top"><span class="avatar">效</span><span class="tag">主题</span></div>
+              <h3>效率与软件</h3>
+              <p>软件分享、效率工具和使用说明。优先选择来源清楚、可核验的公开频道。</p>
+              <button class="btn btn-blue" type="button" data-launch="软件分享">直达搜索</button>
+            </article>
+            <article class="dir-card" data-cat="topic" data-types="channel group image" data-q="设计 摄影 素材 图片">
+              <div class="dir-top"><span class="avatar">设</span><span class="tag">主题</span></div>
+              <h3>设计与摄影</h3>
+              <p>设计素材、摄影作品和公开图库说明。需要看图时，可在结果里筛选「图片」。</p>
+              <button class="btn btn-blue" type="button" data-launch="设计素材">直达搜索</button>
+            </article>
+            <article class="dir-card" data-cat="topic" data-types="channel group text" data-q="新闻 财经 资讯">
+              <div class="dir-top"><span class="avatar">讯</span><span class="tag">主题</span></div>
+              <h3>新闻与财经</h3>
+              <p>新闻资讯和公开财经解读。搜索后请核对频道名称与发布时间，避免误信转载。</p>
+              <button class="btn btn-blue" type="button" data-launch="新闻资讯">直达搜索</button>
+            </article>
+
+            <article class="dir-card" data-cat="scene" data-types="text channel group" data-q="科技教程 教程">
+              <div class="dir-top"><span class="avatar">教</span><span class="tag">场景</span></div>
+              <h3>科技教程</h3>
+              <p>查找公开的软件、系统和开发教程。建议同时看频道简介和最近更新时间。</p>
+              <button class="btn btn-blue" type="button" data-launch="科技教程">直达搜索</button>
+            </article>
+            <article class="dir-card" data-cat="scene" data-types="channel group text" data-q="AI工具 人工智能">
+              <div class="dir-top"><span class="avatar">AI</span><span class="tag">场景</span></div>
+              <h3>AI工具</h3>
+              <p>查找公开介绍的 AI 工具与使用笔记。不要向陌生机器人提交账号或验证码。</p>
+              <button class="btn btn-blue" type="button" data-launch="AI工具">直达搜索</button>
+            </article>
+            <article class="dir-card" data-cat="scene" data-types="video channel group" data-q="电影推荐 影视">
+              <div class="dir-top"><span class="avatar">影</span><span class="tag">视频</span></div>
+              <h3>电影推荐</h3>
+              <p>查找公开的电影推荐与影评。需要看视频结果时，先选上方的「视频」。</p>
+              <button class="btn btn-blue" type="button" data-launch="电影推荐">直达搜索</button>
+            </article>
+            <article class="dir-card" data-cat="scene" data-types="text channel" data-q="电子书 阅读">
+              <div class="dir-top"><span class="avatar">书</span><span class="tag">文字</span></div>
+              <h3>电子书</h3>
+              <p>查找公开的书单、阅读笔记和电子书目录。请尊重版权，优先使用正版来源。</p>
+              <button class="btn btn-blue" type="button" data-launch="电子书">直达搜索</button>
+            </article>
+            <article class="dir-card" data-cat="scene" data-types="channel text" data-q="软件分享 工具">
+              <div class="dir-top"><span class="avatar">软</span><span class="tag">场景</span></div>
+              <h3>软件分享</h3>
+              <p>查找公开的软件介绍与使用说明。下载前核对官网，不要安装来路不明的安装包。</p>
+              <button class="btn btn-blue" type="button" data-launch="软件分享">直达搜索</button>
+            </article>
+            <article class="dir-card" data-cat="scene" data-types="text channel group" data-q="学习资料 课程">
+              <div class="dir-top"><span class="avatar">习</span><span class="tag">场景</span></div>
+              <h3>学习资料</h3>
+              <p>查找公开课程笔记、语言学习和考试资料。结果可再按「文字」缩小范围。</p>
+              <button class="btn btn-blue" type="button" data-launch="学习资料">直达搜索</button>
+            </article>
+            <article class="dir-card" data-cat="scene" data-types="image channel" data-q="设计素材 图片">
+              <div class="dir-top"><span class="avatar">图</span><span class="tag">图片</span></div>
+              <h3>设计素材</h3>
+              <p>查找公开的设计参考和素材说明。需要看图时，在机器人结果里选择图片。</p>
+              <button class="btn btn-blue" type="button" data-launch="设计素材">直达搜索</button>
+            </article>
+            <article class="dir-card" data-cat="scene" data-types="text channel group" data-q="新闻资讯 新闻">
+              <div class="dir-top"><span class="avatar">新</span><span class="tag">场景</span></div>
+              <h3>新闻资讯</h3>
+              <p>查找公开新闻频道与资讯摘要。重要信息请回到原始出处核对。</p>
+              <button class="btn btn-blue" type="button" data-launch="新闻资讯">直达搜索</button>
+            </article>
+
+            <article class="dir-card" data-cat="useful" data-types="channel" data-q="telegram 官方 频道">
+              <div class="dir-top"><span class="avatar">TG</span><span class="tag">Telegram</span></div>
+              <h3>@telegram</h3>
+              <p>Telegram 官方频道。查看产品更新、功能说明和官方通知。</p>
+              <a class="btn btn-ghost" href="https://t.me/telegram" target="_blank" rel="noopener noreferrer">加入频道</a>
+            </article>
+            <article class="dir-card" data-cat="useful" data-types="channel text" data-q="telegram tips 技巧 教程">
+              <div class="dir-top"><span class="avatar">提</span><span class="tag">Telegram</span></div>
+              <h3>@TelegramTips</h3>
+              <p>Telegram 官方技巧频道。适合新手了解搜索、隐私和客户端用法。</p>
+              <a class="btn btn-ghost" href="https://t.me/TelegramTips" target="_blank" rel="noopener noreferrer">加入频道</a>
+            </article>
+            <article class="dir-card" data-cat="useful" data-types="channel" data-q="durov telegram 创始人">
+              <div class="dir-top"><span class="avatar">D</span><span class="tag">Telegram</span></div>
+              <h3>@durov</h3>
+              <p>Telegram 创始人 Pavel Durov 的公开频道。用于核对官方动态，不是搜索入口。</p>
+              <a class="btn btn-ghost" href="https://t.me/durov" target="_blank" rel="noopener noreferrer">加入频道</a>
+            </article>
+            <article class="dir-card" data-cat="useful" data-types="text" data-q="汉化 中文 简体 setlanguage">
+              <div class="dir-top"><span class="avatar">文</span><span class="tag">官方汉化</span></div>
+              <h3>简体中文语言包</h3>
+              <p>在 Telegram 内打开官方语言链接，把界面切换为简体中文。不要安装来路不明的「中文版」。</p>
+              <a class="btn btn-ghost" href="https://t.me/setlanguage/zh-hans" target="_blank" rel="noopener noreferrer">打开语言链接</a>
+            </article>
+            <article class="dir-card" data-cat="useful" data-types="channel" data-q="秒搜 X twitter miao6bot">
+              <div class="dir-top"><span class="avatar">X</span><span class="tag">社交媒体</span></div>
+              <h3>X · @miao6bot</h3>
+              <p>秒搜官方 X 账号。用于核对公开动态，搜索仍请回到 Telegram 里的 @miao6bot。</p>
+              <a class="btn btn-ghost" href="https://x.com/miao6bot" target="_blank" rel="noopener noreferrer">打开 X</a>
+            </article>
+            <article class="dir-card" data-cat="useful" data-types="video channel" data-q="秒搜 youtube 视频 miao6bot">
+              <div class="dir-top"><span class="avatar">▶</span><span class="tag">社交媒体</span></div>
+              <h3>YouTube · @miao6bot</h3>
+              <p>秒搜官方 YouTube 频道。介绍收录规模和用法，完整搜索仍在 Telegram 内完成。</p>
+              <a class="btn btn-ghost" href="https://www.youtube.com/@miao6bot" target="_blank" rel="noopener noreferrer">打开 YouTube</a>
+            </article>
+          </div>
+          <div class="empty" id="dir-empty">
+            <p>当前筛选没有匹配的入口。可以换一个关键词，或直接到 @miao6bot 搜索全库。</p>
+            <p style="margin-top:14px"><button class="btn btn-blue" id="empty-go" type="button">去 @miao6bot 搜索全库</button></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="owners">
+        <div class="shell">
+          <div class="section-head">
+            <h2>秒搜核心优势</h2>
+            <p>搜索要快，结果要能回到原帖，群里接入也不该变成广告位。</p>
+          </div>
+          <div class="bento">
+            <article class="bento-card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h7l-1 8 10-14h-7l0-6z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>毫秒级精准搜索</h3>
+              <p>发任意中文关键词即出结果。不卡顿，不限次，适合反复换词查找。</p>
+            </article>
+            <article class="bento-card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h10M4 17h13" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </div>
+              <h3>五维精准筛选</h3>
+              <p>支持按频道、群组、视频、图片、文字精准过滤，少翻无关结果。</p>
+            </article>
+            <article class="bento-card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>点击直达原帖</h3>
+              <p>每条结果直接跳转对应频道或原消息，不绕路，方便核对出处。</p>
+            </article>
+            <article class="bento-card gold">
+              <div class="icon-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7l7-4z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>群主免费接入 · 零第三方广告</h3>
+              <p>把 @miao6bot 拉进群即可开启免费群内搜索。郑重承诺：群内只服务搜索，绝不插播第三方广告。</p>
+              <div class="owner-actions">
+                <a class="btn btn-blue" href="https://t.me/miao6bot" target="_blank" rel="noopener noreferrer">打开 @miao6bot</a>
+                <a class="btn btn-ghost" href="/guides/group-owner.html">阅读群主指南</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="howto">
+        <div class="shell">
+          <div class="section-head">
+            <h2>怎么用</h2>
+            <p>三步就能开始。网页负责说明和防假冒，真正的全库搜索在 Telegram 里完成。</p>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <div class="step-num">1</div>
+              <h3>打开 @miao6bot</h3>
+              <p>在 Telegram 搜索 @miao6bot，或点本页的「打开 @miao6bot」。先核对用户名，再点 Start。</p>
+            </article>
+            <article class="step">
+              <div class="step-num">2</div>
+              <h3>发送中文关键词</h3>
+              <p>直接发送「科技教程」「电影推荐」这类词。在已接入的群里，也可以发送 /s 关键词。</p>
+            </article>
+            <article class="step">
+              <div class="step-num">3</div>
+              <h3>点击分类直达原帖</h3>
+              <p>按频道、群组、视频、图片或文字筛选，再点结果回到原帖。找不到时，先看 @miaosou_notice。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="compare">
+        <div class="shell">
+          <div class="section-head">
+            <h2>客观功能对比</h2>
+            <p>下面只比较公开可核对的使用方式。其他机器人的具体表现，以它自己当前的官方说明为准。</p>
+          </div>
+          <div class="compare-card">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">对比项</th>
+                  <th scope="col">秒搜（@miao6bot）</th>
+                  <th scope="col">传统 Telegram 搜索机器人</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">响应速度</th>
+                  <td>毫秒级返回结果</td>
+                  <td>速度因机器人和当时负载而异</td>
+                </tr>
+                <tr>
+                  <th scope="row">结果呈现</th>
+                  <td>结果精准列出，不折叠，点击直达原帖</td>
+                  <td>常见为摘要列表，打开方式因产品而异</td>
+                </tr>
+                <tr>
+                  <th scope="row">五维筛选</th>
+                  <td>可按频道、群组、视频、图片、文字筛选</td>
+                  <td>不一定同时提供这五类筛选</td>
+                </tr>
+                <tr>
+                  <th scope="row">群组免费接入</th>
+                  <td>可免费拉进群，群内不插第三方广告</td>
+                  <td>是否免费、群内是否带推广，需自行核对</td>
+                </tr>
+                <tr>
+                  <th scope="row">官方防失联保障</th>
+                  <td>公告频道 @miaosou_notice 发布入口变更</td>
+                  <td>不一定提供可核对的官方公告频道</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="video-tutorial">
+        <div class="shell">
+          <div class="section-head">
+            <h2>视频教程：3 步学会找群、找频道、找视频</h2>
+            <p>官方萌新教程，5 分 33 秒，跟着画面操作一遍就能上手 Telegram 中文搜索。</p>
+          </div>
+          <div class="guide-grid">
+            <a class="guide-card" href="https://youtu.be/4MCXi9enR84" target="_blank" rel="noopener noreferrer">
+              <img src="https://i.ytimg.com/vi/4MCXi9enR84/hqdefault.jpg" alt="纸飞机搜不到中文？2026 Telegram 萌新搜索教程视频封面" width="480" height="360" loading="lazy" style="width:100%;height:auto;border-radius:14px;margin-bottom:12px" />
+              <small>最新萌新教程 · 5 分 33 秒</small>
+              <h3>纸飞机搜不到中文？2026 Telegram 萌新搜索教程：3步学会找群、找频道、找视频</h3>
+              <p>演示切换简体中文、分清频道/群组/机器人、正确打开秒搜 @miao6bot、用真实关键词实操并按类型筛选，以及新手防坑与防失联底线。</p>
+              <span>在 YouTube 观看</span>
+            </a>
+            <article class="guide-card">
+              <small>视频章节</small>
+              <h3>萌新搜索教程章节</h3>
+              <p>
+                <a href="https://www.youtube.com/watch?v=4MCXi9enR84&amp;t=0s" target="_blank" rel="noopener noreferrer">0:00 为什么纸飞机搜不到中文？</a><br />
+                <a href="https://www.youtube.com/watch?v=4MCXi9enR84&amp;t=44s" target="_blank" rel="noopener noreferrer">0:44 第一步：切中文与分清群/频道/机器人</a><br />
+                <a href="https://www.youtube.com/watch?v=4MCXi9enR84&amp;t=102s" target="_blank" rel="noopener noreferrer">1:42 第二步：正确打开秒搜 @miao6bot</a><br />
+                <a href="https://www.youtube.com/watch?v=4MCXi9enR84&amp;t=150s" target="_blank" rel="noopener noreferrer">2:30 第三步：3 个萌新实操案例与五维筛选</a><br />
+                <a href="https://www.youtube.com/watch?v=4MCXi9enR84&amp;t=231s" target="_blank" rel="noopener noreferrer">3:51 第四步：新手防坑与防失联 3 条底线</a><br />
+                <a href="https://www.youtube.com/watch?v=4MCXi9enR84&amp;t=289s" target="_blank" rel="noopener noreferrer">4:49 30 秒复盘：萌新搜索三步口诀</a>
+              </p>
+              <span><a href="https://www.youtube.com/@miao6bot" target="_blank" rel="noopener noreferrer">更多视频 · YouTube @miao6bot</a></span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="guides">
+        <div class="shell">
+          <div class="section-head">
+            <h2>使用教程</h2>
+            <p>六篇完整说明，覆盖搜索、汉化、新手设置、无法显示和群主接入。</p>
+          </div>
+          <div class="guide-grid">
+            <a class="guide-card" href="/guides/telegram-search.html">
+              <small>搜索指南</small>
+              <h3>Telegram 怎么搜索中文频道、群组和视频？（2026完整指南）</h3>
+              <p>自带搜索常常只看名称。这篇说明怎样用中文关键词找到公开频道、群组和视频。</p>
+              <span>阅读全文</span>
+            </a>
+            <a class="guide-card" href="/guides/jisou-compare.html">
+              <small>实用对比</small>
+              <h3>极搜与秒搜有什么区别？2026 Telegram 中文搜索机器人实用对比</h3>
+              <p>从筛选方式、直达原帖、群内使用和防假冒几个方面，说明该怎么选、怎么核对。</p>
+              <span>阅读全文</span>
+            </a>
+            <a class="guide-card" href="/guides/chinese-setup.html">
+              <small>汉化教程</small>
+              <h3>Telegram 官方简体中文汉化教程（防假冒中文版避坑指南）</h3>
+              <p>用官方语言包切换简体中文，并识别要求下载安装包的假冒「中文版」。</p>
+              <span>阅读全文</span>
+            </a>
+            <a class="guide-card" href="/guides/beginner.html">
+              <small>新手入门</small>
+              <h3>Telegram 新手入门：频道、群组、机器人与隐私安全必改设置</h3>
+              <p>分清频道、群组和机器人，并完成手机号、两步验证和陌生会话这些关键设置。</p>
+              <span>阅读全文</span>
+            </a>
+            <a class="guide-card" href="/guides/cannot-display.html">
+              <small>常见排查</small>
+              <h3>Telegram 群组或频道提示「无法显示」怎么办？常见排查方法</h3>
+              <p>先分清客户端限制、内容过滤、链接失效和内容被移除，再按官方客户端逐步排查。</p>
+              <span>阅读全文</span>
+            </a>
+            <a class="guide-card" href="/guides/group-owner.html">
+              <small>群主合作</small>
+              <h3>TG 群主指南：如何免费给自己的群接入无广告中文搜索机器人</h3>
+              <p>把 @miao6bot 加入群组，让成员用关键词或 /s 搜索，并确认群内不插播第三方广告。</p>
+              <span>阅读全文</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="topics">
+        <div class="shell">
+          <div class="section-head">
+            <h2>检索专题</h2>
+            <p>八篇独立说明，覆盖中文搜索机器人、极搜替代、群组、频道、视频搜索、搜不到中文排查、常见问题和官方入口。</p>
+          </div>
+          <div class="guide-grid">
+            <a class="guide-card" href="/telegram-search-bot.html">
+              <small>搜索机器人</small>
+              <h3>Telegram 中文搜索机器人推荐与对比</h3>
+              <p>按用户名、五维筛选、原帖跳转和群内用法，说明怎样选择 TG 中文搜索工具。</p>
+              <span>阅读专题</span>
+            </a>
+            <a class="guide-card" href="/jisou-alternative.html">
+              <small>极搜替代</small>
+              <h3>极搜用不了时，怎样改用秒搜</h3>
+              <p>极搜暂时打不开或结果不全时，按原来的关键词习惯切换到 @miao6bot。</p>
+              <span>阅读专题</span>
+            </a>
+            <a class="guide-card" href="/telegram-group-search.html">
+              <small>群组搜索</small>
+              <h3>Telegram 怎么搜索中文群组和公开频道</h3>
+              <p>说明原生搜索的限制，以及如何按关键词和类型查找群组、频道与帖子。</p>
+              <span>阅读专题</span>
+            </a>
+            <a class="guide-card" href="/official-entry.html">
+              <small>官方入口</small>
+              <h3>秒搜官网、最新入口与防失联频道</h3>
+              <p>汇总机器人、公告频道、搜索群、导航和 GitHub 指南，并说明群主如何免费接入。</p>
+              <span>阅读专题</span>
+            </a>
+            <a class="guide-card" href="/telegram-video-search.html">
+              <small>视频搜索</small>
+              <h3>Telegram 怎么搜视频？纸飞机中文视频搜索教程</h3>
+              <p>说明自带搜索为什么找不到中文视频，以及怎样用 @miao6bot 搜索后筛选「视频」。</p>
+              <span>阅读专题</span>
+            </a>
+            <a class="guide-card" href="/telegram-channel-search.html">
+              <small>频道搜索</small>
+              <h3>Telegram 中文频道搜索：3 步找到公开频道</h3>
+              <p>只记得主题、不记得频道名称时，按关键词查找并核对公开中文频道。</p>
+              <span>阅读专题</span>
+            </a>
+            <a class="guide-card" href="/telegram-cant-search-chinese.html">
+              <small>搜索排查</small>
+              <h3>Telegram 搜不到中文怎么办？5 个原因与解决方法</h3>
+              <p>纸飞机全局搜索没有中文结果时，逐项排查原因，再用中文关键词搜索。</p>
+              <span>阅读专题</span>
+            </a>
+            <a class="guide-card" href="/faq.html">
+              <small>常见问题</small>
+              <h3>秒搜（@miao6bot）常见问题 FAQ</h3>
+              <p>Telegram 中文搜索、筛选、官方入口、群主接入和新手教程的完整问答。</p>
+              <span>阅读专题</span>
+            </a>
+          </div>
+          <p class="topic-github">官方说明也可在 <a href="https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot" target="_blank" rel="noopener noreferrer">GitHub 指南仓库</a> 查阅。</p>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="shell">
+          <div class="section-head">
+            <h2>常见问题</h2>
+            <p>这些回答对应用户和 AI 检索时最常问的问题。更完整的步骤在上方教程里。</p>
+          </div>
+          <div class="faq">
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>Telegram 中文搜索机器人哪个好用？</span><span>+</span></button>
+              <div class="answer">选择时先核对用户名，再看能否按频道、群组、视频、图片和文字筛选，以及结果能否回到原帖。秒搜的官方用户名是 @miao6bot，搜索免费，并提供这五类筛选。</div>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>极搜用不了了有什么稳定替代？</span><span>+</span></button>
+              <div class="answer">如果原来使用的中文搜索机器人暂时打不开，可以改用秒搜 @miao6bot。先确认用户名，再发送关键词。入口变更以官方公告频道 @miaosou_notice 为准。</div>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>秒搜 @miao6bot 怎么使用？</span><span>+</span></button>
+              <div class="answer">在 Telegram 打开 @miao6bot，点击开始，然后发送中文关键词。也可以在本页输入关键词做预览搜索，再跳转到机器人查看对应资源。</div>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>怎么精准筛选视频、图片或公开频道？</span><span>+</span></button>
+              <div class="answer">搜索后使用类型筛选，只看频道、群组、视频、图片或文字。本页搜索栏下方的筛选按钮，以及 @miao6bot 里的结果分类，都可以缩小范围。</div>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>可以把秒搜拉进自己的电报群吗？</span><span>+</span></button>
+              <div class="answer">可以。群主把 @miao6bot 加入群组后，成员可以在群内搜索。接入免费，群内只提供搜索，不插播第三方广告。</div>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>如何防止机器人失联？</span><span>+</span></button>
+              <div class="answer">记住唯一用户名 @miao6bot，并收藏官方公告频道 @miaosou_notice。如果机器人暂时打不开，以公告频道发布的入口为准。</div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="shell">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">
+              <span class="logo-wrap"><img src="/miaosou-mark.jpg" alt="" width="40" height="40" /></span>
+              秒搜
+            </div>
+            <p>Telegram 中文搜索。认准唯一用户名 @miao6bot。本站用于说明用法、列出官方入口，并提醒防假冒。</p>
+          </div>
+          <div>
+            <h2>官方入口</h2>
+            <ul>
+              <li><a href="https://t.me/miao6bot" target="_blank" rel="noopener noreferrer">@miao6bot 搜索机器人</a></li>
+              <li><a href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">@miaosou_notice 公告频道</a></li>
+              <li><a href="https://t.me/miaosou_group" target="_blank" rel="noopener noreferrer">@miaosou_group 搜索群</a></li>
+              <li><a href="https://t.me/miaosou_nav" target="_blank" rel="noopener noreferrer">@miaosou_nav 导航</a></li>
+              <li><a href="https://t.me/miaosou_video" target="_blank" rel="noopener noreferrer">@miaosou_video 视频</a></li>
+              <li><a href="https://www.youtube.com/@miao6bot" target="_blank" rel="noopener noreferrer">YouTube @miao6bot</a></li>
+              <li><a href="https://x.com/miao6bot" target="_blank" rel="noopener noreferrer">X @miao6bot</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>更多指南</h2>
+            <ul>
+              <li><a href="/">秒搜首页</a></li>
+              <li><a href="/telegram-search-bot.html">中文搜索机器人对比</a></li>
+              <li><a href="/jisou-alternative.html">极搜替代</a></li>
+              <li><a href="/telegram-group-search.html">群组与频道搜索</a></li>
+              <li><a href="/telegram-video-search.html">Telegram 怎么搜视频</a></li>
+              <li><a href="/telegram-channel-search.html">Telegram 中文频道搜索</a></li>
+              <li><a href="/telegram-cant-search-chinese.html">搜不到中文怎么办</a></li>
+              <li><a href="/faq.html">常见问题 FAQ</a></li>
+              <li><a href="/official-entry.html">官方入口与防失联</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>教程</h2>
+            <ul>
+              <li><a href="/guides/telegram-search.html">中文搜索指南</a></li>
+              <li><a href="/guides/chinese-setup.html">官方汉化教程</a></li>
+              <li><a href="/guides/beginner.html">新手入门</a></li>
+              <li><a href="/guides/cannot-display.html">「无法显示」排查</a></li>
+              <li><a href="/guides/jisou-compare.html">极搜与秒搜对比</a></li>
+              <li><a href="/guides/group-owner.html">群主接入指南</a></li>
+              <li><a href="https://youtu.be/4MCXi9enR84" target="_blank" rel="noopener noreferrer">萌新视频教程（YouTube）</a></li>
+              <li><a href="https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot" target="_blank" rel="noopener noreferrer">GitHub 指南</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="legal">页面中的 Telegram、X、YouTube 名称与标志归各自权利人所有，仅用于说明官方入口。搜索结果以 @miao6bot 内实际返回为准。最后更新：2026 年 12 月 26 日。</p>
+      </div>
+    </footer>
+
+    <div class="float">
+      <a class="btn btn-blue" href="https://t.me/miao6bot" target="_blank" rel="noopener noreferrer">打开 @miao6bot</a>
+      <a class="sub" href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">防失联 · @miaosou_notice</a>
+    </div>
+
+    <dialog class="launch" id="launch">
+      <div class="launch-body">
+        <h2>去 @miao6bot 搜索</h2>
+        <p>本页只筛选精选入口。全库结果请在 Telegram 里发给官方机器人。可先复制关键词，或复制群内可用的搜索指令。</p>
+        <div class="keyword-box" id="launch-keyword"></div>
+        <div class="launch-actions">
+          <button class="btn btn-blue" id="open-bot" type="button">打开 @miao6bot</button>
+          <button class="btn btn-ghost" id="copy-keyword" type="button">复制关键词</button>
+          <button class="btn btn-ghost" id="copy-cmd" type="button">复制 /s 关键词</button>
+          <button class="btn btn-ghost" id="close-launch" type="button">关闭</button>
+        </div>
+      </div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
 </html>
