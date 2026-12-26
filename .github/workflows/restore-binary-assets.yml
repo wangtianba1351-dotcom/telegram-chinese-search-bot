@@ -1,0 +1,40 @@
+name: restore-binary-assets
+
+# One-time helper: the GitHub connector can only write UTF-8 text, so the image
+# assets migrated from miaosou.apps.grok.bot were committed as base64 in
+# assets-src/. This workflow decodes them into docs/ as real binary files.
+on:
+  push:
+    branches: [main]
+    paths:
+      - assets-src/**
+      - .github/workflows/restore-binary-assets.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode binary assets into docs/
+        run: |
+          set -euo pipefail
+          for f in apple-touch-icon.png favicon-32.png favicon.ico og.jpg miaosou-mark.jpg; do
+            base64 -d "assets-src/$f.b64" > "docs/$f"
+            file "docs/$f"
+          done
+      - name: Commit decoded assets
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/apple-touch-icon.png docs/favicon-32.png docs/favicon.ico docs/og.jpg docs/miaosou-mark.jpg
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "Restore binary image assets (og.jpg, favicons, apple-touch-icon, miaosou-mark)"
+          git push origin HEAD:main
