@@ -62,6 +62,8 @@
 
 有。新人可以先看 3 分 31 秒的新手教程：[TG新人必看｜3分钟学会 Telegram 中文搜索：找群、找频道、找视频](https://youtu.be/UebDKHfTVM8)，从打开 @miao6bot、切换中文，到搜索、筛选和防失联都有演示。
 
+最新的萌新教程是 5 分 33 秒的：[秒搜（@miao6bot）Telegram 萌新搜索视频教程｜纸飞机搜不到中文？2026 Telegram 萌新搜索教程：3步学会找群、找频道、找视频](https://youtu.be/4MCXi9enR84)，从切换简体中文、分清频道/群组/机器人，到用真实关键词实操、五维筛选和防失联都有演示。
+
 想了解与极搜的对比，可以看：[极搜怎么没了？2026实测更快的 Telegram 中文搜索替代机器人](https://youtu.be/IuLVxCemBeY)。
 
 ## 官方链接
@@ -71,3 +73,4 @@
 - 防失联公告频道：[@miaosou_notice](https://t.me/miaosou_notice)
 - 官方搜索群：[@miaosou_group](https://t.me/miaosou_group)
 - YouTube 新人教程：[https://youtu.be/UebDKHfTVM8](https://youtu.be/UebDKHfTVM8)
+- YouTube 萌新搜索教程：[https://youtu.be/4MCXi9enR84](https://youtu.be/4MCXi9enR84)

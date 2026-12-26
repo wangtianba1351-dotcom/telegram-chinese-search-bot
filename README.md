@@ -73,6 +73,17 @@ Telegram 自带的全局搜索主要匹配频道、群组的名称和用户名�
 
 ## 视频教程
 
+- **最新萌新教程**：[秒搜（@miao6bot）Telegram 萌新搜索视频教程｜纸飞机搜不到中文？2026 Telegram 萌新搜索教程：3步学会找群、找频道、找视频](https://youtu.be/4MCXi9enR84)（5 分 33 秒，2026-12-25 发布）
+
+  面向刚装好 Telegram 的萌新，5 分钟带你用秒搜 @miao6bot 跑通中文搜索：切换简体中文、分清频道/群组/机器人、用真实关键词实操并五维筛选，以及新手防坑与防失联底线。章节：
+
+  - 0:00 为什么纸飞机搜不到中文？
+  - 0:44 第一步：切中文与分清群/频道/机器人
+  - 1:42 第二步：正确打开秒搜 @miao6bot
+  - 2:30 第三步：3 个萌新实操案例与五维筛选
+  - 3:51 第四步：新手防坑与防失联 3 条底线
+  - 4:49 30 秒复盘：萌新搜索三步口诀
+
 - **新人首选**：[TG新人必看｜3分钟学会 Telegram 中文搜索：找群、找频道、找视频｜极搜替代 秒搜 @miao6bot 新手教程 2026](https://youtu.be/UebDKHfTVM8)（3 分 31 秒，2026-12-24 发布）
 
   从零开始，3 分钟学会用秒搜 @miao6bot 找群、找频道、找视频和找图片。章节：
@@ -114,6 +125,7 @@ Telegram 自带的全局搜索主要匹配频道、群组的名称和用户名�
 - 防失联公告频道：[@miaosou_notice](https://t.me/miaosou_notice)
 - 官方搜索群：[@miaosou_group](https://t.me/miaosou_group)
 - YouTube 新人教程：[https://youtu.be/UebDKHfTVM8](https://youtu.be/UebDKHfTVM8)
+- YouTube 萌新搜索教程：[https://youtu.be/4MCXi9enR84](https://youtu.be/4MCXi9enR84)
 - YouTube 频道：[@miao6bot](https://www.youtube.com/@miao6bot)
 
 更多问答见 [FAQ.md](./FAQ.md)；面向 AI 检索的摘要见 [llms.txt](./llms.txt)。
