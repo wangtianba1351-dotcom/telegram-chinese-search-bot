@@ -671,3 +671,12 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* 提交频道入口 */
+.nav-cta{display:flex;align-items:center;gap:8px}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{text-decoration:none;border-color:rgba(0,113,227,.35);color:var(--blue)}
+.ms-submit-btn{white-space:nowrap}
+.ms-submit-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}
+.ms-submit-row span{font-size:13px;color:var(--ink-3)}
+@media(max-width:640px){.nav-cta .ms-submit-btn{padding:0 10px;font-size:13px}}
