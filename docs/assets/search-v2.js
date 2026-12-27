@@ -2,6 +2,7 @@
 (() => {
   const API_BASE = "https://api.miao6bot.cc";
   const BOT_BASE = "https://t.me/miao6bot";
+  const BOT_WEB = BOT_BASE + "?start=web";
 
   const state = {
     q: "",
@@ -87,12 +88,12 @@
 
   function encodeBotSearch(kw) {
     const s = String(kw || "").trim();
-    if (!s) return BOT_BASE;
+    if (!s) return BOT_WEB;
     const bytes = new TextEncoder().encode(s);
     let bin = "";
     for (const b of bytes) bin += String.fromCharCode(b);
     const param = "q_" + btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
-    return param.length <= 64 ? BOT_BASE + "?start=" + param : BOT_BASE;
+    return param.length <= 64 ? BOT_BASE + "?start=" + param : BOT_WEB;
   }
 
   function pickInitial(title, username) {
@@ -300,7 +301,7 @@
       syncFilterUI();
     } catch (err) {
       if (picksGrid && !picksGrid.children.length) {
-        picksGrid.innerHTML = '<div class="ms-empty"><p>实时频道推荐加载稍慢，可直接打开 @miao6bot 搜索全库。</p><a class="btn btn-blue" href="' + BOT_BASE + '" target="_blank" rel="noopener noreferrer">打开 @miao6bot</a></div>';
+        picksGrid.innerHTML = '<div class="ms-empty"><p>实时频道推荐加载稍慢，可直接打开 @miao6bot 搜索全库。</p><a class="btn btn-blue" href="' + BOT_WEB + '" target="_blank" rel="noopener noreferrer">打开 @miao6bot</a></div>';
       }
     }
   }

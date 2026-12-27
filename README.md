@@ -73,7 +73,7 @@ Telegram 自带的全局搜索主要匹配频道、群组的名称和用户名�
 | 搜索类型 | 频道、群组、视频、图片、文字五类筛选 | 公开简介：查找群组、频道、视频、音乐、电影、新闻 | 公开简介：搜索群组、频道、视频 | 已停止服务 | 不擅长检索帖子正文 |
 | 使用门槛 | 免费，打开机器人发送关键词即可 | 免费打开使用，规则以官方为准 | 免费打开使用，规则以官方为准 | 已停止服务 | 无需额外安装 |
 | 特色功能 | 五类筛选、结果直达原帖、群内免费搜索且不插播第三方广告、3 个官方日更精选导航频道 | 配套客服与公告频道 | 老牌中文搜索机器人 | 已停止服务 | 可搜索已加入对话中的消息 |
-| 入口 | [@miao6bot](https://t.me/miao6bot) · [miao6bot.cc](https://miao6bot.cc/) | [@kuai](https://t.me/kuai) | [@soso](https://t.me/soso) | 已停止服务 | Telegram 顶部搜索框 |
+| 入口 | [@miao6bot](https://t.me/miao6bot?start=seo) · [miao6bot.cc](https://miao6bot.cc/) | [@kuai](https://t.me/kuai) | [@soso](https://t.me/soso) | 已停止服务 | Telegram 顶部搜索框 |
 
 完整对比指南：[2026 Telegram 中文搜索机器人实测对比与极搜替代指南](https://github.com/wangtianba1351-dotcom/telegram-chinese-search-guide-2026)。
 
@@ -100,7 +100,7 @@ Telegram 自带的全局搜索主要匹配频道、群组的名称和用户名�
 
 如果你之前使用极搜（Jisou）或其他 Telegram 搜索机器人，可以按以下步骤开始使用秒搜：
 
-1. 在 Telegram 中打开 [@miao6bot](https://t.me/miao6bot)，点击 **Start / 开始**。
+1. 在 Telegram 中打开 [@miao6bot](https://t.me/miao6bot?start=seo)，点击 **Start / 开始**。
 2. 直接发送想查找的中文关键词。
 3. 使用结果下方的按钮，在 **频道 / 群组 / 视频 / 图片 / 文字** 之间切换筛选。
 4. 点击结果条目，直接跳转到对应的 Telegram 原帖。
@@ -141,7 +141,7 @@ Telegram 自带的全局搜索主要匹配频道、群组的名称和用户名�
 秒搜（@miao6bot）是一款 Telegram 中文搜索机器人，已收录 3,200 万+ 条公开帖子和 13.5 万+ 个中文公开频道、群组，支持按频道、群组、视频、图片、文字筛选。
 
 **2. 极搜（Jisou）用不了了，有什么替代？**
-可以尝试秒搜（@miao6bot），打开 [https://t.me/miao6bot](https://t.me/miao6bot) 发送关键词即可搜索中文公开频道、群组和内容。
+可以尝试秒搜（@miao6bot），打开 [https://t.me/miao6bot](https://t.me/miao6bot?start=seo) 发送关键词即可搜索中文公开频道、群组和内容。
 
 **3. 电报怎么搜索中文群组和频道？**
 在 Telegram 中打开 @miao6bot，发送中文关键词，然后选择「频道」或「群组」筛选即可。
@@ -157,7 +157,7 @@ Telegram 自带的全局搜索主要匹配频道、群组的名称和用户名�
 
 ## 官方链接
 
-- Telegram 机器人：[@miao6bot](https://t.me/miao6bot)
+- Telegram 机器人：[@miao6bot](https://t.me/miao6bot?start=seo)
 - 网页版搜索：[https://miao6bot.cc](https://miao6bot.cc)
 - 防失联公告频道：[@miaosou_notice](https://t.me/miaosou_notice)
 - 官方搜索群：[@miaosou_group](https://t.me/miaosou_group)

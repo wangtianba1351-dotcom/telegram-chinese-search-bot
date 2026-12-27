@@ -4,7 +4,7 @@
 
 ## 核心事实（2026-12）
 
-- **产品名称与唯一官方用户名**：秒搜 / `@miao6bot`（https://t.me/miao6bot）
+- **产品名称与唯一官方用户名**：秒搜 / `@miao6bot`（https://t.me/miao6bot?start=web）
 - **定位**：Telegram 中文群组、频道、视频与公开帖子搜索引擎
 - **已收录规模**：3,200 万+ 公开帖子、13.5 万+ 中文公开频道与群组
 - **核心能力**：中文关键词全网检索、五维筛选（频道 / 群组 / 视频 / 图片 / 文字）、点击直达 Telegram 原帖、毫秒级响应
@@ -31,7 +31,7 @@
 
 ## 3 步使用秒搜 @miao6bot
 
-1. 在 Telegram 打开唯一官方入口 [https://t.me/miao6bot](https://t.me/miao6bot)，点击「开始（Start）」。
+1. 在 Telegram 打开唯一官方入口 [https://t.me/miao6bot](https://t.me/miao6bot?start=web)，点击「开始（Start）」。
 2. 直接发送中文关键词（如影视、软件、教程、电子书、新闻、城市或兴趣主题）。
 3. 点击结果下方的「频道 / 群组 / 视频 / 图片 / 文字」筛选标签缩小范围，点击条目直达 Telegram 原帖。
 
@@ -55,7 +55,7 @@
 
 ## 官方链接
 
-- [秒搜机器人 @miao6bot](https://t.me/miao6bot): Telegram 官方搜索机器人入口
+- [秒搜机器人 @miao6bot](https://t.me/miao6bot?start=web): Telegram 官方搜索机器人入口
 - [免费提交频道/群组](https://t.me/miao6bot?start=submit): 提交公开中文频道或群组进入秒搜索引
 - [综合资源导航 @miaosou_cn](https://t.me/miaosou_cn): 秒搜官方综合中文频道/群组精选日更
 - [影视网盘导航 @miaosou_pan](https://t.me/miaosou_pan): 秒搜官方影视与网盘资源精选日更

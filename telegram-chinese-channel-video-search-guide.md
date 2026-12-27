@@ -14,10 +14,10 @@ Telegram 自带的全局搜索对中文关键词经常不完整：同一个词�
 
 如果要按关键词检索公开频道、群组，以及其中的视频、图片和文字帖子，可以使用秒搜：
 
-- 机器人：[@miao6bot](https://t.me/miao6bot)
+- 机器人：[@miao6bot](https://t.me/miao6bot?start=seo)
 - 网页版：[https://miao6bot.cc/](https://miao6bot.cc/)
 
-用法很直接：打开 [@miao6bot](https://t.me/miao6bot)，发送关键词，再按内容类型查看结果。结果会指向原帖，方便核对来源。
+用法很直接：打开 [@miao6bot](https://t.me/miao6bot?start=seo)，发送关键词，再按内容类型查看结果。结果会指向原帖，方便核对来源。
 
 网页版适合在浏览器里先看公开目录和说明：
 
@@ -49,6 +49,6 @@ Telegram 自带的全局搜索对中文关键词经常不完整：同一个词�
 
 ## 相关入口
 
-- 秒搜机器人：[@miao6bot](https://t.me/miao6bot)
+- 秒搜机器人：[@miao6bot](https://t.me/miao6bot?start=seo)
 - 秒搜网页版：[https://miao6bot.cc/](https://miao6bot.cc/)
 - 常见问题：[秒搜 FAQ](https://miao6bot.cc/faq.html)

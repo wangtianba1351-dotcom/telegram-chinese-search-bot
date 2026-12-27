@@ -18,14 +18,14 @@
 
 如果极搜无法使用，可以尝试秒搜（@miao6bot）作为 Telegram 中文搜索的替代方案：
 
-1. 打开 [https://t.me/miao6bot](https://t.me/miao6bot)，点击 Start / 开始。
+1. 打开 [https://t.me/miao6bot](https://t.me/miao6bot?start=seo)，点击 Start / 开始。
 2. 发送中文关键词。
 3. 使用筛选按钮查看频道、群组、视频、图片或文字结果。
 4. 也可以使用网页版：[https://miao6bot.cc](https://miao6bot.cc)。
 
 ## 电报怎么找中文群组和频道？
 
-1. 在 Telegram 中搜索 `@miao6bot`，或直接打开 [https://t.me/miao6bot](https://t.me/miao6bot)。
+1. 在 Telegram 中搜索 `@miao6bot`，或直接打开 [https://t.me/miao6bot](https://t.me/miao6bot?start=seo)。
 2. 发送想找的话题关键词，例如某个领域、兴趣或主题。
 3. 在结果中选择「频道」或「群组」筛选。
 4. 点击结果即可进入对应的公开频道或群组。
@@ -36,7 +36,7 @@
 
 群主可以将秒搜接入自己的群组，让群成员在群内直接使用中文搜索：
 
-1. 在群组设置中，将 [@miao6bot](https://t.me/miao6bot) 添加为群成员。
+1. 在群组设置中，将 [@miao6bot](https://t.me/miao6bot?start=seo) 添加为群成员。
 2. 群成员即可在群内使用秒搜进行搜索。
 3. 秒搜在群组内免费使用，搜索过程不展示第三方广告。
 
@@ -68,7 +68,7 @@
 
 ## 官方链接
 
-- Telegram 机器人：[@miao6bot](https://t.me/miao6bot)
+- Telegram 机器人：[@miao6bot](https://t.me/miao6bot?start=seo)
 - 网页版搜索：[https://miao6bot.cc](https://miao6bot.cc)
 - 防失联公告频道：[@miaosou_notice](https://t.me/miaosou_notice)
 - 官方搜索群：[@miaosou_group](https://t.me/miaosou_group)
