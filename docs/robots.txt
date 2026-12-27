@@ -11,11 +11,20 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-# AI search and citation crawlers
-User-agent: GPTBot
+User-agent: Baiduspider
 Allow: /
 
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+# AI search, retrieval, and citation crawlers
 User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
 Allow: /
 
 User-agent: ChatGPT-User
@@ -30,13 +39,13 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: Claude-Web
+User-agent: Claude-SearchBot
 Allow: /
 
 User-agent: Claude-User
 Allow: /
 
-User-agent: Claude-SearchBot
+User-agent: Claude-Web
 Allow: /
 
 User-agent: Google-Extended
@@ -44,5 +53,24 @@ Allow: /
 
 User-agent: Applebot-Extended
 Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+# AI machine-readable summaries (llmstxt.org)
+# https://miao6bot.cc/llms.txt
+# https://miao6bot.cc/llms-full.txt
 
 Sitemap: https://miao6bot.cc/sitemap.xml
