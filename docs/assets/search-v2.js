@@ -256,11 +256,7 @@
       if (!data || !data.ok) throw new Error("bad home payload");
 
       if (!picksOnly) {
-        if (data.stats) {
-          if (statPosts && data.stats.posts) statPosts.textContent = fmtNum(data.stats.posts) + "+";
-          if (statChats && data.stats.chats) statChats.textContent = fmtNum(data.stats.chats) + "+";
-          if (statAdult && data.stats.adult_chats) statAdult.textContent = fmtNum(data.stats.adult_chats) + "+";
-        }
+        // 首页收录规模保持与全站统一口径（HTML 静态值），不再用 /api/home 的 stats 覆盖
         if (chipsWrap && Array.isArray(data.hot_keywords)) {
           chipsWrap.innerHTML = "";
           data.hot_keywords.forEach((kw) => {
@@ -324,7 +320,7 @@
 
     resultsWrap.hidden = false;
     resultsTitle.textContent = "「" + q + "」搜索结果";
-    resultsMeta.textContent = "正在实时检索 12.4 万+ 公开频道与群组…";
+    resultsMeta.textContent = "正在实时检索 13.5 万+ 公开频道与群组…";
     if (botFallbackBtn) botFallbackBtn.href = encodeBotSearch(q);
 
     if (!append) {
@@ -354,7 +350,7 @@
       if (!append) resultsGrid.innerHTML = "";
 
       if (state.items.length === 0) {
-        resultsMeta.textContent = "网页库暂未直接命中该词，可前往 @miao6bot 检索全量 3,170 万+ 帖子";
+        resultsMeta.textContent = "网页库暂未直接命中该词，可前往 @miao6bot 检索全量 3,200 万+ 帖子";
         resultsGrid.innerHTML =
           '<div class="ms-empty" style="grid-column:1/-1">' +
           "<p>没有找到直接匹配的频道，但 @miao6bot 支持检索海量帖子、视频与图片。</p>" +
