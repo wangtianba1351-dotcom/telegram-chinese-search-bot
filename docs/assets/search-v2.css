@@ -680,3 +680,14 @@
 .ms-submit-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}
 .ms-submit-row span{font-size:13px;color:var(--ink-3)}
 @media(max-width:640px){.nav-cta .ms-submit-btn{padding:0 10px;font-size:13px}}
+
+/* PageSpeed / Lighthouse a11y + perf fixes (2026-12-27) */
+:root { --ink-3: rgba(29, 29, 31, .64); }
+.kicker,
+.guide-card small { color: #b45309; }
+.chip { color: #0062c4; }
+.topic-github a { color: #0062c4; }
+.ms-cat-chip small { opacity: 1; }
+.ms-cat-chip.is-adult-cat small { color: #be3457; }
+.ms-rank-row:nth-child(1) .ms-rank-num { color: #b45309; }
+.guide-card p a { display: inline-block; line-height: 24px; padding: 1px 0; }

@@ -1,13 +1,29 @@
 <!doctype html>
 <html lang="zh-Hans">
   <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH"></script>
+    <!-- Google tag (gtag.js): queue config immediately, fetch gtag.js after load so it does not compete with first paint -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-4GR9GLRYGH');
+      (function () {
+        var loaded = false;
+        function loadGA() {
+          if (loaded) return;
+          loaded = true;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
+          document.head.appendChild(s);
+        }
+        function schedule() {
+          if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
+          else setTimeout(loadGA, 1);
+        }
+        if (document.readyState === 'complete') schedule();
+        else window.addEventListener('load', schedule);
+      })();
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -16,6 +32,7 @@
     <meta name="robots" content="index,follow" />
     <link rel="canonical" href="https://miao6bot.cc/" />
     <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt" />
+    <link rel="preconnect" href="https://api.miao6bot.cc" crossorigin />
     <meta name="theme-color" content="#F5F5F7" />
     <link rel="icon" href="/favicon-32.png" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -252,7 +269,7 @@
     <header class="nav">
       <div class="shell nav-inner">
         <a class="brand" href="#search">
-          <span class="logo-wrap"><img src="/miaosou-mark.jpg" alt="秒搜" width="40" height="40" /></span>
+          <span class="logo-wrap"><img src="/miaosou-mark.jpg" alt="" width="40" height="40" decoding="async" /></span>
           <span class="brand-name">秒搜</span>
           <span class="brand-pill">Telegram 中文搜索</span>
         </a>
@@ -277,30 +294,30 @@
       <section class="hero" id="search">
         <div class="shell">
           <div class="hero-card">
-            <div class="hero-logo"><img src="/miaosou-mark.jpg" alt="秒搜品牌标志" width="88" height="88" /></div>
+            <div class="hero-logo"><img src="/miaosou-mark.jpg" alt="秒搜品牌标志" width="88" height="88" fetchpriority="high" decoding="async" /></div>
             <div class="kicker">秒搜 · @miao6bot · 实时频道索引</div>
             <h1>在网页直接搜 Telegram 中文频道与群组</h1>
             <p class="lead">覆盖 13.5 万+ 公开频道与群组、3,200 万+ 公开帖子。实时检索带头像展示，点击频道通过 <strong>@miao6bot</strong> 一键直达。</p>
             <div class="search-wrap">
               <form class="search" id="search-form" role="search">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M20 20l-3.2-3.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-                <input id="q" name="q" type="search" placeholder="输入关键词实时搜索频道、群组，如：吃瓜、福利、影视、新闻、AI" autocomplete="off" />
+                <input id="q" name="q" type="search" aria-label="搜索关键词" placeholder="输入关键词实时搜索频道、群组，如：吃瓜、福利、影视、新闻、AI" autocomplete="off" />
                 <button class="ms-clear-btn" id="q-clear" type="button" aria-label="清空" hidden>&times;</button>
                 <button class="btn btn-blue" id="search-go" type="submit">实时搜索</button>
               </form>
 
               <div class="ms-filter-bar" aria-label="搜索筛选">
-                <div class="ms-seg" role="tablist" aria-label="内容范围">
+                <div class="ms-seg" role="group" aria-label="内容范围">
                   <button type="button" class="is-on" data-ms-adult="1">全部内容</button>
                   <button type="button" class="is-adult" data-ms-adult="only">🔞 仅成人</button>
                   <button type="button" data-ms-adult="0">常规频道</button>
                 </div>
-                <div class="ms-seg" role="tablist" aria-label="类型筛选">
+                <div class="ms-seg" role="group" aria-label="类型筛选">
                   <button type="button" class="is-on" data-ms-type="all">全部</button>
                   <button type="button" data-ms-type="channel">频道</button>
                   <button type="button" data-ms-type="group">群组</button>
                 </div>
-                <div class="ms-seg" role="tablist" aria-label="排序方式">
+                <div class="ms-seg" role="group" aria-label="排序方式">
                   <button type="button" class="is-on" data-ms-sort="rel">综合相关</button>
                   <button type="button" data-ms-sort="members">订阅最多</button>
                 </div>
@@ -474,7 +491,7 @@
             <h2>热门分类</h2>
             <p>先从官方入口和干净的主题开始。本页只列公开、可核验的入口；具体帖子、频道和群组请到 @miao6bot 里搜索。</p>
           </div>
-          <div class="cat-tabs" role="tablist" aria-label="分类">
+          <div class="cat-tabs" role="group" aria-label="分类">
             <button class="pill is-on" type="button" data-cat="official">官方直达</button>
             <button class="pill" type="button" data-cat="topic">按主题探索</button>
             <button class="pill" type="button" data-cat="scene">热门搜索场景</button>
@@ -483,7 +500,7 @@
           <p class="dir-status" id="dir-status"></p>
           <div class="dir-grid">
             <article class="dir-card" data-cat="official" data-types="all channel group video image text" data-q="秒搜 miao6bot 搜索 机器人 官方">
-              <div class="dir-top"><span class="avatar"><img src="/miaosou-mark.jpg" alt="" /></span><span class="tag">官方机器人</span></div>
+              <div class="dir-top"><span class="avatar"><img src="/miaosou-mark.jpg" alt="" width="48" height="48" loading="lazy" decoding="async" /></span><span class="tag">官方机器人</span></div>
               <h3>@miao6bot</h3>
               <p>官方唯一搜索机器人。私聊发送中文关键词，即可搜索频道、群组、视频、图片和文字。</p>
               <a class="btn btn-blue" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">在 @miao6bot 中打开</a>
@@ -966,7 +983,7 @@
         <div class="footer-grid">
           <div>
             <div class="footer-brand">
-              <span class="logo-wrap"><img src="/miaosou-mark.jpg" alt="" width="40" height="40" /></span>
+              <span class="logo-wrap"><img src="/miaosou-mark.jpg" alt="" width="40" height="40" loading="lazy" decoding="async" /></span>
               秒搜
             </div>
             <p>Telegram 中文搜索。认准唯一用户名 @miao6bot。本站用于说明用法、列出官方入口，并提醒防假冒。</p>
