@@ -52,6 +52,9 @@
 - [秒搜（@miao6bot）常见问题 FAQ](https://miao6bot.cc/faq.html): 筛选、官方入口、频道提交与群主接入常见问答。
 - [秒搜官网与 @miao6bot 最新入口](https://miao6bot.cc/official-entry.html): 官方唯一用户名与防失联频道核对说明。
 - [TG 群主指南](https://miao6bot.cc/guides/group-owner.html): 免费将 @miao6bot 接入群组与免费提交频道收录的教程。
+- [Telegram 中文频道搜索完整指南（2026 实操版）](https://miao6bot.cc/guides/cn-channel-search-guide.html): 对比自带搜索、官网频道目录与 @miao6bot，含关键词组合、类型筛选实测示例与频道活跃度判断方法。
+- [Telegram 频道用户名、私有邀请链与中文名怎么精准搜？](https://miao6bot.cc/guides/telegram-channel-handle-and-id.html): 只记得部分中文名、用户名片段或邀请链接失效时的找回步骤。
+- [为什么 Telegram 内置搜索找不到中文频道？5 个实操排查步骤](https://miao6bot.cc/guides/telegram-channel-no-results-fix.html): 搜索框位置、关键词写法、敏感内容过滤、私有或新建频道的排查顺序。
 
 ## 官方链接
 
