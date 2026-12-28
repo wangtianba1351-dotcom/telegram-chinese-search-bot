@@ -1,296 +1,255 @@
 <!doctype html>
 <html lang="zh-Hans">
   <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH"></script>
+    <meta charset="UTF-8" />
+    <!-- Google tag (gtag.js): queue config immediately, fetch gtag.js after load so it does not compete with first paint -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-4GR9GLRYGH');
+      (function () {
+        var loaded = false;
+        function loadGA() {
+          if (loaded) return;
+          loaded = true;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
+          document.head.appendChild(s);
+        }
+        function schedule() {
+          if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
+          else setTimeout(loadGA, 1);
+        }
+        if (document.readyState === 'complete') schedule();
+        else window.addEventListener('load', schedule);
+      })();
     </script>
-    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Telegram 怎么搜索中文群组？电报怎么找公开频道的搜索指南 | 秒搜</title>
-    <meta name="description" content="Telegram 怎么搜索中文群组？电报自带搜索常常只匹配名称，找不到中文公开群组和频道。本文说明原因，并演示如何用秒搜 @miao6bot 发送中文关键词，按群组、频道筛选，打开原对话核对后再加入的实用步骤。" />
+    <title>Telegram 公开群组怎么找？中文群组查找方法与实操步骤（2026）| 秒搜</title>
+    <meta name="description" content="Telegram 公开群组怎么找？电报内置搜索只匹配前缀用户名与群名，常搜不到中文讨论群。本文用实测关键词演示如何通过官网目录与秒搜 @miao6bot 按「群组」维度筛选，附活跃度核对与防坑步骤。" />
     <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
     <link rel="canonical" href="https://miao6bot.cc/telegram-group-search.html" />
     <meta name="theme-color" content="#F5F5F7" />
     <link rel="icon" href="/favicon-32.png" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="秒搜" />
     <meta property="og:locale" content="zh_CN" />
     <meta property="og:url" content="https://miao6bot.cc/telegram-group-search.html" />
-    <meta property="og:title" content="Telegram 怎么搜索中文群组？电报怎么找公开频道" />
-    <meta property="og:description" content="说明 Telegram 原生搜索为什么很难找到中文公开群组和频道，以及如何用 @miao6bot 按关键词和类型筛选。" />
+    <meta property="og:title" content="Telegram 公开群组怎么找？中文群组查找方法与实操步骤（2026）" />
+    <meta property="og:description" content="讲清 Telegram 原生搜索为什么找不到中文公开群组，并演示如何用 @miao6bot 按关键词与「群组」标签精准筛选。" />
     <meta property="og:image" content="https://miao6bot.cc/og.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Telegram 怎么搜索中文群组和公开频道" />
-    <meta name="twitter:description" content="用中文关键词和类型筛选，查找公开群组、频道和帖子。官方机器人是 @miao6bot。" />
+    <meta name="twitter:title" content="Telegram 公开群组怎么找？中文群组查找方法与实操步骤" />
+    <meta name="twitter:description" content="用中文关键词和「群组」维度筛选，快速定位活跃公开群组，官方入口认准 @miao6bot。" />
     <meta name="twitter:image" content="https://miao6bot.cc/og.jpg" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "HowTo",
-        "name": "Telegram 怎么搜索中文群组和公开频道",
-        "description": "只记得中文主题、不记得用户名时，用秒搜 @miao6bot 按关键词查找 Telegram 公开群组和频道。",
-        "inLanguage": "zh-CN",
-        "url": "https://miao6bot.cc/telegram-group-search.html",
-        "image": "https://miao6bot.cc/og.jpg",
-        "tool": [
-          {
-            "@type": "HowToTool",
-            "name": "Telegram 客户端"
-          },
-          {
-            "@type": "HowToTool",
-            "name": "秒搜 @miao6bot"
-          }
-        ],
-        "step": [
-          {
-            "@type": "HowToStep",
-            "position": 1,
-            "name": "打开秒搜首页",
-            "text": "打开秒搜首页，查看官方入口，或先输入关键词做预览搜索。",
-            "url": "https://miao6bot.cc/telegram-group-search.html#steps"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 2,
-            "name": "在 Telegram 打开 @miao6bot",
-            "text": "在 Telegram 打开 @miao6bot，确认用户名后发送同一个中文关键词。",
-            "url": "https://miao6bot.cc/telegram-group-search.html#steps"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 3,
-            "name": "按类型筛选",
-            "text": "要找讨论，筛选「群组」；要找持续更新，筛选「频道」。",
-            "url": "https://miao6bot.cc/telegram-group-search.html#steps"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 4,
-            "name": "查找具体内容",
-            "text": "如果目标是某条视频、图片或文字，再改选对应类型。",
-            "url": "https://miao6bot.cc/telegram-group-search.html#steps"
-          },
-          {
-            "@type": "HowToStep",
-            "position": 5,
-            "name": "打开原对话核对",
-            "text": "点开结果，回到原群、原频道或原帖，核对后再加入。",
-            "url": "https://miao6bot.cc/telegram-group-search.html#steps"
-          }
-        ]
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "秒搜首页",
-            "item": "https://miao6bot.cc/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Telegram 群组搜索",
-            "item": "https://miao6bot.cc/telegram-group-search.html"
-          }
-        ]
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Telegram 怎么搜索中文群组？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "如果只记得主题、不记得用户名，可以打开 @miao6bot 发送中文关键词，再筛选「群组」。加入前先看群名称、简介和最近讨论。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "电报怎么找公开频道？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "已知用户名时，可以直接在 Telegram 里搜索该用户名。只知道中文主题时，把关键词发给 @miao6bot，再筛选「频道」，然后打开原频道核对。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "为什么客户端里搜中文，结果很少？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Telegram 全局搜索更擅长匹配用户名、显示名称和你已经加入的对话。频道名称是英文、内容在帖子正文里时，只搜名称往往找不到。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "网页版可以先搜，再去 Telegram 打开吗？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "可以。秒搜首页提供预览搜索和官方说明。完整检索和打开原帖，仍在 Telegram 里的 @miao6bot 完成。"
-            }
-          }
-        ]
-      }
-    </script>
     <script type="module" crossorigin src="/assets/styles-CoaCUbDT.js"></script>
     <script type="module" crossorigin src="/assets/article-Cm7ZqN2q.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/styles-uR9a61_X.css">
+    <link rel="stylesheet" crossorigin href="/assets/styles-uR9a61_X.css" />
+    <style>.reader .meta,.reader .crumb,.legal{color:rgba(29,29,31,.64)}.reader table{display:block;overflow-x:auto}.reader-card p a,.reader-card li a,.reader-card .crumb a,.reader-card .callout a,.reader-nav a{text-decoration:underline;text-underline-offset:2px}.reader .callout a{color:#005bb5}.group-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:18px 0 24px}.group-card{border:1px solid rgba(29,29,31,.12);border-radius:14px;padding:16px;background:#fff;display:flex;flex-direction:column;gap:8px}.group-card h3{margin:0;font-size:1.05rem;line-height:1.35}.group-meta{font-size:.86rem;color:rgba(29,29,31,.68);display:flex;flex-wrap:wrap;gap:8px;align-items:center}.group-badge{display:inline-block;padding:2px 8px;border-radius:999px;background:rgba(0,113,227,.1);color:#005bb5;font-weight:600;font-size:.78rem}.group-card p{margin:0;font-size:.93rem;line-height:1.55;color:rgba(29,29,31,.82);flex:1}.group-link{display:inline-flex;align-items:center;justify-content:center;padding:8px 14px;border-radius:999px;background:#0071e3;color:#fff !important;text-decoration:none !important;font-size:.88rem;font-weight:600;align-self:flex-start;min-height:40px}.group-link:hover{background:#005bb5}</style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Telegram 公开群组怎么找？中文群组查找方法与实操步骤（2026）",
+      "description": "Telegram 公开群组怎么找？演示如何避开电报原生搜索盲区，用官网目录与秒搜 @miao6bot 按「群组」维度检索中文公开讨论群。",
+      "inLanguage": "zh-CN",
+      "url": "https://miao6bot.cc/telegram-group-search.html",
+      "mainEntityOfPage": "https://miao6bot.cc/telegram-group-search.html",
+      "image": "https://miao6bot.cc/og.jpg",
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-28",
+      "author": { "@type": "Organization", "name": "秒搜 @miao6bot", "url": "https://miao6bot.cc/" },
+      "publisher": { "@type": "Organization", "name": "秒搜 @miao6bot", "url": "https://miao6bot.cc/", "logo": { "@type": "ImageObject", "url": "https://miao6bot.cc/miaosou-mark.jpg" } }
+    },
+    {
+      "@type": "HowTo",
+      "name": "Telegram 公开群组查找步骤",
+      "description": "只记得中文主题、不记得英文用户名时，使用秒搜 @miao6bot 查找活跃 Telegram 中文公开群组。",
+      "inLanguage": "zh-CN",
+      "url": "https://miao6bot.cc/telegram-group-search.html",
+      "tool": [
+        { "@type": "HowToTool", "name": "Telegram 客户端" },
+        { "@type": "HowToTool", "name": "秒搜 @miao6bot" }
+      ],
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "打开秒搜 @miao6bot", "text": "通过官方入口 https://t.me/miao6bot?start=web 打开机器人，核对用户名确认为 @miao6bot。", "url": "https://miao6bot.cc/telegram-group-search.html#steps" },
+        { "@type": "HowToStep", "position": 2, "name": "发送中文主题词", "text": "输入 2 到 6 字的具体主题词（例如「电子书」「VPS」「ChatGPT」「影音数码」），避免过长句子。", "url": "https://miao6bot.cc/telegram-group-search.html#steps" },
+        { "@type": "HowToStep", "position": 3, "name": "点击「群组」筛选标签", "text": "在返回结果下方点击「群组」，过滤掉单向推送频道与零散单帖，只看可参与讨论的公开群。", "url": "https://miao6bot.cc/telegram-group-search.html#steps" },
+        { "@type": "HowToStep", "position": 4, "name": "进群前核对活跃度与置顶规则", "text": "打开目标群组预览，查看最近消息时间、在线人数与置顶公告，确认是真实活跃群再加入。", "url": "https://miao6bot.cc/telegram-group-search.html#verify" }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://miao6bot.cc/" },
+        { "@type": "ListItem", "position": 2, "name": "Telegram 公开群组查找方法", "item": "https://miao6bot.cc/telegram-group-search.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么在 Telegram 顶部搜索框输入中文关键词，经常找不到公开群组？",
+          "acceptedAnswer": { "@type": "Answer", "text": "Telegram 全局搜索主要按前缀匹配公开 @用户名和群名，不会对未加入群组的简介或历史讨论做中文分词索引。很多中文群使用英文或拼音用户名，直接搜中文主题词很容易返回空结果。" }
+        },
+        {
+          "@type": "Question",
+          "name": "能搜到私有群组（t.me/+ 邀请链接）吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不能。无论是 Telegram 官方搜索还是秒搜 @miao6bot，都只收录和检索公开群组与公开频道。私有群组必须由群主或群成员分享有效邀请链接才能进入。" }
+        },
+        {
+          "@type": "Question",
+          "name": "群组和频道在查找时怎么区分？",
+          "acceptedAnswer": { "@type": "Answer", "text": "频道用于单向发布更新，信息密度高；群组用于多人实时提问与讨论。在 @miao6bot 返回结果后，点击底部「群组」或「频道」标签即可直接分开浏览。" }
+        }
+      ]
+    }
+  ]
+}
+    </script>
   </head>
   <body>
-    <a class="skip" href="#content">跳到正文</a>
     <header class="nav">
       <div class="shell nav-inner">
         <a class="brand" href="/">
-          <span class="logo-wrap"><img src="/miaosou-mark.jpg" alt="秒搜" width="40" height="40" /></span>
+          <span class="logo-wrap"><img src="/miaosou-mark.jpg" alt="" width="40" height="40" decoding="async" /></span>
           <span class="brand-name">秒搜</span>
           <span class="brand-pill">Telegram 中文搜索</span>
         </a>
         <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="打开菜单"><span></span></button>
         <nav class="nav-links" id="nav-links" aria-label="页面导航">
           <a href="/#search">首页搜索</a>
-          <a href="/official-entry.html">官方入口</a>
-          <a href="/telegram-search-bot.html">搜索机器人</a>
-          <a href="/jisou-alternative.html">极搜替代</a>
+          <a href="/#notice">官方入口</a>
+          <a href="/#directory">热门分类</a>
+          <a href="/#owners">群主合作</a>
+          <a href="/#howto">使用教程</a>
           <a href="/#faq">常见问题</a>
         </nav>
         <div class="nav-cta"><a class="btn btn-blue" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">打开 @miao6bot</a></div>
       </div>
     </header>
+    <main class="reader">
+      <article class="reader-card">
+        <p class="crumb"><a href="/">首页</a> / <a href="/#topics">检索专题</a> / Telegram 公开群组查找方法</p>
+        <h1>Telegram 公开群组怎么找？中文群组查找方法与实操步骤（2026）</h1>
+        <p class="meta">更新于 2026 年 12 月 28 日 · 含实测搜索词与群组筛选步骤</p>
 
-    <main class="reader" id="content">
-      <article class="reader-card topic-card">
-        <p class="crumb"><a href="/">首页</a> / 群组与频道搜索</p>
-        <h1>Telegram 怎么搜索中文群组和公开频道</h1>
-        <p class="meta">更新于 2026 年 12 月 26 日 · TG 群组搜索指南</p>
-        <p>「Telegram 怎么搜索中文群组」「电报怎么找公开频道」是很常见的问题。很多人在客户端顶部输入中文后，只看到自己已经加入的对话。这篇指南说明原因，以及怎样用网页说明页和 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> 按关键词、按类型继续查找。</p>
+        <p>很多人在 Telegram 想找中文技术交流群、数码讨论群、读书群或同城兴趣群，第一步往往是在客户端顶部搜索框输入中文，结果要么只翻出自己以前的聊天记录，要么一片空白。核心原因在于：<strong>Telegram 原生全局搜索主要匹配准确的 @用户名 和群名称开头</strong>，而大量优质中文公开群使用的是英文或缩写用户名（例如 <code>@archlinuxcn_group</code>、<code>@rodel_player</code>、<code>@feiyangdigital</code>），只靠自带搜索几乎找不到。</p>
 
-        <h2>为什么原生搜索很难搜到中文公开群组和频道</h2>
-        <p>Telegram 的全局搜索适合找已知账号，不适合按中文主题浏览全部公开内容。下面几种情况尤其常见：</p>
-        <ul>
-          <li>群组或频道的名称是英文、拼音或缩写，中文只出现在简介和帖子里。</li>
-          <li>你记得的是讨论主题、视频标题或一句说明，而不是 @用户名。</li>
-          <li>你要找的是群组，但搜索结果里先出现了名称相近的频道。</li>
-          <li>内容在历史帖子中，不在当前显示名称里。</li>
-        </ul>
-        <p>所以，已知用户名时，继续用客户端搜索即可。只知道中文主题时，需要一个按关键词检索公开内容的搜索机器人。</p>
+        <p>想直接看已经核验过的真实活跃中文公开群，可以先打开配套整理的 <a href="/guides/telegram-public-groups-directory.html">Telegram 公开中文群组精选与活跃度鉴别指南（2026 实测）</a>；如果想按自己的细分主题全网找群，下面这套方法 1 分钟就能跑通。</p>
 
-        <h2 id="steps">用网页版和 @miao6bot 查找</h2>
+        <h2>三种查找公开群组的方法对比</h2>
+        <p>不同线索适合不同入口，先对号入座能省去反复换词的时间：</p>
+        <table>
+          <thead>
+            <tr><th>查找方式</th><th>最适合的场景</th><th>常见局限</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Telegram 自带全局搜索</td><td>已知准确 <code>@username</code> 或完整群名</td><td>不支持中文主题联想；未加入群的历史消息不会被检索</td></tr>
+            <tr><td><a href="/">miao6bot.cc 官网频道与群组目录</a></td><td>在浏览器里先按大类浏览公开群组、看成员规模</td><td>偏向目录浏览，不提供单条聊天记录与媒体文件检索</td></tr>
+            <tr><td><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">秒搜 @miao6bot</a></td><td>只知道中文主题词，需要全库检索并按「群组」精准过滤</td><td>仅检索公开群组与频道，不涉及私有邀请群</td></tr>
+          </tbody>
+        </table>
+        <p>截至 2026 年 12 月，秒搜索引库已覆盖 <strong>3,200万+ 帖子、1,100万+ 视频、13.5万+ 频道与群组、6.1万+ 18+ 频道与群组</strong>，支持在 Telegram 内直接按「群组 / 频道 / 视频 / 图片 / 文字」五维切换。</p>
+
+        <h2 id="steps">4 步用 @miao6bot 精准找到中文公开群组</h2>
         <ol>
-          <li>打开 <a href="/#search">秒搜首页</a>，查看官方入口，或先输入关键词做预览搜索。</li>
-          <li>在 Telegram 打开 @miao6bot，确认用户名后发送同一个中文关键词。</li>
-          <li>要找讨论，筛选「群组」；要找持续更新，筛选「频道」。</li>
-          <li>如果目标是某条视频、图片或文字，再改选对应类型。</li>
-          <li>点开结果，回到原群、原频道或原帖，核对后再加入。</li>
+          <li><strong>打开唯一官方机器人</strong>：点击 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">秒搜 @miao6bot</a>，进对话后核对顶部用户名就是 <code>@miao6bot</code>（不要点名字相似的高仿号），点击「开始 / Start」。</li>
+          <li><strong>发送 2–6 字核心主题词</strong>：不要整句提问，直接发核心名词。例如想找技术或资源讨论群，可先试：<code>电子书</code>、<code>ChatGPT</code>、<code>VPS</code>、<code>Linux</code>、<code>影音数码</code>、<code>电视盒子</code>。</li>
+          <li><strong>点击结果底部的「群组」标签</strong>：默认结果会混合帖子、频道和群组。点一下「群组」，立刻过滤掉单向推送频道，只保留可以发言交流的公开群。</li>
+          <li><strong>结合翻页与更具体的词缩小范围</strong>：如果结果太多，把大词拆成「领域 + 场景」，例如把「软件」换成「Windows 播放器」或「效率工具」，命中率会明显提高。</li>
         </ol>
-        <div class="callout">网页负责说明、防假冒和预览。完整的群组、频道和帖子检索，仍在 Telegram 中的 @miao6bot 完成。</div>
 
-        <h2>实操技巧</h2>
-        <h3>关键词先短后细</h3>
-        <p>先搜「科技教程」「新闻资讯」这类主题词。结果太多时，再补一个限定，例如「Python 教程」。不要一次发送很长的句子。</p>
-        <h3>先定类型，再决定是否加入</h3>
-        <p>群组适合提问和讨论，频道适合单向阅读。筛选之后，看名称、简介、成员是否在正常交流，以及最近是否还在更新。</p>
-        <h3>用官方导航辅助，而不是代替搜索</h3>
-        <p>公开导航可以从 <a href="https://t.me/miaosou_nav" target="_blank" rel="noopener noreferrer">@miaosou_nav</a> 查看。看到感兴趣的主题后，仍把关键词发回 @miao6bot，打开原帖核对。</p>
-        <h3>找不到时先查公告</h3>
-        <p>如果机器人暂时打不开，查看 <a href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">@miaosou_notice</a>。不要加入搜索结果里要求先付款的陌生群。</p>
+        <h2>5 组实测可用的中文找群关键词示例</h2>
+        <table>
+          <thead>
+            <tr><th>想找的公开群类型</th><th>建议发送给 @miao6bot 的关键词</th><th>筛选建议</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>数码影音与软件折腾</td><td><code>影音数码</code> / <code>Windows 播放器</code> / <code>电视盒子</code></td><td>点「群组」，优先看千人以上且简介清晰的群</td></tr>
+            <tr><td>AI 工具与大模型交流</td><td><code>ChatGPT</code> / <code>Claude</code> / <code>AI 工具</code></td><td>先点「群组」找问答群，再点「频道」补资讯源</td></tr>
+            <tr><td>编程与开源技术社区</td><td><code>Arch Linux</code> / <code>Python</code> / <code>VPS</code></td><td>避开纯招聘广告群，优先看有明确群规的技术群</td></tr>
+            <tr><td>读书、电子书与学习资料</td><td><code>读书分享</code> / <code>电子书</code> / <code>英语学习</code></td><td>点「群组」交流书单，或点「文字/文件」定位具体资料</td></tr>
+            <tr><td>Telegram 新手与贴图</td><td><code>贴图</code> / <code>汉化</code> / <code>新手</code></td><td>先确认是否带置顶教程，再决定是否常驻</td></tr>
+          </tbody>
+        </table>
 
-        <h2>加入前核对清单</h2>
+        <h2 id="verify">进群前必看的 4 项活跃度与安全核对</h2>
+        <p>搜到公开群后，Telegram 允许你在点击「加入」之前先预览聊天记录。花 20 秒核对以下 4 点，能避开绝大多数僵尸群与垃圾广告群：</p>
         <ul>
-          <li>看用户名，而不只看中文显示名。</li>
-          <li>看群规或频道简介是否说得清楚。</li>
-          <li>不要向陌生账号发送验证码、密码或付款截图。</li>
-          <li>不要安装搜索结果里提供的来路不明客户端。</li>
+          <li><strong>看最近消息间隔</strong>：真活跃群通常当天就有正常成员问答；如果满屏都是同一时间发的重复推广或机器人刷屏，直接跳过。</li>
+          <li><strong>看在线人数与总人数比例</strong>：成员数很大但长期几乎无人在线，或全是无头像账号发言，往往是买粉群。</li>
+          <li><strong>看置顶公告与群规</strong>：优质公开群（如开源社区、读书群、软件讨论群）通常会在置顶写明主题边界、导航链接和禁发广告规则。</li>
+          <li><strong>警惕任何主动私聊</strong>：正规公开群的管理员不会主动私聊索要验证码、钱款或诱导点击不明链接。</li>
         </ul>
 
-        <h2>常见问题</h2>
-        <div class="topic-faq">
-          <details open>
-            <summary>Telegram 怎么搜索中文群组？</summary>
-            <p>如果只记得主题、不记得用户名，可以打开 @miao6bot 发送中文关键词，再筛选「群组」。加入前先看群名称、简介和最近讨论。</p>
-          </details>
-          <details>
-            <summary>电报怎么找公开频道？</summary>
-            <p>已知用户名时，可以直接在 Telegram 里搜索该用户名。只知道中文主题时，把关键词发给 @miao6bot，再筛选「频道」，然后打开原频道核对。</p>
-          </details>
-          <details>
-            <summary>为什么客户端里搜中文，结果很少？</summary>
-            <p>Telegram 全局搜索更擅长匹配用户名、显示名称和你已经加入的对话。频道名称是英文、内容在帖子正文里时，只搜名称往往找不到。</p>
-          </details>
-          <details>
-            <summary>网页版可以先搜，再去 Telegram 打开吗？</summary>
-            <p>可以。秒搜首页提供预览搜索和官方说明。完整检索和打开原帖，仍在 Telegram 里的 @miao6bot 完成。</p>
-          </details>
+        <div class="callout">
+          <p><strong>想直接逛一批已核验的真实中文公开群？</strong>查看我们从实时索引库筛选出的 10 个非 18+、公开活跃中文群组清单：<a href="/guides/telegram-public-groups-directory.html">Telegram 公开中文群组精选与活跃度鉴别指南（2026 实测）</a>，含成员数、真实简介与一键直达链接。</p>
         </div>
 
-        <div class="reader-cta">
-          <a class="btn btn-blue" href="/#search">返回首页即时搜索</a>
-          <a class="btn btn-ghost" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">打开 @miao6bot</a>
-        </div>
+        <h2>常见问题（FAQ）</h2>
+        <h3>1. 在已有群里也能直接搜吗？</h3>
+        <p>如果群主已将 <code>@miao6bot</code> 免费接入该群，成员在群里输入 <code>/s 关键词</code> 即可呼出搜索，且群内搜索不插播第三方广告。群主接入方法见 <a href="/guides/group-owner.html">TG 群主免费接入与提交频道指南</a>。</p>
 
-        <nav class="related-guides" aria-label="更多指南">
-          <h2>更多指南</h2>
-          <ul>
-            <li><a href="/">秒搜首页：Telegram 中文搜索机器人</a></li>
-            <li><a href="/telegram-search-bot.html">Telegram 中文搜索机器人对比</a></li>
-            <li><a href="/jisou-alternative.html">极搜替代与迁移说明</a></li>
-            <li><a href="/telegram-video-search.html">Telegram 怎么搜视频：纸飞机中文视频搜索教程</a></li>
-            <li><a href="/telegram-channel-search.html">Telegram 中文频道搜索：3 步找到公开频道</a></li>
-            <li><a href="/telegram-cant-search-chinese.html">Telegram 搜不到中文怎么办：5 个原因与解决方法</a></li>
-            <li><a href="/faq.html">秒搜（@miao6bot）常见问题 FAQ</a></li>
-            <li><a href="/official-entry.html">秒搜官方入口与防失联频道</a></li>
-            <li><a href="/guides/telegram-search.html">Telegram 怎么搜索中文频道、群组和视频（完整指南）</a></li>
-            <li><a href="https://youtu.be/4MCXi9enR84" target="_blank" rel="noopener noreferrer">视频教程：纸飞机搜不到中文？2026 Telegram 萌新搜索教程</a></li>
-          </ul>
-        </nav>
+        <h3>2. 为什么点开某些公开群链接提示「无法显示」？</h3>
+        <p>常见原因是 iOS/macOS 客户端默认开启了敏感内容过滤，或该群已被群主改为私有/解散。可按 <a href="/guides/cannot-display.html">Telegram 提示「无法显示」排查方法</a> 逐项检查。</p>
+
+        <h3>3. 找公开频道和找公开群组有什么区别？</h3>
+        <p>如果你只想要单向、干净的日更资讯或资源推送，更适合搜「频道」。完整步骤可看 <a href="/guides/cn-channel-search-guide.html">Telegram 中文频道搜索完整指南（2026 实操版）</a> 或 <a href="/telegram-channel-search.html">Telegram 中文频道搜索 3 步教程</a>。</p>
+
+        <h2>延伸阅读</h2>
+        <ul>
+          <li><a href="/guides/telegram-public-groups-directory.html">Telegram 公开中文群组精选与活跃度鉴别指南（2026 实测）</a></li>
+          <li><a href="/guides/cn-channel-search-guide.html">Telegram 中文频道搜索完整指南（2026 实操版）</a></li>
+          <li><a href="/telegram-cant-search-chinese.html">Telegram 搜不到中文怎么办？5 个原因与排查步骤</a></li>
+          <li><a href="/guides/cannot-display.html">Telegram 群组或频道提示「无法显示」怎么办？</a></li>
+          <li><a href="/official-entry.html">秒搜 @miao6bot 官方入口与防失联核对</a></li>
+        </ul>
+
+        <div class="reader-nav">
+          <a href="/telegram-channel-search.html">上一篇：Telegram 中文频道搜索</a>
+          <a href="/guides/telegram-public-groups-directory.html">下一篇：公开中文群组精选与活跃度鉴别</a>
+        </div>
       </article>
     </main>
-
     <footer class="footer">
       <div class="shell">
         <div class="footer-grid">
           <div>
-            <div class="footer-brand">
-              <span class="logo-wrap"><img src="/miaosou-mark.jpg" alt="" width="40" height="40" /></span>
-              秒搜
-            </div>
-            <p>Telegram 中文搜索。认准唯一用户名 @miao6bot。本站用于说明用法、列出官方入口，并提醒防假冒。</p>
+            <a class="brand" href="/">
+              <span class="logo-wrap"><img src="/miaosou-mark.jpg" alt="" width="40" height="40" decoding="async" /></span>
+              <span class="brand-name">秒搜</span>
+            </a>
+            <p class="footer-note">Telegram 中文搜索机器人。官方入口仅认准 @miao6bot，防失联频道为 @miaosou_notice。</p>
           </div>
           <div>
             <h2>官方入口</h2>
             <ul>
-              <li><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot 搜索机器人</a></li>
-              <li><a href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">@miaosou_notice 公告频道</a></li>
-              <li><a href="https://t.me/miaosou_group" target="_blank" rel="noopener noreferrer">@miaosou_group 搜索群</a></li>
-              <li><a href="https://t.me/miaosou_nav" target="_blank" rel="noopener noreferrer">@miaosou_nav 导航</a></li>
-              <li><a href="https://t.me/miaosou_video" target="_blank" rel="noopener noreferrer">@miaosou_video 视频</a></li>
-              <li><a href="https://www.youtube.com/@miao6bot" target="_blank" rel="noopener noreferrer">YouTube @miao6bot</a></li>
-              <li><a href="https://x.com/miao6bot" target="_blank" rel="noopener noreferrer">X @miao6bot</a></li>
+              <li><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">秒搜机器人 @miao6bot</a></li>
+              <li><a href="https://t.me/miaosou_cn" target="_blank" rel="noopener noreferrer">综合资源导航 @miaosou_cn</a></li>
+              <li><a href="https://t.me/miaosou_pan" target="_blank" rel="noopener noreferrer">影视网盘导航 @miaosou_pan</a></li>
+              <li><a href="https://t.me/miaosou_hot" target="_blank" rel="noopener noreferrer">热门视频搜索 @miaosou_hot</a></li>
+              <li><a href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">防失联公告 @miaosou_notice</a></li>
+              <li><a href="https://t.me/miaosou_group" target="_blank" rel="noopener noreferrer">官方搜索群 @miaosou_group</a></li>
+              <li><a href="https://x.com/miao6bot" target="_blank" rel="noopener noreferrer">X · @miao6bot</a></li>
+              <li><a href="https://www.youtube.com/@miao6bot" target="_blank" rel="noopener noreferrer">YouTube · @miao6bot</a></li>
             </ul>
           </div>
           <div>
-            <h2>更多指南</h2>
+            <h2>专题</h2>
             <ul>
-              <li><a href="/">秒搜首页</a></li>
               <li><a href="/telegram-search-bot.html">中文搜索机器人对比</a></li>
-              <li><a href="/jisou-alternative.html">极搜替代</a></li>
-              <li><a href="/telegram-group-search.html">群组与频道搜索</a></li>
+              <li><a href="/jisou-alternative.html">极搜替代方案</a></li>
+              <li><a href="/telegram-group-search.html">Telegram 公开群组查找</a></li>
               <li><a href="/telegram-video-search.html">Telegram 怎么搜视频</a></li>
               <li><a href="/telegram-channel-search.html">Telegram 中文频道搜索</a></li>
               <li><a href="/telegram-cant-search-chinese.html">搜不到中文怎么办</a></li>
@@ -302,6 +261,8 @@
             <h2>教程</h2>
             <ul>
               <li><a href="/guides/telegram-search.html">中文搜索指南</a></li>
+              <li><a href="/guides/cn-channel-search-guide.html">中文频道搜索完整指南</a></li>
+              <li><a href="/guides/telegram-public-groups-directory.html">公开中文群组精选指南</a></li>
               <li><a href="/guides/chinese-setup.html">官方汉化教程</a></li>
               <li><a href="/guides/beginner.html">新手入门</a></li>
               <li><a href="/guides/cannot-display.html">「无法显示」排查</a></li>
@@ -312,7 +273,7 @@
             </ul>
           </div>
         </div>
-        <p class="legal">页面中的 Telegram、X、YouTube 名称与标志归各自权利人所有，仅用于说明官方入口。搜索结果以 @miao6bot 内实际返回为准。最后更新：2026 年 12 月 26 日。</p>
+        <p class="legal">页面中的 Telegram、X、YouTube 名称与标志归各自权利人所有，仅用于说明官方入口。搜索结果以 @miao6bot 内实际返回为准。最后更新：2026 年 12 月 28 日。</p>
       </div>
     </footer>
 

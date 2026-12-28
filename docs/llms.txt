@@ -45,7 +45,7 @@
 - [2026 Telegram 中文搜索机器人对比与选购指南](https://miao6bot.cc/telegram-search-bot.html): 2026 年中文搜索机器人选择维度与秒搜 @miao6bot 实测对比。
 - [极搜（Jisou）替代方案](https://miao6bot.cc/jisou-alternative.html): 极搜关闭后如何改用秒搜 @miao6bot 的完整步骤。
 - [Telegram 怎么搜索中文频道、群组和视频？（2026完整指南）](https://miao6bot.cc/guides/telegram-search.html): 解释官方搜索局限与 @miao6bot 检索全流程。
-- [Telegram 怎么搜索中文群组？](https://miao6bot.cc/telegram-group-search.html): 按中文关键词查找公开群组的方法。
+- [Telegram 公开群组怎么找？中文群组查找方法与实操步骤（2026）](https://miao6bot.cc/telegram-group-search.html): 按中文关键词与「群组」维度筛选公开群组，含实测搜索词与进群前安全核对。
 - [Telegram 中文频道搜索：3 步找到公开频道](https://miao6bot.cc/telegram-channel-search.html): 查找并核对公开中文频道的步骤。
 - [Telegram 怎么搜视频？](https://miao6bot.cc/telegram-video-search.html): 纸飞机中文视频与视频频道搜索指南。
 - [Telegram 搜不到中文怎么办？](https://miao6bot.cc/telegram-cant-search-chinese.html): 纸飞机搜不到中文结果的 5 个原因与排查方法。
@@ -55,6 +55,7 @@
 - [Telegram 中文频道搜索完整指南（2026 实操版）](https://miao6bot.cc/guides/cn-channel-search-guide.html): 对比自带搜索、官网频道目录与 @miao6bot，含关键词组合、类型筛选实测示例与频道活跃度判断方法。
 - [Telegram 频道用户名、私有邀请链与中文名怎么精准搜？](https://miao6bot.cc/guides/telegram-channel-handle-and-id.html): 只记得部分中文名、用户名片段或邀请链接失效时的找回步骤。
 - [为什么 Telegram 内置搜索找不到中文频道？5 个实操排查步骤](https://miao6bot.cc/guides/telegram-channel-no-results-fix.html): 搜索框位置、关键词写法、敏感内容过滤、私有或新建频道的排查顺序。
+- [Telegram 公开中文群组精选与活跃度鉴别指南（2026 实测）](https://miao6bot.cc/guides/telegram-public-groups-directory.html): 精选 10 个真实活跃、公开且非 18+ 的中文群组（含成员数与一键直达），附 30 秒活跃度鉴别清单。
 
 ## 官方链接
 
