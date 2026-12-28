@@ -531,6 +531,62 @@
     });
   }
 
+  // 热门分类 (#directory): tab switching + 「直达搜索」 buttons.
+  // These handlers lived in the old main bundle and were lost when the homepage moved to search-v2.js.
+  const catTabs = $$(".cat-tabs button[data-cat]");
+  const dirCards = $$("#directory .dir-card");
+  const dirStatus = $("#dir-status");
+  const dirEmpty = $("#dir-empty");
+
+  function showDirCat(cat) {
+    let shown = 0;
+    dirCards.forEach((card) => {
+      const on = card.dataset.cat === cat;
+      card.hidden = !on;
+      if (on) shown += 1;
+    });
+    let label = "";
+    catTabs.forEach((tab) => {
+      const on = tab.dataset.cat === cat;
+      tab.classList.toggle("is-on", on);
+      tab.setAttribute("aria-pressed", String(on));
+      if (on) label = tab.textContent.trim();
+    });
+    if (dirStatus) dirStatus.textContent = label + " · " + shown + " 个入口";
+    if (dirEmpty) dirEmpty.classList.toggle("is-on", shown === 0);
+  }
+
+  if (catTabs.length && dirCards.length) {
+    catTabs.forEach((tab) => {
+      tab.addEventListener("click", () => showDirCat(tab.dataset.cat || "official"));
+    });
+    const initialTab = catTabs.find((t) => t.classList.contains("is-on")) || catTabs[0];
+    showDirCat(initialTab.dataset.cat || "official");
+  }
+
+  // 「直达搜索」: fill the search box, run the live search, and scroll back up to #search.
+  $$("#directory [data-launch]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const kw = (btn.dataset.launch || btn.textContent || "").trim();
+      if (!kw) return;
+      if (inputEl) {
+        inputEl.value = kw;
+        if (clearBtn) clearBtn.hidden = false;
+      }
+      runSearch(kw, 1, false);
+      const searchSection = $("#search") || formEl;
+      if (searchSection) searchSection.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+
+  // Empty-state button: open the official bot with the web attribution tag.
+  const emptyGoBtn = $("#empty-go");
+  if (emptyGoBtn) {
+    emptyGoBtn.addEventListener("click", () => {
+      window.open(BOT_WEB, "_blank", "noopener,noreferrer");
+    });
+  }
+
   // Static fallback chips click
   $$("#hot-chips .chip").forEach((b) => {
     b.addEventListener("click", () => {
