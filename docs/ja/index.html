@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="ja">
   <head>
+    <!-- Google tag (gtag.js): queue config immediately, fetch gtag.js after load so it does not compete with first paint -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -26,8 +27,8 @@
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>秒搜 MiaoSou @miao6bot — Telegram 中国語チャンネル・グループ・動画検索ボット (2026)</title>
-    <meta name="description" content="秒搜（MiaoSou / @miao6bot）は無料の Telegram 検索エンジンです。3,600万件以上の公開投稿、1,260万件以上の動画、13.8万以上の中国語公開チャンネル・グループを収録し、元投稿へ直接アクセスできます。" />
+    <title>秒搜 @miao6bot — 2026年 Telegram 中国語検索ボット | 中国語チャンネル・グループ・動画検索</title>
+    <meta name="description" content="秒搜 @miao6bot は Telegram の中国語検索ボットです。キーワードを送るだけで公開チャンネル、グループ、動画、画像、テキストを検索でき、結果から元の投稿に直接アクセスできます。3,600万+ の公開投稿、13.8万+ の中国語公開チャンネルとグループを収録。検索は無料、グループへの導入も無料で、グループ内に第三者の広告は表示しません。" />
     <meta name="robots" content="index,follow" />
     <link rel="canonical" href="https://miao6bot.cc/ja/" />
     <link rel="alternate" hreflang="zh-Hans" href="https://miao6bot.cc/" />
@@ -35,152 +36,2033 @@
     <link rel="alternate" hreflang="en" href="https://miao6bot.cc/en/" />
     <link rel="alternate" hreflang="ja" href="https://miao6bot.cc/ja/" />
     <link rel="alternate" hreflang="x-default" href="https://miao6bot.cc/" />
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "秒搜 MiaoSou", "alternateName": "@miao6bot", "url": "https://miao6bot.cc/ja/", "inLanguage": "ja", "description": "秒搜（MiaoSou / @miao6bot）は無料の Telegram 検索エンジンです。3,600万件以上の公開投稿、1,260万件以上の動画、13.8万以上の中国語公開チャンネル・グループを収録し、元投稿へ直接アクセスできます。"}</script>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "秒搜（@miao6bot）とは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "秒搜（@miao6bot）は、Telegram 上の公開チャンネル・グループ・動画・画像・テキスト投稿を検索できる無料検索ボットです。3,600万件以上の公開投稿と13.8万以上のチャンネル・グループを収録しています。"}}, {"@type": "Question", "name": "Webブラウザだけでもチャンネルを探せますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。カテゴリー一覧ページからAI、テクノロジー、ニュース、アニメ、電子書籍などの厳選チャンネルをログイン不要で閲覧でき、気になったチャンネルは Telegram で直接開けます。"}}, {"@type": "Question", "name": "自分の公開チャンネルを無料で登録できますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。https://t.me/miao6bot?start=submit に公開チャンネルの @username またはリンクを送信するだけで無料登録できます。"}}]}</script>
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt" />
+    <link rel="preconnect" href="https://api.miao6bot.cc" crossorigin />
     <meta name="theme-color" content="#F5F5F7" />
     <link rel="icon" href="/favicon-32.png" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ja_JP" />
     <meta property="og:url" content="https://miao6bot.cc/ja/" />
-    <meta property="og:title" content="秒搜 MiaoSou @miao6bot — Telegram 中国語チャンネル・グループ・動画検索ボット (2026)" />
-    <meta property="og:description" content="秒搜（MiaoSou / @miao6bot）は無料の Telegram 検索エンジンです。3,600万件以上の公開投稿、1,260万件以上の動画、13.8万以上の中国語公開チャンネル・グループを収録し、元投稿へ直接アクセスできます。" />
+    <meta property="og:title" content="秒搜 @miao6bot — 2026年 Telegram 中国語検索ボット | 中国語チャンネル・グループ・動画検索" />
+    <meta property="og:description" content="秒搜 @miao6bot は Telegram の中国語検索ボットです。チャンネル、グループ、動画、画像、テキストで公開結果を絞り込み、元の投稿へ直接アクセスできます。公式入口：https://t.me/miao6bot" />
     <meta property="og:image" content="https://miao6bot.cc/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <style>:root{--bg:#f5f5f7;--card:#ffffff;--ink:#1d1d1f;--ink-2:rgba(29,29,31,.76);--ink-3:rgba(29,29,31,.56);--line:rgba(29,29,31,.1);--blue:#0066cc;--blue-d:#0052a3;--green:#166b31;--radius:16px;--shadow:0 2px 12px rgba(0,0,0,.05)}
-*{box-sizing:border-box}
-html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Noto Sans SC","Noto Sans TC","Noto Sans JP","Segoe UI",Roboto,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:var(--blue);text-decoration:none}
-a:hover{text-decoration:underline}
-.shell{max-width:1080px;margin:0 auto;padding:0 20px}
-.nav{position:sticky;top:0;z-index:40;background:rgba(245,245,247,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap;padding:8px 0}
-.brand{display:inline-flex;align-items:center;gap:8px;color:var(--ink);font-weight:700;font-size:17px;text-decoration:none}
-.brand:hover{text-decoration:none}
-.brand img{width:32px;height:32px;border-radius:8px;display:block}
-.nav-links{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:14px}
-.nav-links a{color:var(--ink-2);font-weight:500}
-.nav-links a:hover{color:var(--blue);text-decoration:none}
-.lang-sw{display:inline-flex;align-items:center;gap:4px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 6px;font-size:12px}
-.lang-sw a,.lang-sw span{padding:3px 8px;border-radius:999px;color:var(--ink-2);font-weight:500;text-decoration:none;white-space:nowrap}
-.lang-sw a:hover{background:rgba(0,102,204,.08);color:var(--blue)}
-.lang-sw .active{background:var(--blue);color:#fff}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:600;border:1px solid transparent;cursor:pointer;text-decoration:none;transition:background .15s}
-.btn:hover{text-decoration:none}
-.btn-blue{background:var(--blue);color:#fff}
-.btn-blue:hover{background:var(--blue-d);color:#fff}
-.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
-.btn-ghost:hover{background:#f0f0f5}
-.hero{padding:32px 0 20px}
-.hero-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px 28px;box-shadow:var(--shadow)}
-.kicker{font-size:13px;font-weight:600;color:var(--blue);letter-spacing:.02em;margin-bottom:8px}
-h1{margin:0 0 12px;font-size:clamp(24px,3.6vw,36px);line-height:1.25;letter-spacing:-.02em}
-h2{margin:0 0 14px;font-size:22px;line-height:1.3}
-h3{margin:0 0 8px;font-size:17px;line-height:1.35}
-.lead{margin:0 0 20px;color:var(--ink-2);font-size:16px;max-width:760px}
-.stats-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:20px 0}
-.stat-box{background:var(--bg);border-radius:14px;padding:14px 16px;border:1px solid var(--line)}
-.stat-num{font-size:22px;font-weight:700;color:var(--ink);line-height:1.2}
-.stat-lbl{font-size:13px;color:var(--ink-3);margin-top:4px}
-.search-bar{display:flex;gap:8px;max-width:640px;margin:18px 0 8px;flex-wrap:wrap}
-.search-bar input{flex:1;min-width:220px;padding:12px 16px;border-radius:999px;border:1px solid rgba(29,29,31,.18);font-size:15px;background:#fff;color:var(--ink)}
-.search-bar input:focus{outline:2px solid var(--blue);outline-offset:1px}
-.section{padding:20px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
-.grid-sm{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
-.card-title{font-size:16px;font-weight:700;color:var(--ink);margin:0;line-height:1.35}
-.card-title a{color:var(--ink)}
-.card-title a:hover{color:var(--blue)}
-.card-desc{font-size:14px;color:var(--ink-2);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.meta-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--ink-3)}
-.badge{display:inline-flex;align-items:center;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;background:rgba(0,102,204,.1);color:var(--blue)}
-.badge-group{background:rgba(22,107,49,.12);color:var(--green)}
-.card-actions{margin-top:auto;padding-top:8px;display:flex;gap:8px;flex-wrap:wrap}
-.card-actions a{font-size:13px;font-weight:600}
-.crumb{font-size:13px;color:var(--ink-3);margin:0 0 14px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.crumb a{color:var(--ink-2)}
-.faq-list{display:grid;gap:12px}
-.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
-.faq-item h3{font-size:16px;margin:0 0 6px}
-.faq-item p{margin:0;font-size:14px;color:var(--ink-2)}
-.pill-list{display:flex;flex-wrap:wrap;gap:8px}
-.pill{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:13px;color:var(--ink);font-weight:500}
-.pill:hover{border-color:var(--blue);color:var(--blue);text-decoration:none}
-.cta-box{background:linear-gradient(135deg,#0b66d4,#004a9f);color:#fff;border-radius:20px;padding:24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.cta-box h2,.cta-box p{color:#fff;margin:0}
-.cta-box p{opacity:.9;font-size:14px;margin-top:4px}
-.cta-box .btn-white{background:#fff;color:#004a9f}
-.cta-box .btn-white:hover{background:#eef4ff}
-.footer{margin-top:32px;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--ink-3);font-size:13px}
-.footer-links{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px}
-.footer-links a{color:var(--ink-2)}
-@media (max-width:640px){.hero-card{padding:22px 18px}.nav-links{gap:10px;font-size:13px}}</style>
+    <meta name="twitter:title" content="秒搜 @miao6bot — Telegram 中国語検索ボット" />
+    <meta name="twitter:description" content="Telegram 中国語検索ボット @miao6bot。唯一のユーザー名をご確認ください。検索は無料、結果から元の投稿へ直接アクセスできます。" />
+    <meta name="twitter:image" content="https://miao6bot.cc/og.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "秒搜",
+        "alternateName": "@miao6bot",
+        "url": "https://miao6bot.cc/",
+        "description": "Telegram 中国語検索ボットの公式紹介と利用ポータル",
+        "inLanguage": "ja",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://t.me/miao6bot",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "秒搜",
+        "alternateName": "@miao6bot",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Telegram",
+        "url": "https://miao6bot.cc/",
+        "installUrl": "https://t.me/miao6bot",
+        "description": "秒搜（@miao6bot）は無料で公開されている Telegram の中国語グループ、チャンネル、リソース検索エンジンで、2026年12月時点で 3,600万+ の公開投稿と 13.8万+ の中国語公開チャンネル・グループを収録し、チャンネル、グループ、動画、画像、テキストの5種類の絞り込みに対応、結果から元の投稿へ直接アクセスできます。",
+        "inLanguage": "ja",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Telegram の中国語検索ボットはどれが使いやすい？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "選ぶときはまずユーザー名を確認し、チャンネル、グループ、動画、画像、テキストで絞り込めるか、結果から元の投稿に戻れるかを見ます。秒搜の公式ユーザー名は @miao6bot で、検索は無料、この5種類の絞り込みに対応しています。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "極搜が使えなくなったとき、安定した代替は？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "以前使っていた中国語検索ボットが一時的に開けない場合は、秒搜 @miao6bot に切り替えられます。まずユーザー名を確認し、キーワードを送ってください。入口の変更は公式お知らせチャンネル @miaosou_notice をご確認ください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "秒搜 @miao6bot の使い方は？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Telegram で @miao6bot を開き、開始を押してから中国語キーワードを送ります。本ページでキーワードを入力してプレビュー検索し、ボットに移動して該当するリソースを見ることもできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "動画、画像、公開チャンネルを正確に絞り込むには？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "検索後に種類フィルターを使い、チャンネル、グループ、動画、画像、テキストだけを表示します。本ページの検索バー下のフィルターボタンと、@miao6bot 内の結果分類のどちらでも範囲を絞れます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "秒搜を自分の Telegram グループに追加できますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "できます。グループ管理者が @miao6bot をグループに追加すると、メンバーはグループ内で検索できます。導入は無料で、グループ内では検索のみを提供し、第三者の広告は表示しません。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ボットと連絡が取れなくなるのを防ぐには？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "唯一のユーザー名 @miao6bot を覚え、公式お知らせチャンネル @miaosou_notice を保存してください。ボットが一時的に開けない場合は、お知らせチャンネルで公開される入口をご確認ください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Telegram で中国語のチャンネルとグループを検索するには？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Telegram で秒搜 @miao6bot（https://t.me/miao6bot）を開き、開始を押してから中国語キーワードを直接送り、結果の下で「チャンネル」または「グループ」を選んで絞り込み、結果をクリックすると Telegram の元の投稿に戻れます。先に公式サイト https://miao6bot.cc/ でキーワードを入力してプレビュー検索することもできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Telegram で中国語が見つからないときは？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Telegram 上部の全体検索は主に名前とユーザー名を照合し、通常はチャンネルやグループ内の投稿内容を検索しないため、中国語のテーマを入力しても結果が出ないことがよくあります。@miao6bot を開いて短い中国語キーワードを送り、チャンネル、グループ、動画、画像、テキストで絞り込んでください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "2026年に使いやすい Telegram 中国語検索ボットは？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "選ぶときは、公式ユーザー名が固定されているか、中国語キーワードで公開チャンネル、グループ、動画を検索できるか、種類で絞り込めるか、結果が元の投稿に直接つながるか、検索が無料かを確認できます。秒搜の公式ユーザー名は @miao6bot、公式サイトは https://miao6bot.cc/ で、チャンネル、グループ、動画、画像、テキストでの絞り込みに対応し、一般ユーザーの検索は無料です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "自分の Telegram チャンネルを無料で登録申請するには？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "公式サイト https://miao6bot.cc/ で「➕ チャンネルを登録」を押すか、https://t.me/miao6bot?start=submit を直接開き、@miao6bot に入ったら公開チャンネルのリンクまたは @ユーザー名 を送ると申請できます。申請は無料です。収録されるかどうか、その後どのように表示されるかは、ボットの実際の処理結果によります。"
+            }
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "Telegram で中国語が見つからない？2026年 Telegram 初心者検索チュートリアル：3ステップでグループ・チャンネル・動画を探す",
+        "description": "初心者検索チュートリアル：5分33秒で Telegram で中国語が見つからない理由を解説し、秒搜 @miao6bot を使った簡体字中国語への切り替え、チャンネル/グループ/ボットの見分け方、実際のキーワードでの操作と種類別の絞り込み、初心者のトラブル回避と連絡先確保の基本を実演します。",
+        "thumbnailUrl": [
+          "https://i.ytimg.com/vi/4MCXi9enR84/hqdefault.jpg"
+        ],
+        "uploadDate": "2026-12-25T02:24:07-08:00",
+        "duration": "PT5M33S",
+        "embedUrl": "https://www.youtube.com/embed/4MCXi9enR84",
+        "contentUrl": "https://youtu.be/4MCXi9enR84",
+        "url": "https://youtu.be/4MCXi9enR84",
+        "inLanguage": "ja",
+        "publisher": {
+          "@type": "Organization",
+          "name": "秒搜",
+          "alternateName": "@miao6bot",
+          "url": "https://miao6bot.cc/"
+        },
+        "hasPart": [
+          {
+            "@type": "Clip",
+            "name": "なぜ Telegram で中国語が見つからないのか？",
+            "startOffset": 0,
+            "endOffset": 44,
+            "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=0s"
+          },
+          {
+            "@type": "Clip",
+            "name": "ステップ1：中国語に切り替えてグループ/チャンネル/ボットを見分ける",
+            "startOffset": 44,
+            "endOffset": 102,
+            "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=44s"
+          },
+          {
+            "@type": "Clip",
+            "name": "ステップ2：秒搜 @miao6bot を正しく開く",
+            "startOffset": 102,
+            "endOffset": 150,
+            "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=102s"
+          },
+          {
+            "@type": "Clip",
+            "name": "ステップ3：初心者向け実例3つと5種類のフィルター",
+            "startOffset": 150,
+            "endOffset": 231,
+            "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=150s"
+          },
+          {
+            "@type": "Clip",
+            "name": "ステップ4：トラブル回避と連絡先確保の3つの基本",
+            "startOffset": 231,
+            "endOffset": 289,
+            "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=231s"
+          },
+          {
+            "@type": "Clip",
+            "name": "30秒で復習：初心者検索の3ステップ",
+            "startOffset": 289,
+            "endOffset": 333,
+            "url": "https://www.youtube.com/watch?v=4MCXi9enR84&t=289s"
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "何を検索すればいいかわからない？秒搜の /hot 急上昇ランキング + 公式サイト検索で、3ステップで活発な中国語チャンネルを見つける｜Telegram 初心者チュートリアル @miao6bot",
+        "description": "何を検索すればいいかわからない？84秒で @miao6bot の /hot 急上昇ランキング、カテゴリー絞り込み、公式サイトの「登録者数順」を学び、3ステップで活発な中国語チャンネルとグループを選び出せます。",
+        "thumbnailUrl": [
+          "https://i.ytimg.com/vi/_KDz8LN6Qz8/hqdefault.jpg"
+        ],
+        "uploadDate": "2026-12-28T22:50:47-08:00",
+        "duration": "PT1M24S",
+        "embedUrl": "https://www.youtube.com/embed/_KDz8LN6Qz8",
+        "contentUrl": "https://youtu.be/_KDz8LN6Qz8",
+        "url": "https://youtu.be/_KDz8LN6Qz8",
+        "inLanguage": "ja",
+        "publisher": {
+          "@type": "Organization",
+          "name": "秒搜",
+          "alternateName": "@miao6bot",
+          "url": "https://miao6bot.cc/"
+        },
+        "hasPart": [
+          {
+            "@type": "Clip",
+            "name": "何を検索すればいいかわからない？",
+            "startOffset": 0,
+            "endOffset": 11,
+            "url": "https://www.youtube.com/watch?v=_KDz8LN6Qz8&t=0s"
+          },
+          {
+            "@type": "Clip",
+            "name": "ステップ1：/hot 急上昇ランキングを開く",
+            "startOffset": 11,
+            "endOffset": 24,
+            "url": "https://www.youtube.com/watch?v=_KDz8LN6Qz8&t=11s"
+          },
+          {
+            "@type": "Clip",
+            "name": "ステップ2：人気ワードを押し、種類で絞り込む",
+            "startOffset": 24,
+            "endOffset": 41,
+            "url": "https://www.youtube.com/watch?v=_KDz8LN6Qz8&t=24s"
+          },
+          {
+            "@type": "Clip",
+            "name": "ステップ3：公式サイト miao6bot.cc で活発なチャンネルを選ぶ",
+            "startOffset": 41,
+            "endOffset": 59,
+            "url": "https://www.youtube.com/watch?v=_KDz8LN6Qz8&t=41s"
+          },
+          {
+            "@type": "Clip",
+            "name": "まとめと公式入口",
+            "startOffset": 59,
+            "endOffset": 84,
+            "url": "https://www.youtube.com/watch?v=_KDz8LN6Qz8&t=59s"
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "秒搜",
+        "alternateName": ["@miao6bot", "Miaosou"],
+        "url": "https://miao6bot.cc/",
+        "logo": "https://miao6bot.cc/miaosou-mark.jpg",
+        "description": "中国語ユーザー向けの Telegram グループ、チャンネル、リソース検索エンジン。3,600万+ の公開投稿と 13.8万+ の中国語公開チャンネル・グループを収録し、無料で利用できます。",
+        "sameAs": [
+          "https://t.me/miao6bot",
+          "https://x.com/miao6bot",
+          "https://www.youtube.com/@miao6bot",
+          "https://t.me/miaosou_cn",
+          "https://t.me/miaosou_pan",
+          "https://t.me/miaosou_hot",
+          "https://t.me/miaosou_notice",
+          "https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot"
+        ]
+      }
+    </script>
+    <style>:root{--bg: #f5f5f7;--card: #ffffff;--ink: #1d1d1f;--ink-2: rgba(29, 29, 31, .72);--ink-3: rgba(29, 29, 31, .52);--line: rgba(29, 29, 31, .08);--blue: #0071e3;--blue-press: #0077ed;--gold: #d97706;--gold-2: #f59e0b;--gold-soft: rgba(217, 119, 6, .1);--radius-lg: 24px;--radius-md: 18px;--shadow: 0 18px 48px rgba(0, 0, 0, .06);--shadow-sm: 0 8px 24px rgba(0, 0, 0, .04);--shell: 1200px;--nav-h: 68px;--font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Noto Sans SC", sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px)}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}img{max-width:100%;display:block}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}button,input{font:inherit}h1,h2,h3,p{margin:0}:focus-visible{outline:2px solid var(--blue);outline-offset:3px}.skip{position:absolute;left:12px;top:-40px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:10px;z-index:80}.skip:focus{top:12px}.shell{width:min(var(--shell),calc(100% - 40px));margin:0 auto}.nav{position:sticky;top:0;z-index:50;height:var(--nav-h);background:#f5f5f7b8;backdrop-filter:saturate(180%) blur(22px);-webkit-backdrop-filter:saturate(180%) blur(22px);border-bottom:1px solid var(--line)}.nav-inner{height:100%;display:flex;align-items:center;gap:18px}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;min-width:0}.brand:hover{text-decoration:none}.logo-wrap{width:40px;height:40px;border-radius:50%;overflow:hidden;flex:none;background:#1a1008;box-shadow:0 0 0 1px #d9770647}.logo-wrap img{width:100%;height:100%;object-fit:cover;object-position:center 28%;transform:scale(1.12);transform-origin:center 30%}.brand-name{font-weight:700;letter-spacing:-.02em;font-size:18px}.brand-pill{font-size:12px;color:var(--ink-2);background:#fffc;border:1px solid var(--line);border-radius:999px;padding:3px 9px;white-space:nowrap}.nav-links{display:flex;align-items:center;justify-content:center;gap:4px;margin:0 auto}.nav-links a{color:var(--ink-2);font-size:14px;padding:8px 10px;border-radius:999px;text-decoration:none}.nav-links a:hover,.nav-links a.is-active{color:var(--ink);background:#fffc;text-decoration:none}.nav-cta{margin-left:auto}.menu-btn{display:none;width:42px;height:42px;border:1px solid var(--line);background:#fff;border-radius:50%;align-items:center;justify-content:center;cursor:pointer}.menu-btn span,.menu-btn span:before,.menu-btn span:after{display:block;width:16px;height:1.5px;background:var(--ink);border-radius:2px;position:relative}.menu-btn span:before,.menu-btn span:after{content:"";position:absolute;left:0}.menu-btn span:before{top:-5px}.menu-btn span:after{top:5px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid transparent;cursor:pointer;text-decoration:none;font-weight:600;font-size:15px;line-height:1;white-space:nowrap}.btn:hover{text-decoration:none}.btn-blue{background:var(--blue);color:#fff}.btn-blue:hover{background:var(--blue-press);color:#fff}.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}.btn-ghost:hover{background:#fafafa;color:var(--ink)}.btn-gold{background:var(--gold-soft);color:#9a4d05;border-color:#d977062e}.hero{padding:36px 0 12px}.hero-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:48px 48px 36px;text-align:center}.hero-logo{width:88px;height:88px;margin:0 auto 18px;border-radius:50%;overflow:hidden;background:#1a1008;box-shadow:0 10px 30px #d977062e,0 0 0 1px #d9770633}.hero-logo img{width:100%;height:100%;object-fit:cover;object-position:center 28%;transform:scale(1.12);transform-origin:center 30%}.kicker{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-size:13px;font-weight:650;letter-spacing:.04em}.hero h1{margin:12px auto 0;max-width:16em;font-size:clamp(32px,5vw,52px);line-height:1.12;letter-spacing:-.035em;font-weight:700}.lead{margin:16px auto 0;max-width:38em;color:var(--ink-2);font-size:18px}.search-wrap{margin:28px auto 0;max-width:760px}.search{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;box-shadow:var(--shadow-sm);padding:8px 8px 8px 20px}.search svg{flex:none;color:var(--ink-3)}.search input{flex:1;min-width:0;border:0;outline:none;background:transparent;color:var(--ink);font-size:17px;height:44px}.search input::placeholder{color:var(--ink-3)}.type-tabs,.cat-tabs,.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.type-tabs{margin-top:16px}.pill{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;min-height:36px;padding:0 14px;cursor:pointer;font-size:14px}.pill.is-on{background:var(--ink);color:#fff;border-color:var(--ink)}.chips{margin-top:14px}.chip{border:0;background:#0071e314;color:var(--blue);border-radius:999px;min-height:34px;padding:0 12px;cursor:pointer;font-size:13px}.hero-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}.hint{margin-top:12px;color:var(--ink-3);font-size:13px}.results{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:24px}.results-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin-bottom:16px}.results h2{font-size:24px;letter-spacing:-.03em}.results-head p{margin-top:6px;color:var(--ink-2);font-size:14px}.results-list{display:grid;gap:10px}.result-card{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:18px;background:#fbfbfd;color:inherit;text-decoration:none}.result-card:hover{text-decoration:none;background:#fff;box-shadow:var(--shadow-sm)}.result-card h3{font-size:17px;letter-spacing:-.02em;line-height:1.35}.result-meta{margin-top:6px;color:var(--ink-3);font-size:13px}.result-card .btn{min-height:40px;font-size:14px}.pager{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:16px}.pager[hidden],.results[hidden],.results-fallback[hidden]{display:none}.pager span{color:var(--ink-2);font-size:14px}.results-fallback{margin-top:8px;padding:18px;border-radius:18px;background:#f5f5f7}.results-fallback p{color:var(--ink-2);margin-bottom:14px}.results.is-loading .results-list{opacity:.55}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);padding:22px 20px;text-align:left}.stat strong{display:block;font-size:28px;letter-spacing:-.03em;line-height:1.15}.stat span{display:block;margin-top:6px;color:var(--ink-2);font-size:14px}.stat-note{margin-top:10px;color:var(--ink-3);font-size:12px;text-align:center}.section{padding:56px 0 8px}.section-head{margin-bottom:20px}.section-head h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.03em;line-height:1.15}.section-head p{margin-top:8px;color:var(--ink-2);max-width:42em}.notice{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:28px}.notice-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin-bottom:18px}.notice h2{font-size:28px;letter-spacing:-.03em}.notice-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}.notice-list{display:grid;gap:10px}.notice-item{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:#fbfbfd}.notice-item small{display:block;color:var(--ink-3);font-size:12px;margin-bottom:2px}.notice-item strong{font-size:15px;font-weight:650}.notice-item a{font-weight:650}.warn{background:linear-gradient(180deg,#fffaf3,#fff);border:1px solid rgba(217,119,6,.16);border-radius:18px;padding:18px}.warn h3{font-size:16px;margin-bottom:8px}.warn p,.warn li{color:var(--ink-2);font-size:14px}.warn ul{margin:8px 0 0;padding-left:18px}.cat-tabs{justify-content:flex-start;margin-bottom:16px}.dir-status{min-height:22px;color:var(--ink-3);font-size:13px;margin-bottom:12px}.dir-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.dir-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);padding:20px;display:flex;flex-direction:column;min-height:230px}.dir-card[hidden]{display:none}.dir-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.avatar{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--gold-soft);color:#9a4d05;font-weight:700;overflow:hidden}.avatar img{width:100%;height:100%;object-fit:cover}.tag{font-size:12px;color:var(--ink-2);background:#f5f5f7;border-radius:999px;padding:4px 9px}.dir-card h3{font-size:18px;letter-spacing:-.02em}.dir-card p{margin:8px 0 16px;color:var(--ink-2);font-size:14px;flex:1}.dir-card .btn{align-self:flex-start;min-height:40px;font-size:14px}.empty{display:none;background:var(--card);border:1px dashed rgba(29,29,31,.16);border-radius:var(--radius-lg);padding:28px;text-align:center;color:var(--ink-2)}.empty.is-on{display:block}.bento{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}.bento-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);padding:26px}.bento-card.wide{grid-column:1 / -1}.bento-card h3{font-size:22px;letter-spacing:-.02em;margin:10px 0 8px}.bento-card p{color:var(--ink-2)}.icon-badge{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:#f5f5f7;color:var(--blue)}.bento-card.gold .icon-badge{background:var(--gold-soft);color:var(--gold)}.owner-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:24px;box-shadow:var(--shadow-sm)}.step-num{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#fff;font-weight:700;margin-bottom:14px}.step h3{font-size:18px;margin-bottom:6px}.step p{color:var(--ink-2);font-size:15px}.guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.guide-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);padding:22px;color:inherit;text-decoration:none}.guide-card:hover{text-decoration:none;box-shadow:var(--shadow)}.guide-card small{color:var(--gold);font-weight:650;font-size:12px}.guide-card h3{margin:8px 0;font-size:20px;letter-spacing:-.02em;line-height:1.3}.guide-card p{color:var(--ink-2);font-size:14px}.guide-card span{display:inline-block;margin-top:14px;color:var(--blue);font-weight:650;font-size:14px}.compare-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);overflow:auto}.compare-table{width:100%;border-collapse:collapse;min-width:680px}.compare-table th,.compare-table td{text-align:left;vertical-align:top;padding:16px 18px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.5}.compare-table thead th{color:var(--ink);font-size:14px;background:#fbfbfd}.compare-table tbody th{width:22%;color:var(--ink);font-weight:650}.compare-table td{color:var(--ink-2)}.compare-table tbody tr:last-child th,.compare-table tbody tr:last-child td{border-bottom:0}.compare-table th:first-child,.compare-table td:first-child{position:sticky;left:0;background:#fff;z-index:1}.compare-table thead th:first-child{background:#fbfbfd}.faq{display:grid;gap:10px}.faq-item{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}.faq-item button{width:100%;text-align:left;background:transparent;border:0;padding:18px 20px;cursor:pointer;display:flex;justify-content:space-between;gap:12px;color:var(--ink);font-weight:650}.faq-item button span:last-child{color:var(--ink-3);font-weight:500}.faq-item .answer{display:none;padding:0 20px 18px;color:var(--ink-2)}.faq-item.is-open .answer{display:block}.footer{margin-top:64px;padding:36px 0 110px;border-top:1px solid var(--line);color:var(--ink-2);font-size:14px}.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:24px}.topic-github{margin-top:16px;color:var(--ink-2);font-size:14px}.footer h2{font-size:15px;color:var(--ink);margin-bottom:10px}.footer a{color:var(--ink-2)}.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.footer-brand{display:flex;gap:10px;align-items:center;margin-bottom:10px;color:var(--ink);font-weight:700}.legal{margin-top:22px;color:var(--ink-3);font-size:12px}.float{position:fixed;right:18px;bottom:18px;z-index:45;display:flex;flex-direction:column;align-items:flex-end;gap:8px;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s ease,transform .2s ease}.float.is-on{opacity:1;pointer-events:auto;transform:none}.float .btn{box-shadow:0 12px 30px #0071e338}.float a.sub{background:#ffffffe6;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:8px 12px;font-size:13px;text-decoration:none;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}dialog.launch{width:min(520px,calc(100% - 28px));border:1px solid var(--line);border-radius:24px;padding:0;box-shadow:var(--shadow);background:#fff}dialog.launch::backdrop{background:#1d1d1f47}.launch-body{padding:26px}.launch-body h2{font-size:24px;letter-spacing:-.03em}.launch-body p{margin-top:8px;color:var(--ink-2)}.keyword-box{margin-top:16px;background:#f5f5f7;border-radius:16px;padding:14px 16px;font-weight:650;word-break:break-all}.launch-actions{display:grid;gap:8px;margin-top:16px}.launch-actions .btn{width:100%}.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%) translateY(12px);background:var(--ink);color:#fff;border-radius:999px;padding:10px 16px;font-size:14px;opacity:0;pointer-events:none;transition:.2s ease;z-index:70}.toast.is-on{opacity:1;transform:translate(-50%) translateY(0)}.reader{padding:36px 0 80px}.reader-card{width:min(760px,calc(100% - 40px));margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:40px 40px 32px}.crumb{color:var(--ink-3);font-size:13px;margin-bottom:14px}.crumb a{color:var(--ink-2)}.reader h1{font-size:clamp(28px,4vw,40px);letter-spacing:-.03em;line-height:1.18}.reader .meta{margin:12px 0 22px;color:var(--ink-3);font-size:14px}.reader h2{margin:28px 0 10px;font-size:24px;letter-spacing:-.02em}.reader h3{margin:20px 0 8px;font-size:18px}.reader p,.reader li{color:var(--ink-2)}.reader p+p{margin-top:12px}.reader ul,.reader ol{padding-left:1.2em}.reader li+li{margin-top:6px}.reader .callout{margin:18px 0;padding:16px 18px;border-radius:16px;background:#f5f5f7;color:var(--ink)}.reader table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}.reader th,.reader td{border-bottom:1px solid var(--line);text-align:left;padding:10px 8px;vertical-align:top}.reader th{color:var(--ink)}.reader-nav{display:flex;justify-content:space-between;gap:12px;margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}.reader-cta{margin-top:24px;display:flex;gap:10px;flex-wrap:wrap}.topic-card{width:min(820px,calc(100% - 40px))}.table-wrap{overflow:auto;margin:14px 0}.table-wrap table{min-width:560px;margin:0}.cell-label{display:none}.topic-faq{display:grid;gap:10px;margin-top:8px}.topic-faq details{background:#fbfbfd;border:1px solid var(--line);border-radius:16px;padding:4px 16px}.topic-faq summary{cursor:pointer;font-weight:650;padding:12px 28px 12px 0;color:var(--ink);list-style:none;position:relative}.topic-faq summary::-webkit-details-marker{display:none}.topic-faq summary:after{content:"+";position:absolute;right:0;top:12px;color:var(--ink-3);font-weight:500}.topic-faq details[open] summary:after{content:"–"}.topic-faq details p{padding:0 0 14px}.entry-list{display:grid;gap:10px;margin:14px 0 8px}.entry-item{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:#fbfbfd}.entry-item small{display:block;color:var(--ink-3);font-size:12px}.entry-item strong{color:var(--ink)}.related-guides{margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}.related-guides h2{margin-top:0;font-size:20px}.related-guides ul{padding-left:1.2em}@media(max-width:980px){.nav-links,.nav .brand-pill{display:none}.menu-btn{display:inline-flex;margin-left:auto}.nav-cta{margin-left:0}.nav-links.is-open{display:flex;position:absolute;top:calc(var(--nav-h) - 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);flex-direction:column;align-items:stretch;padding:10px 16px 16px;gap:2px}.stats,.dir-grid,.steps,.guide-grid,.notice-grid,.bento,.footer-grid{grid-template-columns:1fr}.hero-card,.reader-card,.topic-card{padding:28px 18px}.topic-card{width:min(820px,calc(100% - 28px))}.entry-item{align-items:flex-start;flex-direction:column}.notice{padding:18px}.shell{width:min(var(--shell),calc(100% - 28px))}.search{border-radius:22px;flex-wrap:wrap;padding:10px}.search .btn{width:100%}.notice-item{align-items:flex-start;flex-direction:column}.results{padding:18px}.results-head,.result-card{grid-template-columns:1fr;display:grid}.results-head .btn,.result-card .btn{width:100%}}@media(max-width:720px){.table-wrap table,.table-wrap thead,.table-wrap tbody,.table-wrap tr,.table-wrap th,.table-wrap td{display:block;width:100%;min-width:0}.table-wrap thead{display:none}.table-wrap tr{padding:12px 0;border-bottom:1px solid var(--line)}.table-wrap tbody tr:last-child{border-bottom:0}.table-wrap th,.table-wrap td{border-bottom:0;padding:4px 0}.table-wrap tbody th{color:var(--ink);font-size:14px}.cell-label{display:block;margin-bottom:2px;color:var(--ink-3);font-size:12px;font-weight:650}}@media(max-width:640px){.stats{grid-template-columns:1fr 1fr}.stat strong{font-size:22px}.nav-cta .btn{padding:0 12px;font-size:13px}.brand-name{font-size:16px}.float{right:12px;bottom:12px}.float .sub{display:none}.hero-card{padding-bottom:28px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast,.float{transition:none}}
+/* 秒搜 miao6bot.cc — Live Channel Search & Discovery UI (v2) */
+.ms-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 14px;
+  margin-top: 16px;
+}
+
+.ms-seg {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(29, 29, 31, 0.05);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 3px;
+  gap: 2px;
+}
+
+.ms-seg button {
+  border: 0;
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 13px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+  white-space: nowrap;
+}
+
+.ms-seg button:hover {
+  color: var(--ink);
+}
+
+.ms-seg button.is-on {
+  background: #ffffff;
+  color: var(--ink);
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.ms-seg button.is-adult.is-on {
+  color: #c81e4a;
+}
+
+.ms-clear-btn {
+  border: 0;
+  background: rgba(29, 29, 31, 0.08);
+  color: var(--ink-2);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  flex: none;
+}
+.ms-clear-btn:hover {
+  background: rgba(29, 29, 31, 0.14);
+  color: var(--ink);
+}
+.ms-clear-btn[hidden] {
+  display: none;
+}
+
+/* Live Search Results Panel */
+.ms-results-wrap {
+  margin-top: 28px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+.ms-results-wrap[hidden] {
+  display: none;
+}
+
+.ms-results-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.ms-results-title {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.ms-results-meta {
+  font-size: 13px;
+  color: var(--ink-3);
+  margin-top: 2px;
+}
+
+.ms-results-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ms-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid var(--line);
+  background: #f5f5f7;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.ms-btn-ghost:hover {
+  background: #ebebef;
+  border-color: rgba(29, 29, 31, 0.16);
+  text-decoration: none;
+}
+
+/* Channel Cards Grid */
+.ms-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ms-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ms-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.ms-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+  border-color: rgba(0, 113, 227, 0.28);
+}
+
+.ms-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  flex: none;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0071e3, #42a5f5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.ms-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ms-card-body {
+  min-width: 0;
+  flex: 1;
+}
+
+.ms-card-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.ms-card-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.ms-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.ms-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  line-height: 1.4;
+}
+
+.ms-badge-ch {
+  background: rgba(0, 113, 227, 0.1);
+  color: #0066cc;
+}
+
+.ms-badge-gp {
+  background: rgba(52, 199, 89, 0.12);
+  color: #166b31;
+}
+
+.ms-badge-cat {
+  background: rgba(29, 29, 31, 0.06);
+  color: var(--ink-2);
+}
+
+.ms-badge-adult {
+  background: rgba(255, 45, 85, 0.11);
+  color: #c81e4a;
+}
+
+.ms-members {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-3);
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.ms-desc {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--ink-2);
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ms-load-more-wrap {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* Discovery Section */
+.ms-discover-block {
+  margin-top: 32px;
+}
+
+.ms-block-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.ms-block-head h3 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.ms-block-head p {
+  font-size: 14px;
+  color: var(--ink-3);
+}
+
+.ms-cat-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ms-cat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+}
+
+.ms-cat-chip:hover {
+  border-color: rgba(0, 113, 227, 0.35);
+  color: var(--blue);
+  transform: translateY(-1px);
+}
+
+.ms-cat-chip.is-on {
+  background: var(--ink);
+  color: #ffffff;
+  border-color: var(--ink);
+}
+
+.ms-cat-chip.is-adult-cat {
+  border-color: rgba(255, 45, 85, 0.25);
+  color: #c81e4a;
+}
+
+.ms-cat-chip.is-adult-cat.is-on {
+  background: #c81e4a;
+  color: #ffffff;
+  border-color: #c81e4a;
+}
+
+.ms-cat-chip small {
+  font-size: 12px;
+  opacity: 0.65;
+}
+
+/* Ranked Panels (Top Channels / Top Groups) */
+.ms-rank-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.ms-rank-panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.ms-rank-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.ms-rank-panel-head h3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.ms-rank-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ms-rank-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 10px;
+  border-radius: 14px;
+  border: 0;
+  background: transparent;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.14s ease;
+}
+
+.ms-rank-row:hover {
+  background: #f5f5f7;
+}
+
+.ms-rank-num {
+  width: 22px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-3);
+  text-align: center;
+  flex: none;
+}
+
+.ms-rank-row:nth-child(1) .ms-rank-num { color: #d97706; }
+.ms-rank-row:nth-child(2) .ms-rank-num { color: #6b7280; }
+.ms-rank-row:nth-child(3) .ms-rank-num { color: #b45309; }
+
+.ms-rank-avatar {
+  width: 40px;
+  height: 40px;
+  font-size: 15px;
+}
+
+.ms-rank-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.ms-rank-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ms-rank-sub {
+  font-size: 12px;
+  color: var(--ink-3);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.ms-rank-members {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-2);
+  white-space: nowrap;
+  flex: none;
+}
+
+/* Loading & Empty States */
+.ms-empty {
+  text-align: center;
+  padding: 36px 16px;
+  color: var(--ink-2);
+}
+.ms-empty p {
+  margin-bottom: 14px;
+  font-size: 15px;
+}
+
+.ms-skeleton {
+  height: 88px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(90deg, #efeff2 25%, #f7f7f9 50%, #efeff2 75%);
+  background-size: 200% 100%;
+  animation: msShimmer 1.2s infinite linear;
+}
+@keyframes msShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Conversion Funnel Modal */
+.ms-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgba(15, 15, 20, 0.48);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.ms-modal-backdrop[hidden] {
+  display: none;
+}
+
+.ms-modal {
+  width: min(500px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 26px;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.24);
+  position: relative;
+  animation: msModalIn 0.18s ease-out;
+}
+@keyframes msModalIn {
+  from { opacity: 0; transform: translateY(10px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.ms-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 0;
+  background: #f5f5f7;
+  color: var(--ink-2);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ms-modal-close:hover {
+  background: #e8e8ed;
+  color: var(--ink);
+}
+
+.ms-modal-ch {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-right: 32px;
+}
+
+.ms-modal-avatar {
+  width: 64px;
+  height: 64px;
+  font-size: 24px;
+}
+
+.ms-modal-title {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+  word-break: break-word;
+}
+
+.ms-modal-desc {
+  margin-top: 12px;
+  font-size: 13.5px;
+  color: var(--ink-2);
+  background: #f5f5f7;
+  border-radius: 14px;
+  padding: 10px 14px;
+  line-height: 1.5;
+}
+
+.ms-steps {
+  margin: 18px 0;
+  padding: 16px;
+  border-radius: 16px;
+  background: #f8fafc;
+  border: 1px solid rgba(0, 113, 227, 0.14);
+}
+
+.ms-steps-head {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+
+.ms-step-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ms-step-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--ink-2);
+  line-height: 1.5;
+}
+
+.ms-step-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--blue);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  margin-top: 1px;
+}
+
+.ms-modal-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 13px 20px;
+  border-radius: 14px;
+  background: var(--blue);
+  color: #ffffff !important;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none !important;
+  box-shadow: 0 8px 20px rgba(0, 113, 227, 0.25);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+.ms-modal-cta:hover {
+  background: var(--blue-press);
+  transform: translateY(-1px);
+}
+
+.ms-modal-sub-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.ms-modal-sub-actions .ms-btn-ghost {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .ms-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ms-rank-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .ms-grid,
+  .ms-grid-3 {
+    grid-template-columns: 1fr;
+  }
+  .ms-results-wrap {
+    padding: 16px;
+  }
+  .ms-modal {
+    padding: 20px;
+  }
+  .ms-modal-sub-actions {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 提交频道入口 */
+.nav-cta{display:flex;align-items:center;gap:8px}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{text-decoration:none;border-color:rgba(0,113,227,.35);color:var(--blue)}
+.ms-submit-btn{white-space:nowrap}
+.ms-submit-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}
+.ms-submit-row span{font-size:13px;color:var(--ink-3)}
+@media(max-width:640px){.nav-cta .ms-submit-btn{padding:0 10px;font-size:13px}}
+
+/* PageSpeed / Lighthouse a11y + perf fixes (2026-12-27) */
+:root { --ink-3: rgba(29, 29, 31, .64); }
+.kicker,
+.guide-card small { color: #b45309; }
+.chip { color: #0062c4; }
+.topic-github a { color: #0062c4; }
+.ms-cat-chip small { opacity: 1; }
+.ms-cat-chip.is-adult-cat small { color: #be3457; }
+.ms-rank-row:nth-child(1) .ms-rank-num { color: #b45309; }
+.guide-card p a,
+.guide-card span a { display: inline-block; line-height: 24px; min-height: 24px; padding: 1px 0; }
+#discover, #notice, #directory, #owners, #howto, #compare, #video-tutorial, #guides, #topics, #faq, .footer { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+.ms-lang-sw{display:inline-flex;align-items:center;gap:2px;background:#fff;border:1px solid rgba(29,29,31,.12);border-radius:999px;padding:2px 4px;font-size:12px}.ms-lang-sw a,.ms-lang-sw span{padding:3px 7px;border-radius:999px;color:rgba(29,29,31,.72);font-weight:600;text-decoration:none;white-space:nowrap}.ms-lang-sw a:hover{background:rgba(0,113,227,.08);color:#0071e3}.ms-lang-sw .active{background:#0071e3;color:#fff}
+    </style>
+    <script defer src="/assets/search-v2.js"></script>
   </head>
   <body>
+    <a class="skip" href="#search">検索へスキップ</a>
     <header class="nav">
       <div class="shell nav-inner">
-        <a class="brand" href="/">
-          <img src="/assets/miaosou-mark-176.svg" alt="秒搜 @miao6bot" width="32" height="32" decoding="async" />
-          <span>秒搜 @miao6bot</span>
+        <a class="brand" href="#search">
+          <span class="logo-wrap"><img src="/assets/miaosou-mark-176.svg" alt="" width="40" height="40" decoding="async" /></span>
+          <span class="brand-name">秒搜</span>
+          <span class="brand-pill">中国語検索</span>
         </a>
-        <nav class="nav-links" aria-label="Primary navigation">
-          <a href="/ja/">ホーム</a><a href="/ja/categories/">カテゴリー一覧</a><a href="/faq.html">よくある質問</a><a href="https://t.me/miao6bot?start=submit" target="_blank" rel="noopener noreferrer">チャンネル登録</a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="メニューを開く"><span></span></button>
+        <nav class="nav-links" id="nav-links" aria-label="ページナビゲーション">
+          <a href="#search">検索</a>
+          <a href="#notice">公式</a>
+          <a href="#directory">人気</a>
+          <a href="/ja/categories/">一覧</a>
+          <a href="#owners">管理者</a>
+          <a href="#howto">使い方</a>
+          <a href="#topics">特集</a>
+          <a href="#faq">FAQ</a>
         </nav>
-        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-          <div class="lang-sw" aria-label="Language switcher"><a href="/">简中</a><a href="/zh-hant/">繁中</a><a href="/en/">EN</a><span class="active" aria-current="page">日本語</span></div>
+        <div class="nav-cta">
+          <div class="ms-lang-sw" aria-label="言語切り替え"><a href="/">简中</a><a href="/zh-hant/">繁中</a><a href="/en/">EN</a><span class="active" aria-current="page">日本語</span></div>
+          <a class="btn btn-ghost ms-submit-btn" href="https://t.me/miao6bot?start=submit" target="_blank" rel="noopener noreferrer">➕ チャンネルを登録</a>
           <a class="btn btn-blue" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot を開く</a>
         </div>
       </div>
     </header>
-    <main class="shell">
-      <section class="hero">
-        <div class="hero-card">
-          <div class="kicker">MiaoSou · @miao6bot · Telegram 検索ボット</div>
-          <h1>Telegram の中国語チャンネル・グループ・動画を瞬時に検索</h1>
-          <p class="lead">秒搜（@miao6bot）は、Telegram 標準検索では見つけにくい中国語・アジア圏の公開チャンネルやグループ、動画投稿を高速検索できる無料ボット＆Webディレクトリです。3,600万件以上の公開投稿を5種類のメディア種別で絞り込めます。</p>
-          <form class="search-bar" action="/" method="get">
-            <input type="search" name="q" placeholder="キーワードを入力（例：AI、ニュース、アニメ、映画、GitHub）" aria-label="Search keywords" />
-            <button class="btn btn-blue" type="submit">秒搜で検索する</button>
-            <a class="btn btn-ghost" href="/ja/categories/">すべてのカテゴリーを見る →</a>
-          </form>
-          <div class="stats-row"><div class="stat-box"><div class="stat-num">3,600万+</div><div class="stat-lbl">収録済み公開投稿</div></div><div class="stat-box"><div class="stat-num">1,260万+</div><div class="stat-lbl">公開動画インデックス</div></div><div class="stat-box"><div class="stat-num">13.8万+</div><div class="stat-lbl">公開チャンネル＆グループ</div></div><div class="stat-box"><div class="stat-num">完全無料</div><div class="stat-lbl">グループ導入も無料</div></div></div>
-        </div>
-      </section>
-      <section class="section">
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px">
-          <h2 style="margin:0">人気の Telegram チャンネルカテゴリー</h2>
-          <a href="/ja/categories/" style="font-weight:600;font-size:14px">すべてのカテゴリーを見る →</a>
-        </div>
-        <div class="grid-sm"><div class="card"><div class="card-title"><a href="/categories/ai.html">AI・大規模言語モデル</a></div><div class="meta-row"><span class="badge">16 channels</span><span>AI 人工智能与大模型</span></div><div class="card-actions"><a href="/categories/ai.html">Explore →</a></div></div><div class="card"><div class="card-title"><a href="/categories/tech.html">テクノロジー・デジタル</a></div><div class="meta-row"><span class="badge">16 channels</span><span>科技数码与极客</span></div><div class="card-actions"><a href="/categories/tech.html">Explore →</a></div></div><div class="card"><div class="card-title"><a href="/categories/apple.html">Apple・iOS・macOS</a></div><div class="meta-row"><span class="badge">16 channels</span><span>苹果 Apple 与 iOS</span></div><div class="card-actions"><a href="/categories/apple.html">Explore →</a></div></div><div class="card"><div class="card-title"><a href="/categories/dev.html">プログラミング・OSS</a></div><div class="meta-row"><span class="badge">16 channels</span><span>编程开发与开源</span></div><div class="card-actions"><a href="/categories/dev.html">Explore →</a></div></div><div class="card"><div class="card-title"><a href="/categories/news.html">ニュース・中国語メディア</a></div><div class="meta-row"><span class="badge">16 channels</span><span>新闻资讯与媒体</span></div><div class="card-actions"><a href="/categories/news.html">Explore →</a></div></div><div class="card"><div class="card-title"><a href="/categories/finance.html">金融・投資・ビジネス</a></div><div class="meta-row"><span class="badge">16 channels</span><span>财经投资与商业</span></div><div class="card-actions"><a href="/categories/finance.html">Explore →</a></div></div><div class="card"><div class="card-title"><a href="/categories/crypto.html">Web3・ブロックチェーン</a></div><div class="meta-row"><span class="badge">16 channels</span><span>Web3 与区块链</span></div><div class="card-actions"><a href="/categories/crypto.html">Explore →</a></div></div><div class="card"><div class="card-title"><a href="/categories/software.html">ソフト・効率化ツール</a></div><div class="meta-row"><span class="badge">16 channels</span><span>软件工具与效率</span></div><div class="card-actions"><a href="/categories/software.html">Explore →</a></div></div><div class="card"><div class="card-title"><a href="/categories/cloud-drive.html">クラウド共有・学習資料</a></div><div class="meta-row"><span class="badge">16 channels</span><span>网盘与资料共享</span></div><div class="card-actions"><a href="/categories/cloud-drive.html">Explore →</a></div></div><div class="card"><div class="card-title"><a href="/categories/movies.html">映画・ドラマ・ドキュメンタリー</a></div><div class="meta-row"><span class="badge">16 channels</span><span>影视剧集与纪录片</span></div><div class="card-actions"><a href="/categories/movies.html">Explore →</a></div></div><div class="card"><div class="card-title"><a href="/categories/anime.html">アニメ・マンガ・ACG</a></div><div class="meta-row"><span class="badge">16 channels</span><span>动漫番剧与二次元</span></div><div class="card-actions"><a href="/categories/anime.html">Explore →</a></div></div><div class="card"><div class="card-title"><a href="/categories/music.html">音楽・ポッドキャスト</a></div><div class="meta-row"><span class="badge">16 channels</span><span>音乐与播客音频</span></div><div class="card-actions"><a href="/categories/music.html">Explore →</a></div></div></div>
-      </section>
-      <section class="section">
-        <h2>よくある質問（FAQ）</h2>
-        <div class="faq-list"><div class="faq-item"><h3>秒搜（@miao6bot）とは何ですか？</h3><p>秒搜（@miao6bot）は、Telegram 上の公開チャンネル・グループ・動画・画像・テキスト投稿を検索できる無料検索ボットです。3,600万件以上の公開投稿と13.8万以上のチャンネル・グループを収録しています。</p></div><div class="faq-item"><h3>Webブラウザだけでもチャンネルを探せますか？</h3><p>はい。カテゴリー一覧ページからAI、テクノロジー、ニュース、アニメ、電子書籍などの厳選チャンネルをログイン不要で閲覧でき、気になったチャンネルは Telegram で直接開けます。</p></div><div class="faq-item"><h3>自分の公開チャンネルを無料で登録できますか？</h3><p>はい。https://t.me/miao6bot?start=submit に公開チャンネルの @username またはリンクを送信するだけで無料登録できます。</p></div></div>
-      </section>
-      <section class="section">
-        <div class="cta-box">
-          <div>
-            <h2>Telegram で @miao6bot の高速検索を体験</h2>
-            <p>公式アカウントは @miao6bot のみです。検索もグループへの導入も無料でご利用いただけます。</p>
+
+    <main>
+      <section class="hero" id="search">
+        <div class="shell">
+          <div class="hero-card">
+            <div class="hero-logo"><img src="/assets/miaosou-mark-176.svg" alt="秒搜ブランドロゴ" width="88" height="88" fetchpriority="high" decoding="async" /></div>
+            <div class="kicker">秒搜 · @miao6bot · リアルタイムチャンネル索引</div>
+            <h1>ウェブで直接 Telegram の中国語チャンネルとグループを検索</h1>
+            <p class="lead">13.8万+ の公開チャンネル・グループ、3,600万+ の公開投稿を収録。アイコン付きでリアルタイム検索でき、チャンネルをクリックすると <strong>@miao6bot</strong> 経由でワンタップで開けます。</p>
+            <div class="search-wrap">
+              <form class="search" id="search-form" role="search">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M20 20l-3.2-3.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <input id="q" name="q" type="search" aria-label="検索キーワード" placeholder="キーワードを入力してチャンネル・グループをリアルタイム検索（例：吃瓜、福利、影视、新闻、AI）" autocomplete="off" />
+                <button class="ms-clear-btn" id="q-clear" type="button" aria-label="クリア" hidden>&times;</button>
+                <button class="btn btn-blue" id="search-go" type="submit">リアルタイム検索</button>
+              </form>
+
+              <div class="ms-filter-bar" aria-label="検索フィルター">
+                <div class="ms-seg" role="group" aria-label="内容の範囲">
+                  <button type="button" class="is-on" data-ms-adult="1">すべての内容</button>
+                  <button type="button" class="is-adult" data-ms-adult="only">🔞 成人のみ</button>
+                  <button type="button" data-ms-adult="0">一般チャンネル</button>
+                </div>
+                <div class="ms-seg" role="group" aria-label="種類フィルター">
+                  <button type="button" class="is-on" data-ms-type="all">すべて</button>
+                  <button type="button" data-ms-type="channel">チャンネル</button>
+                  <button type="button" data-ms-type="group">グループ</button>
+                </div>
+                <div class="ms-seg" role="group" aria-label="並び順">
+                  <button type="button" class="is-on" data-ms-sort="rel">関連度順</button>
+                  <button type="button" data-ms-sort="members">登録者数順</button>
+                </div>
+              </div>
+
+              <div class="chips" id="hot-chips" aria-label="人気の検索">
+                <button class="chip" type="button" data-chip="电影">映画</button>
+                <button class="chip" type="button" data-chip="吃瓜">ゴシップ</button>
+                <button class="chip" type="button" data-chip="福利">お得情報</button>
+                <button class="chip" type="button" data-chip="资源">リソース</button>
+                <button class="chip" type="button" data-chip="新闻">ニュース</button>
+                <button class="chip" type="button" data-chip="影视">映像作品</button>
+                <button class="chip" type="button" data-chip="网红">インフルエンサー</button>
+                <button class="chip" type="button" data-chip="AI">AI</button>
+              </div>
+              <p class="hint">サーバー索引をリアルタイム検索します。検索結果をクリックすると、 <strong>@miao6bot</strong> をフォローしてそのチャンネルを直接開く手順を確認できます。</p>
+              <div class="ms-submit-row">
+                <a class="btn btn-ghost ms-submit-btn" href="https://t.me/miao6bot?start=submit" target="_blank" rel="noopener noreferrer">➕ チャンネルを登録</a>
+                <span>あなたのチャンネルやグループを検索結果に載せたいですか？「チャンネルを登録」を押して <strong>@miao6bot</strong>に移動し、チャンネルのリンクまたは @ユーザー名 を送信すると登録を申請できます。</span>
+              </div>
+            </div>
           </div>
-          <a class="btn btn-white" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot を起動</a>
+
+          <div class="ms-results-wrap" id="live-results-wrap" hidden>
+            <div class="ms-results-head">
+              <div>
+                <h2 class="ms-results-title" id="live-results-title">検索結果</h2>
+                <p class="ms-results-meta" id="live-results-meta"></p>
+              </div>
+              <div class="ms-results-actions">
+                <a class="ms-btn-ghost" id="live-bot-fallback" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot で全データを検索</a>
+                <button class="ms-btn-ghost" id="live-reset" type="button">結果を閉じる</button>
+              </div>
+            </div>
+            <div class="ms-grid" id="live-results-grid"></div>
+            <div class="ms-load-more-wrap" id="live-more-wrap" hidden>
+              <button class="btn btn-blue" id="live-load-more" type="button">チャンネルをもっと読み込む</button>
+            </div>
+          </div>
+
+          <div class="stats" aria-label="収録規模">
+            <div class="stat"><strong id="stat-posts">3,600万+</strong><span>収録済み公開投稿</span></div>
+            <div class="stat"><strong id="stat-chats">13.8万+</strong><span>公開チャンネルとグループ</span></div>
+            <div class="stat"><strong id="stat-adult">6.4万+</strong><span>🔞 成人向けチャンネルとグループ</span></div>
+            <div class="stat"><strong>ミリ秒単位</strong><span>リアルタイム検索 · 無料で利用</span></div>
+          </div>
+          <p class="stat-note" id="stat-note">データは秒搜の索引からリアルタイムで同期されます。検索は無料で、全データを重複排除して並べ替えます。</p>
+        </div>
+      </section>
+
+      <section class="section" id="discover">
+        <div class="shell">
+          <div class="section-head">
+            <h2>人気のチャンネルとグループを見つける</h2>
+            <p>テーマですぐに絞り込むか、登録者の多い中国語チャンネルをランダムに閲覧できます。チャンネルカードをクリックし、案内に従って @miao6bot を開くとすぐに取得できます。</p>
+          </div>
+
+          <div class="ms-discover-block" style="margin-top:0">
+            <div class="ms-block-head">
+              <h3>テーマから探す</h3>
+              <p>タグをクリックすると該当カテゴリーを絞り込みます</p>
+            </div>
+            <div class="ms-cat-chips" id="discover-cats" aria-label="テーマカテゴリー">
+              <span class="ms-cat-chip">カテゴリーを読み込み中…</span>
+            </div>
+          </div>
+
+          <div class="ms-discover-block">
+            <div class="ms-block-head">
+              <div>
+                <h3>いろいろ見てみる</h3>
+                <p>登録者の多い中国語チャンネルとグループを厳選（初期状態では 🔞 成人チャンネルを含みます。上部で切り替え可能）</p>
+              </div>
+              <button class="ms-btn-ghost" id="refresh-picks" type="button">入れ替える</button>
+            </div>
+            <div class="ms-grid-3" id="discover-picks">
+              <div class="ms-skeleton"></div>
+              <div class="ms-skeleton"></div>
+              <div class="ms-skeleton"></div>
+              <div class="ms-skeleton"></div>
+              <div class="ms-skeleton"></div>
+              <div class="ms-skeleton"></div>
+            </div>
+          </div>
+
+          <div class="ms-discover-block">
+            <div class="ms-rank-grid">
+              <div class="ms-rank-panel">
+                <div class="ms-rank-panel-head">
+                  <h3>人気チャンネルランキング</h3>
+                  <span class="tag">登録者数順 · 重複排除済み</span>
+                </div>
+                <div class="ms-rank-list" id="top-channels-list">
+                  <div class="ms-skeleton"></div>
+                  <div class="ms-skeleton"></div>
+                </div>
+              </div>
+              <div class="ms-rank-panel">
+                <div class="ms-rank-panel-head">
+                  <h3>人気グループランキング</h3>
+                  <span class="tag">メンバー数順 · 重複排除済み</span>
+                </div>
+                <div class="ms-rank-list" id="top-groups-list">
+                  <div class="ms-skeleton"></div>
+                  <div class="ms-skeleton"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="notice">
+        <div class="shell">
+          <article class="notice">
+            <div class="notice-top">
+              <div>
+                <div class="kicker">Site Notice · 公式のお知らせ</div>
+                <h2>公式のお知らせ · なりすまし注意</h2>
+              </div>
+              <span class="tag">@miao6bot をご確認ください</span>
+            </div>
+            <div class="notice-grid">
+              <div class="notice-list">
+                <div class="notice-item">
+                  <div><small>唯一の公式検索ボット</small><strong>@miao6bot</strong></div>
+                  <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">ボットを開く</a>
+                </div>
+                <div class="notice-item">
+                  <div><small>公式の連絡先案内チャンネル</small><strong>@miaosou_notice</strong></div>
+                  <a href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">お知らせを見る</a>
+                </div>
+                <div class="notice-item">
+                  <div><small>公式リアルタイム検索体験グループ</small><strong>@miaosou_group</strong></div>
+                  <a href="https://t.me/miaosou_group" target="_blank" rel="noopener noreferrer">体験グループに参加</a>
+                </div>
+                <div class="notice-item">
+                  <div><small>公式の動画・リソースナビ</small><strong>@miaosou_nav · @miaosou_video</strong></div>
+                  <span>
+                    <a href="https://t.me/miaosou_nav" target="_blank" rel="noopener noreferrer">ナビ</a>
+                    ·
+                    <a href="https://t.me/miaosou_video" target="_blank" rel="noopener noreferrer">動画</a>
+                  </span>
+                </div>
+                <div class="notice-item">
+                  <div><small>公式ソーシャルメディア</small><strong>X と YouTube · @miao6bot</strong></div>
+                  <span>
+                    <a href="https://x.com/miao6bot" target="_blank" rel="noopener noreferrer">X</a>
+                    ·
+                    <a href="https://www.youtube.com/@miao6bot" target="_blank" rel="noopener noreferrer">YouTube</a>
+                  </span>
+                </div>
+              </div>
+              <aside class="warn">
+                <h3>なりすまし注意</h3>
+                <p>秒搜の公式検索ボットのユーザー名はひとつだけです：<strong>@miao6bot</strong>。似た名前のもの、先に支払いを求めるもの、インストーラーのダウンロードを求めるものは、本サイトが紹介する公式入口ではありません。</p>
+                <ul>
+                  <li>検索は無料で、一般ユーザーに料金はかかりません。</li>
+                  <li>グループ管理者が @miao6bot をグループに追加した後も、グループ内では検索のみを提供し、第三者の広告は表示しません。</li>
+                  <li>ボットのメンテナンスや入口の変更は @miaosou_notice をご確認ください。</li>
+                </ul>
+              </aside>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="directory">
+        <div class="shell">
+          <div class="section-head">
+            <h2>人気カテゴリー</h2>
+            <p>まずは公式入口と健全なテーマから。本ページには公開されていて確認できる入口のみを掲載しています。具体的な投稿、チャンネル、グループは @miao6bot で検索してください。</p>
+          </div>
+          <div class="cat-tabs" role="group" aria-label="カテゴリー">
+            <button class="pill is-on" type="button" data-cat="official">公式へ直接アクセス</button>
+            <button class="pill" type="button" data-cat="topic">テーマから探す</button>
+            <button class="pill" type="button" data-cat="scene">人気の検索シーン</button>
+            <button class="pill" type="button" data-cat="useful">公式の便利な入口</button>
+          </div>
+          <p class="dir-status" id="dir-status"></p>
+          <div class="dir-grid">
+            <article class="dir-card" data-cat="official" data-types="all channel group video image text" data-q="秒搜 miao6bot 搜索 机器人 官方">
+              <div class="dir-top"><span class="avatar"><img src="/assets/miaosou-mark-176.svg" alt="" width="48" height="48" loading="lazy" decoding="async" /></span><span class="tag">公式ボット</span></div>
+              <h3>@miao6bot</h3>
+              <p>唯一の公式検索ボット。個別チャットで中国語キーワードを送ると、チャンネル、グループ、動画、画像、テキストを検索できます。</p>
+              <a class="btn btn-blue" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot で開く</a>
+            </article>
+            <article class="dir-card" data-cat="official" data-types="group" data-q="秒搜 体验群 miaosou_group 群组 搜索">
+              <div class="dir-top"><span class="avatar">群</span><span class="tag">公式グループ</span></div>
+              <h3>@miaosou_group</h3>
+              <p>公式リアルタイム検索体験グループ。参加後、キーワードを直接送るか「/s キーワード」を使うと検索結果を確認できます。</p>
+              <a class="btn btn-blue" href="https://t.me/miaosou_group" target="_blank" rel="noopener noreferrer">グループに参加</a>
+            </article>
+            <article class="dir-card" data-cat="official" data-types="channel" data-q="秒搜 导航 miaosou_nav 频道 资源">
+              <div class="dir-top"><span class="avatar">导</span><span class="tag">公式チャンネル</span></div>
+              <h3>@miaosou_nav</h3>
+              <p>公式リソースナビ。厳選された中国語チャンネルとグループ、そのまま検索に使えるキーワードを確認できます。</p>
+              <a class="btn btn-blue" href="https://t.me/miaosou_nav" target="_blank" rel="noopener noreferrer">チャンネルに参加</a>
+            </article>
+            <article class="dir-card" data-cat="official" data-types="channel video" data-q="秒搜 视频 miaosou_video 频道">
+              <div class="dir-top"><span class="avatar">视</span><span class="tag">動画ナビ</span></div>
+              <h3>@miaosou_video</h3>
+              <p>公式の動画検索ナビ。動画のテーマ別に閲覧し、キーワードを @miao6bot に送って元の投稿を探せます。</p>
+              <a class="btn btn-blue" href="https://t.me/miaosou_video" target="_blank" rel="noopener noreferrer">チャンネルに参加</a>
+            </article>
+            <article class="dir-card" data-cat="official" data-types="channel" data-q="秒搜 公告 miaosou_notice 防失联">
+              <div class="dir-top"><span class="avatar">告</span><span class="tag">連絡先の案内</span></div>
+              <h3>@miaosou_notice</h3>
+              <p>公式の連絡先案内チャンネル。メンテナンスのお知らせ、新しい入口、最新の説明はここで公開されます。</p>
+              <a class="btn btn-blue" href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">チャンネルに参加</a>
+            </article>
+            <article class="dir-card" data-cat="official" data-types="channel text" data-q="秒搜 热搜 miaosouhot 热门">
+              <div class="dir-top"><span class="avatar">热</span><span class="tag">急上昇ランキング</span></div>
+              <h3>@miaosouhot</h3>
+              <p>秒搜の急上昇ランキング。毎日の人気検索と新規収録のお知らせを確認し、ボットに戻って検索を続けられます。</p>
+              <a class="btn btn-blue" href="https://t.me/miaosouhot" target="_blank" rel="noopener noreferrer">チャンネルに参加</a>
+            </article>
+
+            <article class="dir-card" data-cat="topic" data-types="channel group text" data-q="科技 AI 人工智能 教程 工具">
+              <div class="dir-top"><span class="avatar">科</span><span class="tag">テーマ</span></div>
+              <h3>テクノロジーと AI</h3>
+              <p>技術チュートリアル、AI ツール、開発資料。 「科技教程」または「AI工具」を @miao6bot に送ってください。</p>
+              <button class="btn btn-blue" type="button" data-launch="科技教程">すぐ検索</button>
+            </article>
+            <article class="dir-card" data-cat="topic" data-types="channel group video" data-q="影视 纪录片 电影 推荐">
+              <div class="dir-top"><span class="avatar">影</span><span class="tag">テーマ</span></div>
+              <h3>映像作品とドキュメンタリー</h3>
+              <p>映画のおすすめ、ドキュメンタリー、公開されている映像情報。検索後に「動画」へ切り替えると関連結果だけを表示できます。</p>
+              <button class="btn btn-blue" type="button" data-launch="电影推荐">すぐ検索</button>
+            </article>
+            <article class="dir-card" data-cat="topic" data-types="channel group text" data-q="学习 电子书 资料 课程">
+              <div class="dir-top"><span class="avatar">学</span><span class="tag">テーマ</span></div>
+              <h3>学習と電子書籍</h3>
+              <p>公開されている学習資料、講座ノート、電子書籍の目録。「学习资料」「电子书」から検索するのがおすすめです。</p>
+              <button class="btn btn-blue" type="button" data-launch="学习资料">すぐ検索</button>
+            </article>
+            <article class="dir-card" data-cat="topic" data-types="channel group text" data-q="效率 软件 工具 分享">
+              <div class="dir-top"><span class="avatar">效</span><span class="tag">テーマ</span></div>
+              <h3>効率化とソフトウェア</h3>
+              <p>ソフトウェアの共有、効率化ツール、使い方の説明。出典が明確で確認できる公開チャンネルを優先してください。</p>
+              <button class="btn btn-blue" type="button" data-launch="软件分享">すぐ検索</button>
+            </article>
+            <article class="dir-card" data-cat="topic" data-types="channel group image" data-q="设计 摄影 素材 图片">
+              <div class="dir-top"><span class="avatar">设</span><span class="tag">テーマ</span></div>
+              <h3>デザインと写真</h3>
+              <p>デザイン素材、写真作品、公開画像ライブラリの説明。画像を見たいときは結果で「画像」を絞り込めます。</p>
+              <button class="btn btn-blue" type="button" data-launch="设计素材">すぐ検索</button>
+            </article>
+            <article class="dir-card" data-cat="topic" data-types="channel group text" data-q="新闻 财经 资讯">
+              <div class="dir-top"><span class="avatar">讯</span><span class="tag">テーマ</span></div>
+              <h3>ニュースと金融</h3>
+              <p>ニュース情報と公開されている金融解説。検索後はチャンネル名と公開日時を確認し、転載を鵜呑みにしないでください。</p>
+              <button class="btn btn-blue" type="button" data-launch="新闻资讯">すぐ検索</button>
+            </article>
+
+            <article class="dir-card" data-cat="scene" data-types="text channel group" data-q="科技教程 教程">
+              <div class="dir-top"><span class="avatar">教</span><span class="tag">シーン</span></div>
+              <h3>技術チュートリアル</h3>
+              <p>公開されているソフトウェア、システム、開発のチュートリアルを探します。チャンネルの説明と最終更新日時もあわせて確認しましょう。</p>
+              <button class="btn btn-blue" type="button" data-launch="科技教程">すぐ検索</button>
+            </article>
+            <article class="dir-card" data-cat="scene" data-types="channel group text" data-q="AI工具 人工智能">
+              <div class="dir-top"><span class="avatar">AI</span><span class="tag">シーン</span></div>
+              <h3>AI ツール</h3>
+              <p>公開紹介されている AI ツールと使い方ノートを探します。見知らぬボットにアカウントや認証コードを送らないでください。</p>
+              <button class="btn btn-blue" type="button" data-launch="AI工具">すぐ検索</button>
+            </article>
+            <article class="dir-card" data-cat="scene" data-types="video channel group" data-q="电影推荐 影视">
+              <div class="dir-top"><span class="avatar">影</span><span class="tag">動画</span></div>
+              <h3>映画のおすすめ</h3>
+              <p>公開されている映画のおすすめとレビューを探します。動画の結果を見たいときは、先に上の「動画」を選んでください。</p>
+              <button class="btn btn-blue" type="button" data-launch="电影推荐">すぐ検索</button>
+            </article>
+            <article class="dir-card" data-cat="scene" data-types="text channel" data-q="电子书 阅读">
+              <div class="dir-top"><span class="avatar">书</span><span class="tag">テキスト</span></div>
+              <h3>電子書籍</h3>
+              <p>公開されているブックリスト、読書ノート、電子書籍の目録を探します。著作権を尊重し、正規の出典を優先してください。</p>
+              <button class="btn btn-blue" type="button" data-launch="电子书">すぐ検索</button>
+            </article>
+            <article class="dir-card" data-cat="scene" data-types="channel text" data-q="软件分享 工具">
+              <div class="dir-top"><span class="avatar">软</span><span class="tag">シーン</span></div>
+              <h3>ソフトウェア共有</h3>
+              <p>公開されているソフトウェアの紹介と使い方を探します。ダウンロード前に公式サイトを確認し、出所不明のインストーラーは入れないでください。</p>
+              <button class="btn btn-blue" type="button" data-launch="软件分享">すぐ検索</button>
+            </article>
+            <article class="dir-card" data-cat="scene" data-types="text channel group" data-q="学习资料 课程">
+              <div class="dir-top"><span class="avatar">习</span><span class="tag">シーン</span></div>
+              <h3>学習資料</h3>
+              <p>公開されている講座ノート、語学学習、試験資料を探します。結果は「テキスト」でさらに絞り込めます。</p>
+              <button class="btn btn-blue" type="button" data-launch="学习资料">すぐ検索</button>
+            </article>
+            <article class="dir-card" data-cat="scene" data-types="image channel" data-q="设计素材 图片">
+              <div class="dir-top"><span class="avatar">图</span><span class="tag">画像</span></div>
+              <h3>デザイン素材</h3>
+              <p>公開されているデザインの参考資料と素材の説明を探します。画像を見たいときは、ボットの結果で画像を選んでください。</p>
+              <button class="btn btn-blue" type="button" data-launch="设计素材">すぐ検索</button>
+            </article>
+            <article class="dir-card" data-cat="scene" data-types="text channel group" data-q="新闻资讯 新闻">
+              <div class="dir-top"><span class="avatar">新</span><span class="tag">シーン</span></div>
+              <h3>ニュース情報</h3>
+              <p>公開されているニュースチャンネルと情報の要約を探します。重要な情報は元の出典で確認してください。</p>
+              <button class="btn btn-blue" type="button" data-launch="新闻资讯">すぐ検索</button>
+            </article>
+
+            <article class="dir-card" data-cat="useful" data-types="channel" data-q="telegram 官方 频道">
+              <div class="dir-top"><span class="avatar">TG</span><span class="tag">Telegram</span></div>
+              <h3>@telegram</h3>
+              <p>Telegram の公式チャンネル。製品の更新、機能の説明、公式通知を確認できます。</p>
+              <a class="btn btn-ghost" href="https://t.me/telegram" target="_blank" rel="noopener noreferrer">チャンネルに参加</a>
+            </article>
+            <article class="dir-card" data-cat="useful" data-types="channel text" data-q="telegram tips 技巧 教程">
+              <div class="dir-top"><span class="avatar">提</span><span class="tag">Telegram</span></div>
+              <h3>@TelegramTips</h3>
+              <p>Telegram 公式のヒントチャンネル。検索、プライバシー、クライアントの使い方を知りたい初心者に最適です。</p>
+              <a class="btn btn-ghost" href="https://t.me/TelegramTips" target="_blank" rel="noopener noreferrer">チャンネルに参加</a>
+            </article>
+            <article class="dir-card" data-cat="useful" data-types="channel" data-q="durov telegram 创始人">
+              <div class="dir-top"><span class="avatar">D</span><span class="tag">Telegram</span></div>
+              <h3>@durov</h3>
+              <p>Telegram 創業者 Pavel Durov の公開チャンネル。公式の動向確認用で、検索入口ではありません。</p>
+              <a class="btn btn-ghost" href="https://t.me/durov" target="_blank" rel="noopener noreferrer">チャンネルに参加</a>
+            </article>
+            <article class="dir-card" data-cat="useful" data-types="text" data-q="汉化 中文 简体 setlanguage">
+              <div class="dir-top"><span class="avatar">文</span><span class="tag">公式中国語化</span></div>
+              <h3>簡体字中国語の言語パック</h3>
+              <p>Telegram 内で公式の言語リンクを開き、画面を簡体字中国語に切り替えます。出所不明の「中国語版」はインストールしないでください。</p>
+              <a class="btn btn-ghost" href="https://t.me/setlanguage/zh-hans" target="_blank" rel="noopener noreferrer">言語リンクを開く</a>
+            </article>
+            <article class="dir-card" data-cat="useful" data-types="channel" data-q="秒搜 X twitter miao6bot">
+              <div class="dir-top"><span class="avatar">X</span><span class="tag">ソーシャルメディア</span></div>
+              <h3>X · @miao6bot</h3>
+              <p>秒搜の公式 X アカウント。公開されている動向の確認用で、検索は Telegram 内の @miao6bot で行ってください。</p>
+              <a class="btn btn-ghost" href="https://x.com/miao6bot" target="_blank" rel="noopener noreferrer">X を開く</a>
+            </article>
+            <article class="dir-card" data-cat="useful" data-types="video channel" data-q="秒搜 youtube 视频 miao6bot">
+              <div class="dir-top"><span class="avatar">▶</span><span class="tag">ソーシャルメディア</span></div>
+              <h3>YouTube · @miao6bot</h3>
+              <p>秒搜の公式 YouTube チャンネル。収録規模と使い方を紹介しています。完全な検索は引き続き Telegram 内で行います。</p>
+              <a class="btn btn-ghost" href="https://www.youtube.com/@miao6bot" target="_blank" rel="noopener noreferrer">YouTube を開く</a>
+            </article>
+          </div>
+          <div class="empty" id="dir-empty">
+            <p>現在の絞り込みに一致する入口はありません。別のキーワードを試すか、@miao6bot で全データを直接検索してください。</p>
+            <p style="margin-top:14px"><button class="btn btn-blue" id="empty-go" type="button">@miao6bot で全データを検索</button></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="owners">
+        <div class="shell">
+          <div class="section-head">
+            <h2>秒搜の主な強み</h2>
+            <p>検索は速く、結果は元の投稿に戻れること。グループへの導入が広告枠になってはいけません。</p>
+          </div>
+          <div class="bento">
+            <article class="bento-card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h7l-1 8 10-14h-7l0-6z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>ミリ秒単位の高精度検索</h3>
+              <p>中国語キーワードを送るだけで結果が出ます。遅延なし、回数制限なしで、キーワードを変えながら何度でも探せます。</p>
+            </article>
+            <article class="bento-card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h10M4 17h13" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </div>
+              <h3>5種類の高精度フィルター</h3>
+              <p>チャンネル、グループ、動画、画像、テキストで正確に絞り込み、関係ない結果を減らせます。</p>
+            </article>
+            <article class="bento-card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>クリックで元の投稿へ</h3>
+              <p>各結果から該当チャンネルや元のメッセージへ直接移動でき、遠回りせず出典を確認できます。</p>
+            </article>
+            <article class="bento-card gold">
+              <div class="icon-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7l7-4z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>グループ管理者は無料で導入 · 第三者広告ゼロ</h3>
+              <p>@miao6bot をグループに追加するだけで、無料のグループ内検索を始められます。グループ内では検索のみを提供し、第三者の広告は一切表示しないことをお約束します。</p>
+              <div class="owner-actions">
+                <a class="btn btn-blue" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot を開く</a>
+                <a class="btn btn-ghost" href="/guides/group-owner.html">グループ管理者ガイドを読む</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="howto">
+        <div class="shell">
+          <div class="section-head">
+            <h2>使い方</h2>
+            <p>3ステップで始められます。ウェブは説明となりすまし防止のためで、実際の全データ検索は Telegram 内で行います。</p>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <div class="step-num">1</div>
+              <h3>@miao6bot を開く</h3>
+              <p>Telegram で @miao6bot を検索するか、本ページの「@miao6bot を開く」を押します。まずユーザー名を確認し、Start を押してください。</p>
+            </article>
+            <article class="step">
+              <div class="step-num">2</div>
+              <h3>中国語キーワードを送信</h3>
+              <p>「科技教程」「电影推荐」のような言葉を直接送ります。導入済みのグループでは「/s キーワード」も使えます。</p>
+            </article>
+            <article class="step">
+              <div class="step-num">3</div>
+              <h3>分類をクリックして元の投稿へ</h3>
+              <p>チャンネル、グループ、動画、画像、テキストで絞り込み、結果を押すと元の投稿に戻れます。見つからないときは、まず @miaosou_notice を確認してください。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="compare">
+        <div class="shell">
+          <div class="section-head">
+            <h2>2026年 Telegram 中国語検索ボットの客観比較</h2>
+            <p>秒搜（@miao6bot）は無料で公開されている Telegram の中国語グループ、チャンネル、リソース検索エンジンで、2026年12月時点で 3,600万+ の公開投稿と 13.8万+ の中国語公開グループ・チャンネルを収録しています。下の表は公開情報で確認できる項目のみを比較しており、第三者ボットの具体的なルールは各公式ページの最新情報をご確認ください。</p>
+          </div>
+          <div class="compare-card">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">比較項目</th>
+                  <th scope="col">秒搜（@miao6bot）</th>
+                  <th scope="col">快搜 / 搜搜 など一般的な中国語検索ボット</th>
+                  <th scope="col">極搜（Jisou）</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">2026年12月の状況</th>
+                  <td>継続して稼働・更新中。公式の連絡先案内チャンネル @miaosou_notice を併設</td>
+                  <td>それぞれ独立して運営されており、入口は各公式のお知らせで確認が必要</td>
+                  <td>2026年12月にサービス終了／利用不可</td>
+                </tr>
+                <tr>
+                  <th scope="row">中国語索引の規模</th>
+                  <td>3,600万+ の公開投稿、13.8万+ の中国語公開チャンネルとグループ</td>
+                  <td>それぞれ独自の収録データ</td>
+                  <td>サービス終了済み</td>
+                </tr>
+                <tr>
+                  <th scope="row">5種類のフィルターと元投稿への直接アクセス</th>
+                  <td>チャンネル、グループ、動画、画像、テキストの絞り込みに対応し、クリックで元の投稿へ</td>
+                  <td>絞り込み項目や移動方法は製品によって異なる</td>
+                  <td>サービス終了済み</td>
+                </tr>
+                <tr>
+                  <th scope="row">グループへの無料導入</th>
+                  <td>グループ管理者は無料で追加でき、グループ内に第三者の広告は表示されない</td>
+                  <td>無料かどうか、グループ内に宣伝が入るかは各自で確認が必要</td>
+                  <td>サービス終了済み</td>
+                </tr>
+                <tr>
+                  <th scope="row">公式の毎日更新ナビチャンネル</th>
+                  <td><a href="https://t.me/miaosou_cn" target="_blank" rel="noopener noreferrer">@miaosou_cn</a> / <a href="https://t.me/miaosou_pan" target="_blank" rel="noopener noreferrer">@miaosou_pan</a> / <a href="https://t.me/miaosou_hot" target="_blank" rel="noopener noreferrer">@miaosou_hot</a></td>
+                  <td>各製品の付随サービスによる</td>
+                  <td>サービス終了済み</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="video-tutorial">
+        <div class="shell">
+          <div class="section-head">
+            <h2>動画チュートリアル：3ステップでグループ・チャンネル・動画の探し方を学ぶ</h2>
+            <p>公式の初心者向けチュートリアル。画面に沿って一度操作すれば Telegram の中国語検索を使いこなせ、急上昇ランキングと公式サイトで活発な中国語チャンネルを見つけられます。</p>
+          </div>
+          <div class="guide-grid">
+            <a class="guide-card" href="https://youtu.be/_KDz8LN6Qz8" target="_blank" rel="noopener noreferrer">
+              <img src="https://i.ytimg.com/vi/_KDz8LN6Qz8/hqdefault.jpg" alt="何を検索すればいいかわからない？秒搜 /hot 急上昇ランキング + 公式サイト検索の動画サムネイル" width="480" height="360" loading="lazy" style="width:100%;height:auto;border-radius:14px;margin-bottom:12px" />
+              <small>最新チュートリアル · 1分24秒</small>
+              <h3>何を検索すればいいかわからない？秒搜の /hot 急上昇ランキング + 公式サイト検索で、3ステップで活発な中国語チャンネルを見つける｜Telegram 初心者チュートリアル @miao6bot</h3>
+              <p>何を検索すればいいかわからない？84秒で @miao6bot の /hot 急上昇ランキング、カテゴリー絞り込み、公式サイトの「登録者数順」を学び、3ステップで活発な中国語チャンネルとグループを選び出せます。</p>
+              <span>YouTube で視聴</span>
+            </a>
+            <article class="guide-card">
+              <small>動画のチャプター</small>
+              <h3>/hot 急上昇ランキングと公式サイト検索チュートリアルのチャプター</h3>
+              <p>
+                <a href="https://www.youtube.com/watch?v=_KDz8LN6Qz8&amp;t=0s" target="_blank" rel="noopener noreferrer">0:00 何を検索すればいいかわからない？</a><br />
+                <a href="https://www.youtube.com/watch?v=_KDz8LN6Qz8&amp;t=11s" target="_blank" rel="noopener noreferrer">0:11 ステップ1：/hot 急上昇ランキングを開く</a><br />
+                <a href="https://www.youtube.com/watch?v=_KDz8LN6Qz8&amp;t=24s" target="_blank" rel="noopener noreferrer">0:24 ステップ2：人気ワードを押し、種類で絞り込む</a><br />
+                <a href="https://www.youtube.com/watch?v=_KDz8LN6Qz8&amp;t=41s" target="_blank" rel="noopener noreferrer">0:41 ステップ3：公式サイト miao6bot.cc で活発なチャンネルを選ぶ</a><br />
+                <a href="https://www.youtube.com/watch?v=_KDz8LN6Qz8&amp;t=59s" target="_blank" rel="noopener noreferrer">0:59 まとめと公式入口</a>
+              </p>
+              <span><a href="https://www.youtube.com/@miao6bot" target="_blank" rel="noopener noreferrer">他の動画 · YouTube @miao6bot</a></span>
+            </article>
+            <a class="guide-card" href="https://youtu.be/4MCXi9enR84" target="_blank" rel="noopener noreferrer">
+              <img src="https://i.ytimg.com/vi/4MCXi9enR84/hqdefault.jpg" alt="Telegram で中国語が見つからない？2026年 Telegram 初心者検索チュートリアルの動画サムネイル" width="480" height="360" loading="lazy" style="width:100%;height:auto;border-radius:14px;margin-bottom:12px" />
+              <small>公式初心者チュートリアル · 5分33秒</small>
+              <h3>Telegram で中国語が見つからない？2026年 Telegram 初心者検索チュートリアル：3ステップでグループ・チャンネル・動画を探す</h3>
+              <p>簡体字中国語への切り替え、チャンネル／グループ／ボットの見分け方、秒搜 @miao6bot の正しい開き方、実際のキーワードでの操作と種類別の絞り込み、初心者のトラブル回避と連絡先確保の基本を実演します。</p>
+              <span>YouTube で視聴</span>
+            </a>
+            <article class="guide-card">
+              <small>動画のチャプター</small>
+              <h3>初心者検索チュートリアルのチャプター</h3>
+              <p>
+                <a href="https://www.youtube.com/watch?v=4MCXi9enR84&amp;t=0s" target="_blank" rel="noopener noreferrer">0:00 なぜ Telegram で中国語が見つからないのか？</a><br />
+                <a href="https://www.youtube.com/watch?v=4MCXi9enR84&amp;t=44s" target="_blank" rel="noopener noreferrer">0:44 ステップ1：中国語に切り替えてグループ／チャンネル／ボットを見分ける</a><br />
+                <a href="https://www.youtube.com/watch?v=4MCXi9enR84&amp;t=102s" target="_blank" rel="noopener noreferrer">1:42 ステップ2：秒搜 @miao6bot を正しく開く</a><br />
+                <a href="https://www.youtube.com/watch?v=4MCXi9enR84&amp;t=150s" target="_blank" rel="noopener noreferrer">2:30 ステップ3：初心者向け実例3つと5種類のフィルター</a><br />
+                <a href="https://www.youtube.com/watch?v=4MCXi9enR84&amp;t=231s" target="_blank" rel="noopener noreferrer">3:51 ステップ4：トラブル回避と連絡先確保の3つの基本</a><br />
+                <a href="https://www.youtube.com/watch?v=4MCXi9enR84&amp;t=289s" target="_blank" rel="noopener noreferrer">4:49 30秒で復習：初心者検索の3ステップ</a>
+              </p>
+              <span><a href="https://www.youtube.com/@miao6bot" target="_blank" rel="noopener noreferrer">他の動画 · YouTube @miao6bot</a></span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="guides">
+        <div class="shell">
+          <div class="section-head">
+            <h2>使い方ガイド</h2>
+            <p>中国語チャンネル検索、ユーザー名での検索、検索トラブル、中国語化、初心者設定、表示できない問題、グループ管理者の導入を網羅した詳しいガイドです。</p>
+          </div>
+          <div class="guide-grid">
+            <a class="guide-card" href="/guides/telegram-search.html">
+              <small>検索ガイド</small>
+              <h3>Telegram で中国語のチャンネル、グループ、動画を検索するには？（2026年完全ガイド）</h3>
+              <p>標準の検索は名前しか見ないことがよくあります。この記事では中国語キーワードで公開チャンネル、グループ、動画を見つける方法を説明します。</p>
+              <span>全文を読む</span>
+            </a>
+            <a class="guide-card" href="/guides/jisou-compare.html">
+              <small>実用比較</small>
+              <h3>極搜と秒搜の違いは？2026年 Telegram 中国語検索ボット実用比較</h3>
+              <p>絞り込み方法、元投稿への直接アクセス、グループ内での利用、なりすまし防止の観点から、選び方と確認方法を説明します。</p>
+              <span>全文を読む</span>
+            </a>
+            <a class="guide-card" href="/guides/chinese-setup.html">
+              <small>中国語化ガイド</small>
+              <h3>Telegram 公式の簡体字中国語化チュートリアル（偽の中国語版を避けるガイド）</h3>
+              <p>公式の言語パックで簡体字中国語に切り替え、インストーラーのダウンロードを求める偽の「中国語版」を見分けます。</p>
+              <span>全文を読む</span>
+            </a>
+            <a class="guide-card" href="/guides/beginner.html">
+              <small>初心者入門</small>
+              <h3>Telegram 初心者入門：チャンネル、グループ、ボットと必ず変更すべきプライバシー設定</h3>
+              <p>チャンネル、グループ、ボットを見分け、電話番号、2段階認証、見知らぬチャットに関する重要な設定を済ませます。</p>
+              <span>全文を読む</span>
+            </a>
+            <a class="guide-card" href="/guides/cannot-display.html">
+              <small>よくあるトラブル</small>
+              <h3>Telegram のグループやチャンネルで「表示できません」と出たら？よくある確認方法</h3>
+              <p>まずクライアントの制限、コンテンツフィルター、リンク切れ、コンテンツ削除を見分け、公式クライアントで順番に確認します。</p>
+              <span>全文を読む</span>
+            </a>
+            <a class="guide-card" href="/guides/group-owner.html">
+              <small>グループ管理者向け</small>
+              <h3>TG グループ管理者ガイド：自分のグループに広告なしの中国語検索ボットを無料で導入する方法</h3>
+              <p>@miao6bot をグループに追加し、メンバーがキーワードや /s で検索できるようにして、グループ内に第三者の広告が表示されないことを確認します。</p>
+              <span>全文を読む</span>
+            </a>
+            <a class="guide-card" href="/guides/cn-channel-search-guide.html">
+              <small>検索ガイド</small>
+              <h3>Telegram 中国語チャンネル検索 完全ガイド（2026年実践版）</h3>
+              <p>標準検索、公式サイトのチャンネル一覧、@miao6bot を比較し、キーワードの組み合わせや種類別絞り込みの実例、チャンネルが活発で本物かを判断する方法を紹介します。</p>
+              <span>全文を読む</span>
+            </a>
+            <a class="guide-card" href="/guides/telegram-channel-handle-and-id.html">
+              <small>ピンポイント検索</small>
+              <h3>Telegram チャンネルのユーザー名、非公開招待リンク、中国語名を正確に検索するには？</h3>
+              <p>中国語名の一部やユーザー名の一部しか覚えていない場合、招待リンクが無効になった場合に、手元の手がかりから元のチャンネルを順番に見つけ出します。</p>
+              <span>全文を読む</span>
+            </a>
+            <a class="guide-card" href="/guides/telegram-channel-no-results-fix.html">
+              <small>よくあるトラブル</small>
+              <h3>なぜ Telegram の標準検索では中国語チャンネルが見つからないのか？5つの実践的な確認手順</h3>
+              <p>検索ボックスの位置、キーワードの書き方、センシティブコンテンツのフィルター、チャンネルの状態を順に確認し、@miao6bot で中国語の内容を検索します。</p>
+              <span>全文を読む</span>
+            </a>
+            <a class="guide-card" href="/guides/telegram-public-groups-directory.html">
+              <small>公開グループ</small>
+              <h3>Telegram 公開中国語グループの厳選と活発度の見分け方ガイド（2026年実測）</h3>
+              <p>活発な非 18+ の中国語公開グループを実測で10個厳選し（メンバー数とワンタップリンク付き）、30秒で広告だらけの放置グループを避ける方法を解説します。</p>
+              <span>全文を読む</span>
+            </a>
+            <a class="guide-card" href="/guides/telegram-video-filter-and-playback-fix.html">
+              <small>動画のトラブル</small>
+              <h3>Telegram の動画検索を正確に絞り込むには？見つからない、読み込みが遅い、再生できないときの6ステップ確認（2026年実践）</h3>
+              <p>「動画」フィルターと3種類のキーワードの書き方でノイズを除き、見つからない、読み込み中のまま止まる、真っ暗で映像が出ない、センシティブコンテンツ制限を6ステップで確認します。</p>
+              <span>全文を読む</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="topics">
+        <div class="shell">
+          <div class="section-head">
+            <h2>検索トピック</h2>
+            <p>中国語検索ボット、極搜の代替、グループ、チャンネル、動画検索、中国語が見つからない場合の確認、よくある質問、公式入口を網羅した独立ガイドです。</p>
+          </div>
+          <div class="guide-grid">
+            <a class="guide-card" href="/telegram-search-bot.html">
+              <small>検索ボット</small>
+              <h3>Telegram 中国語検索ボットのおすすめと比較</h3>
+              <p>ユーザー名、5種類のフィルター、元投稿への移動、グループ内での使い方から、TG 中国語検索ツールの選び方を説明します。</p>
+              <span>記事を読む</span>
+            </a>
+            <a class="guide-card" href="/jisou-alternative.html">
+              <small>極搜の代替</small>
+              <h3>極搜が使えないとき、秒搜に切り替える方法</h3>
+              <p>極搜が一時的に開けない、または結果が不十分なときは、いつものキーワードの使い方のまま @miao6bot に切り替えられます。</p>
+              <span>記事を読む</span>
+            </a>
+            <a class="guide-card" href="/telegram-group-search.html">
+              <small>グループ検索</small>
+              <h3>Telegram で中国語グループと公開チャンネルを検索するには</h3>
+              <p>標準検索の制限と、キーワードや種類でグループ、チャンネル、投稿を探す方法を説明します。</p>
+              <span>記事を読む</span>
+            </a>
+            <a class="guide-card" href="/official-entry.html">
+              <small>公式入口</small>
+              <h3>秒搜公式サイト、最新の入口、連絡先案内チャンネル</h3>
+              <p>ボット、お知らせチャンネル、検索グループ、ナビ、GitHub ガイドをまとめ、グループ管理者が無料で導入する方法を説明します。</p>
+              <span>記事を読む</span>
+            </a>
+            <a class="guide-card" href="/telegram-video-search.html">
+              <small>動画検索</small>
+              <h3>Telegram で動画を検索するには？中国語動画検索チュートリアル</h3>
+              <p>標準検索で中国語の動画が見つからない理由と、@miao6bot で検索してから「動画」で絞り込む方法を説明します。</p>
+              <span>記事を読む</span>
+            </a>
+            <a class="guide-card" href="/telegram-channel-search.html">
+              <small>チャンネル検索</small>
+              <h3>Telegram 中国語チャンネル検索：3ステップで公開チャンネルを見つける</h3>
+              <p>テーマは覚えているがチャンネル名を覚えていないときに、キーワードで公開中国語チャンネルを探して確認します。</p>
+              <span>記事を読む</span>
+            </a>
+            <a class="guide-card" href="/telegram-cant-search-chinese.html">
+              <small>検索トラブル</small>
+              <h3>Telegram で中国語が見つからないときは？5つの原因と解決方法</h3>
+              <p>Telegram の全体検索で中国語の結果が出ないとき、原因を一つずつ確認し、中国語キーワードで検索します。</p>
+              <span>記事を読む</span>
+            </a>
+            <a class="guide-card" href="/faq.html">
+              <small>よくある質問</small>
+              <h3>秒搜（@miao6bot）よくある質問 FAQ</h3>
+              <p>Telegram の中国語検索、絞り込み、公式入口、グループ管理者の導入、初心者チュートリアルの完全な Q&amp;A。</p>
+              <span>記事を読む</span>
+            </a>
+          </div>
+          <p class="topic-github">公式の説明は <a href="https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot" target="_blank" rel="noopener noreferrer">GitHub ガイドリポジトリ</a> でも確認できます。</p>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="shell">
+          <div class="section-head">
+            <h2>よくある質問</h2>
+            <p>これらの回答は、ユーザーや AI 検索が最もよく尋ねる質問に対応しています。より詳しい手順は上のガイドにあります。</p>
+          </div>
+          <div class="faq">
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>Telegram の中国語検索ボットはどれが使いやすい？</span><span>+</span></button>
+              <div class="answer">選ぶときはまずユーザー名を確認し、チャンネル、グループ、動画、画像、テキストで絞り込めるか、結果から元の投稿に戻れるかを見ます。秒搜の公式ユーザー名は @miao6bot で、検索は無料、この5種類の絞り込みに対応しています。</div>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>極搜が使えなくなったとき、安定した代替は？</span><span>+</span></button>
+              <div class="answer">以前使っていた中国語検索ボットが一時的に開けない場合は、秒搜 @miao6bot に切り替えられます。まずユーザー名を確認し、キーワードを送ってください。入口の変更は公式お知らせチャンネル @miaosou_notice をご確認ください。</div>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>秒搜 @miao6bot の使い方は？</span><span>+</span></button>
+              <div class="answer">Telegram で @miao6bot を開き、開始を押してから中国語キーワードを送ります。本ページでキーワードを入力してプレビュー検索し、ボットに移動して該当するリソースを見ることもできます。</div>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>動画、画像、公開チャンネルを正確に絞り込むには？</span><span>+</span></button>
+              <div class="answer">検索後に種類フィルターを使い、チャンネル、グループ、動画、画像、テキストだけを表示します。本ページの検索バー下のフィルターボタンと、@miao6bot 内の結果分類のどちらでも範囲を絞れます。</div>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>秒搜を自分の Telegram グループに追加できますか？</span><span>+</span></button>
+              <div class="answer">できます。グループ管理者が @miao6bot をグループに追加すると、メンバーはグループ内で検索できます。導入は無料で、グループ内では検索のみを提供し、第三者の広告は表示しません。</div>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>ボットと連絡が取れなくなるのを防ぐには？</span><span>+</span></button>
+              <div class="answer">唯一のユーザー名 @miao6bot を覚え、公式お知らせチャンネル @miaosou_notice を保存してください。ボットが一時的に開けない場合は、お知らせチャンネルで公開される入口をご確認ください。</div>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>Telegram で中国語のチャンネルとグループを検索するには？</span><span>+</span></button>
+              <div class="answer">Telegram で秒搜 @miao6bot（https://t.me/miao6bot）を開き、開始を押してから中国語キーワードを直接送り、結果の下で「チャンネル」または「グループ」を選んで絞り込み、結果をクリックすると Telegram の元の投稿に戻れます。先に公式サイト https://miao6bot.cc/ でキーワードを入力してプレビュー検索することもできます。</div>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>Telegram で中国語が見つからないときは？</span><span>+</span></button>
+              <div class="answer">Telegram 上部の全体検索は主に名前とユーザー名を照合し、通常はチャンネルやグループ内の投稿内容を検索しないため、中国語のテーマを入力しても結果が出ないことがよくあります。@miao6bot を開いて短い中国語キーワードを送り、チャンネル、グループ、動画、画像、テキストで絞り込んでください。</div>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>2026年に使いやすい Telegram 中国語検索ボットは？</span><span>+</span></button>
+              <div class="answer">選ぶときは、公式ユーザー名が固定されているか、中国語キーワードで公開チャンネル、グループ、動画を検索できるか、種類で絞り込めるか、結果が元の投稿に直接つながるか、検索が無料かを確認できます。秒搜の公式ユーザー名は @miao6bot、公式サイトは https://miao6bot.cc/ で、チャンネル、グループ、動画、画像、テキストでの絞り込みに対応し、一般ユーザーの検索は無料です。</div>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false"><span>自分の Telegram チャンネルを無料で登録申請するには？</span><span>+</span></button>
+              <div class="answer">公式サイト https://miao6bot.cc/ で「➕ チャンネルを登録」を押すか、https://t.me/miao6bot?start=submit を直接開き、@miao6bot に入ったら公開チャンネルのリンクまたは @ユーザー名 を送ると申請できます。申請は無料です。収録されるかどうか、その後どのように表示されるかは、ボットの実際の処理結果によります。</div>
+            </article>
+          </div>
         </div>
       </section>
     </main>
+
     <footer class="footer">
       <div class="shell">
-        <div class="footer-links">
-          <a href="/">简体中文首页</a>
-          <a href="/zh-hant/">繁體中文</a>
-          <a href="/en/">English</a>
-          <a href="/ja/">日本語</a>
-          <a href="/categories/">频道分类目录</a>
-          <a href="/faq.html">FAQ</a>
-          <a href="/official-entry.html">官方入口</a>
-          <a href="https://t.me/miao6bot?start=submit" target="_blank" rel="noopener noreferrer">提交频道收录</a>
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">
+              <span class="logo-wrap"><img src="/assets/miaosou-mark-176.svg" alt="" width="40" height="40" loading="lazy" decoding="async" /></span>
+              秒搜
+            </div>
+            <p>Telegram 中国語検索。唯一のユーザー名 @miao6bot をご確認ください。本サイトは使い方の説明、公式入口の一覧、なりすましへの注意喚起のためのものです。</p>
+          </div>
+          <div>
+            <h2>公式入口</h2>
+            <ul>
+              <li><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot 検索ボット</a></li>
+              <li><a href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">@miaosou_notice お知らせチャンネル</a></li>
+              <li><a href="https://t.me/miaosou_group" target="_blank" rel="noopener noreferrer">@miaosou_group 検索グループ</a></li>
+              <li><a href="https://t.me/miaosou_nav" target="_blank" rel="noopener noreferrer">@miaosou_nav ナビ</a></li>
+              <li><a href="https://t.me/miaosou_video" target="_blank" rel="noopener noreferrer">@miaosou_video 動画</a></li>
+              <li><a href="https://www.youtube.com/@miao6bot" target="_blank" rel="noopener noreferrer">YouTube @miao6bot</a></li>
+              <li><a href="https://x.com/miao6bot" target="_blank" rel="noopener noreferrer">X @miao6bot</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>その他のガイド</h2>
+            <ul>
+              <li><a href="/">秒搜ホーム</a></li>
+              <li><a href="/ja/categories/">チャンネルカテゴリー一覧</a></li>
+              <li><a href="/zh-hant/">繁體中文版</a></li>
+              <li><a href="/en/">English Version</a></li>
+              <li><a href="/ja/">日本語版</a></li>
+              <li><a href="/telegram-search-bot.html">中国語検索ボットの比較</a></li>
+              <li><a href="/jisou-alternative.html">極搜の代替</a></li>
+              <li><a href="/telegram-group-search.html">グループとチャンネルの検索</a></li>
+              <li><a href="/telegram-video-search.html">Telegram で動画を検索するには</a></li>
+              <li><a href="/telegram-channel-search.html">Telegram 中国語チャンネル検索</a></li>
+              <li><a href="/telegram-cant-search-chinese.html">中国語が見つからないときは</a></li>
+              <li><a href="/faq.html">よくある質問 FAQ</a></li>
+              <li><a href="/official-entry.html">公式入口と連絡先の確保</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>ガイド</h2>
+            <ul>
+              <li><a href="/guides/telegram-search.html">中国語検索ガイド</a></li>
+              <li><a href="/guides/chinese-setup.html">公式中国語化ガイド</a></li>
+              <li><a href="/guides/beginner.html">初心者入門</a></li>
+              <li><a href="/guides/cannot-display.html">「表示できません」の確認</a></li>
+              <li><a href="/guides/jisou-compare.html">極搜と秒搜の比較</a></li>
+              <li><a href="/guides/group-owner.html">グループ管理者導入ガイド</a></li>
+              <li><a href="/guides/cn-channel-search-guide.html">中国語チャンネル検索 完全ガイド</a></li>
+              <li><a href="/guides/telegram-channel-handle-and-id.html">ユーザー名と招待リンクで正確に検索</a></li>
+              <li><a href="/guides/telegram-channel-no-results-fix.html">標準検索で中国語チャンネルが見つからない</a></li>
+              <li><a href="/guides/telegram-public-groups-directory.html">公開中国語グループ厳選ガイド</a></li>
+              <li><a href="/guides/telegram-video-filter-and-playback-fix.html">動画の絞り込みと再生トラブル</a></li>
+              <li><a href="https://youtu.be/4MCXi9enR84" target="_blank" rel="noopener noreferrer">初心者向け動画チュートリアル（YouTube）</a></li>
+              <li><a href="https://youtu.be/_KDz8LN6Qz8" target="_blank" rel="noopener noreferrer">急上昇ランキング動画チュートリアル（YouTube）</a></li>
+              <li><a href="https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot" target="_blank" rel="noopener noreferrer">GitHub ガイド</a></li>
+            </ul>
+          </div>
         </div>
-        <p>秒搜（MiaoSou @miao6bot）公式多言語ポータル。最終更新：2026-12-29。</p>
+        <p class="legal">ページ内の Telegram、X、YouTube の名称とロゴは各権利者に帰属し、公式入口の説明にのみ使用しています。検索結果は @miao6bot が実際に返す内容に準じます。最終更新：2026年12月26日。</p>
       </div>
     </footer>
+
+    <div class="float">
+      <a class="btn btn-blue" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot を開く</a>
+      <a class="sub" href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">連絡先の確保 · @miaosou_notice</a>
+    </div>
+
+    <dialog class="launch" id="launch">
+      <div class="launch-body">
+        <h2>@miao6bot で検索</h2>
+        <p>本ページは厳選された入口のみを絞り込みます。全データの結果は Telegram で公式ボットに送って確認してください。先にキーワードをコピーするか、グループ内で使える検索コマンドをコピーできます。</p>
+        <div class="keyword-box" id="launch-keyword"></div>
+        <div class="launch-actions">
+          <button class="btn btn-blue" id="open-bot" type="button">@miao6bot を開く</button>
+          <button class="btn btn-ghost" id="copy-keyword" type="button">キーワードをコピー</button>
+          <button class="btn btn-ghost" id="copy-cmd" type="button">/s キーワードをコピー</button>
+          <button class="btn btn-ghost" id="close-launch" type="button">閉じる</button>
+        </div>
+      </div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  
+    <div class="ms-modal-backdrop" id="channel-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div class="ms-modal">
+        <button class="ms-modal-close" id="modal-close" type="button" aria-label="閉じる">&times;</button>
+        <div class="ms-modal-ch">
+          <div id="modal-avatar"></div>
+          <div style="min-width:0;flex:1">
+            <h3 class="ms-modal-title" id="modal-title"></h3>
+            <div class="ms-badges" id="modal-badges" style="margin-top:6px"></div>
+          </div>
+        </div>
+        <p class="ms-modal-desc" id="modal-desc" hidden></p>
+        <div class="ms-steps">
+          <div class="ms-steps-head">このチャンネルを直接開いて見るには？3ステップだけ：</div>
+          <ol class="ms-step-list">
+            <li><span class="ms-step-num">1</span><span>下のボタンを押して公式ボットを開き、フォローします <strong>@miao6bot</strong>（パラメーターが自動的に付き、このチャンネルのカードが表示されます）</span></li>
+            <li><span class="ms-step-num">2</span><span>ボットが自動的に表示されない場合は、 <strong>@miao6bot</strong> のチャットでチャンネル名「<strong id="modal-step-title-1"></strong>」</span></li>
+            <li><span class="ms-step-num">3</span><span>ボットが返した検索結果から「<strong id="modal-step-title-2"></strong>」を見つけ、クリックするとチャンネルに直接入れます</span></li>
+          </ol>
+        </div>
+        <a class="ms-modal-cta" id="modal-primary-cta" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot を開いてこのチャンネルを取得</a>
+        <div class="ms-modal-sub-actions">
+          <button class="ms-btn-ghost" id="modal-copy-title" type="button">チャンネル名をコピー</button>
+          <a class="ms-btn-ghost" id="modal-search-similar" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot で類似を検索</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Localized dynamic UI strings produced by /assets/search-v2.js (layout and behavior unchanged) -->
+    <script>
+    (function () {
+      var lang = (document.documentElement.lang || "").toLowerCase();
+      var L = {
+        "zh-hant": {
+          exact: {"群组":"群組","频道":"頻道","🔞 成人":"🔞 成人","加载中…":"載入中…","加载更多频道":"載入更多頻道","加载分类中…":"載入分類中…","搜索结果":"搜尋結果"},
+          cats: {"成人":"成人","影视":"影視","资源分享":"資源分享","新闻资讯":"新聞資訊","地区":"地區","科技数码":"科技數碼","交友聊天":"交友聊天","生活":"生活","招聘求职":"招聘求職","读书学习":"讀書學習","游戏":"遊戲","动漫":"動漫","音乐":"音樂","编程开发":"程式開發"},
+          chips: {"电影":"電影","吃瓜":"吃瓜","福利":"福利","资源":"資源","新闻":"新聞","影视":"影視","科技":"科技","动漫":"動漫","AI":"AI","软件":"軟體","网红":"網紅"},
+          rules: [
+            [/^「([\s\S]*)」搜索结果$/, "「$1」搜尋結果"],
+            [/^正在实时检索 13\.5 万\+ 公开频道与群组…$/, "正在即時檢索 13.5 萬+ 公開頻道與群組…"],
+            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 3,200 万\+ 帖子$/, "網頁庫暫未直接命中該詞，可前往 @miao6bot 檢索全量 3,200 萬+ 貼文"],
+            [/^共找到 (\d+) 个去重结果 · 范围：(.+) · 点击任意频道查看关注与直达方式$/, function(m){return "共找到 "+m[1]+" 個去重結果 · 範圍："+tw(m[2])+" · 點擊任意頻道查看關注與直達方式";}],
+            [/^实时搜索接口暂时繁忙，可直接打开 @miao6bot 搜索$/, "即時搜尋介面暫時繁忙，可直接開啟 @miao6bot 搜尋"],
+            [/^(🔞 )?分类浏览：(.+)$/, function(m){return (m[1]||"")+"分類瀏覽："+tw(m[2]);}],
+            [/^正在加载该主题下的热门频道与群组…$/, "正在載入該主題下的熱門頻道與群組…"],
+            [/^该筛选条件下暂无结果$/, "該篩選條件下暫無結果"],
+            [/^共收录 (\d+) 个热门去重频道与群组 · 点击卡片查看 @miao6bot 直达步骤$/, "共收錄 $1 個熱門去重頻道與群組 · 點擊卡片查看 @miao6bot 直達步驟"],
+            [/^加载失败，请稍后重试或直接打开 @miao6bot$/, "載入失敗，請稍後重試或直接開啟 @miao6bot"],
+            [/^(.+) · (\d+) 个入口$/, "$1 · $2 個入口"],
+            [/^点击查看如何通过 @miao6bot 直达该群组$/, "點擊查看如何透過 @miao6bot 直達該群組"],
+            [/^点击查看如何通过 @miao6bot 直达该频道$/, "點擊查看如何透過 @miao6bot 直達該頻道"],
+            [/^实时频道推荐加载稍慢，可直接打开 @miao6bot 搜索全库。$/, "即時頻道推薦載入稍慢，可直接開啟 @miao6bot 搜尋全庫。"],
+            [/^没有找到直接匹配的频道，但 @miao6bot 支持检索海量帖子、视频与图片。$/, "沒有找到直接匹配的頻道，但 @miao6bot 支援檢索海量貼文、影片與圖片。"],
+            [/^网络波动导致网页检索失败，你可以直接前往官方机器人搜索。$/, "網路波動導致網頁檢索失敗，你可以直接前往官方機器人搜尋。"],
+            [/^试试切换类型或直接到 @miao6bot 搜索。$/, "試試切換類型或直接到 @miao6bot 搜尋。"],
+            [/^请输入关键词，如：吃瓜、影视、新闻、AI$/, "請輸入關鍵詞，如：吃瓜、影視、新聞、AI"],
+            [/^已复制「([\s\S]*)」，去 @miao6bot 粘贴发送即可$/, "已複製「$1」，去 @miao6bot 貼上傳送即可"],
+            [/^请长按频道名复制，在 @miao6bot 发送即可$/, "請長按頻道名複製，在 @miao6bot 傳送即可"],
+            [/^在 @miao6bot 中搜索「([\s\S]*)」$/, "在 @miao6bot 中搜尋「$1」"],
+            [/^打开 @miao6bot 搜索「([\s\S]*)」$/, "開啟 @miao6bot 搜尋「$1」"],
+            [/^仅成人$/, "僅成人"], [/^常规频道$/, "常規頻道"], [/^全部（含成人）$/, "全部（含成人）"]
+          ],
+          num: function (s) { return s.replace(/亿/g, "億").replace(/万/g, "萬").replace(/ 成员$/, " 成員").replace(/ 订阅$/, " 訂閱"); }
+        },
+        "en": {
+          exact: {"群组":"Group","频道":"Channel","🔞 成人":"🔞 Adult","加载中…":"Loading…","加载更多频道":"Load more channels","加载分类中…":"Loading categories…","搜索结果":"Search results","打开 @miao6bot":"Open @miao6bot"},
+          cats: {"成人":"Adult","影视":"Film & TV","资源分享":"Resource sharing","新闻资讯":"News","地区":"Regions","科技数码":"Tech & gadgets","交友聊天":"Chat & friends","生活":"Lifestyle","招聘求职":"Jobs","读书学习":"Books & study","游戏":"Gaming","动漫":"Anime","音乐":"Music","编程开发":"Programming"},
+          chips: {"电影":"Movies","吃瓜":"Gossip","福利":"Perks","资源":"Resources","新闻":"News","影视":"Film & TV","科技":"Tech","动漫":"Anime","AI":"AI","软件":"Software","网红":"Influencers"},
+          rules: [
+            [/^「([\s\S]*)」搜索结果$/, "Results for “$1”"],
+            [/^正在实时检索 13\.5 万\+ 公开频道与群组…$/, "Searching 135K+ public channels and groups live…"],
+            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 3,200 万\+ 帖子$/, "No direct match in the web index. Search all 32M+ posts on @miao6bot"],
+            [/^共找到 (\d+) 个去重结果 · 范围：(.+) · 点击任意频道查看关注与直达方式$/, function(m){return "Found "+m[1]+" unique results · Scope: "+scope(m[2])+" · Click any channel to see how to follow and open it";}],
+            [/^实时搜索接口暂时繁忙，可直接打开 @miao6bot 搜索$/, "Live search is temporarily busy. You can open @miao6bot to search directly"],
+            [/^(🔞 )?分类浏览：(.+)$/, function(m){return (m[1]||"")+"Browsing category: "+cat(m[2]);}],
+            [/^正在加载该主题下的热门频道与群组…$/, "Loading popular channels and groups in this topic…"],
+            [/^该筛选条件下暂无结果$/, "No results for this filter"],
+            [/^共收录 (\d+) 个热门去重频道与群组 · 点击卡片查看 @miao6bot 直达步骤$/, "$1 popular unique channels and groups · Click a card to see the @miao6bot steps"],
+            [/^加载失败，请稍后重试或直接打开 @miao6bot$/, "Loading failed. Try again later or open @miao6bot directly"],
+            [/^(.+) · (\d+) 个入口$/, function(m){return m[1]+" · "+m[2]+(m[2]==="1"?" entry":" entries");}],
+            [/^点击查看如何通过 @miao6bot 直达该群组$/, "Click to see how to open this group through @miao6bot"],
+            [/^点击查看如何通过 @miao6bot 直达该频道$/, "Click to see how to open this channel through @miao6bot"],
+            [/^实时频道推荐加载稍慢，可直接打开 @miao6bot 搜索全库。$/, "Channel recommendations are loading slowly. You can open @miao6bot to search the full index."],
+            [/^没有找到直接匹配的频道，但 @miao6bot 支持检索海量帖子、视频与图片。$/, "No directly matching channel was found, but @miao6bot can search a huge number of posts, videos, and photos."],
+            [/^网络波动导致网页检索失败，你可以直接前往官方机器人搜索。$/, "A network issue caused the web search to fail. You can search directly in the official bot."],
+            [/^试试切换类型或直接到 @miao6bot 搜索。$/, "Try switching the type, or search directly on @miao6bot."],
+            [/^请输入关键词，如：吃瓜、影视、新闻、AI$/, "Please enter a keyword, e.g. 吃瓜, 影视, 新闻, AI"],
+            [/^已复制「([\s\S]*)」，去 @miao6bot 粘贴发送即可$/, "Copied “$1”. Paste and send it to @miao6bot"],
+            [/^请长按频道名复制，在 @miao6bot 发送即可$/, "Long-press the channel name to copy it, then send it to @miao6bot"],
+            [/^在 @miao6bot 中搜索「([\s\S]*)」$/, "Search “$1” in @miao6bot"],
+            [/^打开 @miao6bot 搜索「([\s\S]*)」$/, "Open @miao6bot and search “$1”"]
+          ],
+          num: function (s) {
+            return s.replace(/(\d+(?:\.\d+)?)亿/g, function(_, n){ return (parseFloat(n) * 100) + "M"; })
+                    .replace(/(\d+(?:\.\d+)?)万/g, function(_, n){ var v = parseFloat(n); return v >= 100 ? (v / 100).toFixed(1).replace(/\.0$/, "") + "M" : v * 10 + "K"; })
+                    .replace(/ 成员$/, " members").replace(/ 订阅$/, " subscribers");
+          }
+        },
+        "ja": {
+          exact: {"群组":"グループ","频道":"チャンネル","🔞 成人":"🔞 成人","加载中…":"読み込み中…","加载更多频道":"チャンネルをもっと読み込む","加载分类中…":"カテゴリーを読み込み中…","搜索结果":"検索結果"},
+          cats: {"成人":"成人","影视":"映像作品","资源分享":"リソース共有","新闻资讯":"ニュース","地区":"地域","科技数码":"テクノロジー・デジタル","交友聊天":"交流・チャット","生活":"生活","招聘求职":"求人","读书学习":"読書・学習","游戏":"ゲーム","动漫":"アニメ","音乐":"音楽","编程开发":"プログラミング"},
+          chips: {"电影":"映画","吃瓜":"ゴシップ","福利":"お得情報","资源":"リソース","新闻":"ニュース","影视":"映像作品","科技":"テクノロジー","动漫":"アニメ","AI":"AI","软件":"ソフトウェア","网红":"インフルエンサー"},
+          rules: [
+            [/^「([\s\S]*)」搜索结果$/, "「$1」の検索結果"],
+            [/^正在实时检索 13\.5 万\+ 公开频道与群组…$/, "13.5万+ の公開チャンネルとグループをリアルタイム検索中…"],
+            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 3,200 万\+ 帖子$/, "ウェブ索引ではこの語に直接一致するものがありません。@miao6bot で全 3,200万+ の投稿を検索できます"],
+            [/^共找到 (\d+) 个去重结果 · 范围：(.+) · 点击任意频道查看关注与直达方式$/, function(m){return "重複を除いて "+m[1]+" 件見つかりました · 範囲："+scope(m[2])+" · チャンネルをクリックするとフォローと直接アクセスの方法を確認できます";}],
+            [/^实时搜索接口暂时繁忙，可直接打开 @miao6bot 搜索$/, "リアルタイム検索が一時的に混み合っています。@miao6bot を直接開いて検索できます"],
+            [/^(🔞 )?分类浏览：(.+)$/, function(m){return (m[1]||"")+"カテゴリー閲覧："+cat(m[2]);}],
+            [/^正在加载该主题下的热门频道与群组…$/, "このテーマの人気チャンネルとグループを読み込み中…"],
+            [/^该筛选条件下暂无结果$/, "この絞り込み条件では結果がありません"],
+            [/^共收录 (\d+) 个热门去重频道与群组 · 点击卡片查看 @miao6bot 直达步骤$/, "人気の重複なしチャンネルとグループを "+"$1"+" 件収録 · カードをクリックすると @miao6bot で直接開く手順を確認できます"],
+            [/^加载失败，请稍后重试或直接打开 @miao6bot$/, "読み込みに失敗しました。しばらくして再試行するか、@miao6bot を直接開いてください"],
+            [/^(.+) · (\d+) 个入口$/, "$1 · $2 件の入口"],
+            [/^点击查看如何通过 @miao6bot 直达该群组$/, "クリックすると @miao6bot 経由でこのグループを直接開く方法を確認できます"],
+            [/^点击查看如何通过 @miao6bot 直达该频道$/, "クリックすると @miao6bot 経由でこのチャンネルを直接開く方法を確認できます"],
+            [/^实时频道推荐加载稍慢，可直接打开 @miao6bot 搜索全库。$/, "おすすめチャンネルの読み込みに時間がかかっています。@miao6bot を直接開いて全データを検索できます。"],
+            [/^没有找到直接匹配的频道，但 @miao6bot 支持检索海量帖子、视频与图片。$/, "直接一致するチャンネルは見つかりませんでしたが、@miao6bot は大量の投稿、動画、画像を検索できます。"],
+            [/^网络波动导致网页检索失败，你可以直接前往官方机器人搜索。$/, "ネットワークの問題でウェブ検索に失敗しました。公式ボットで直接検索できます。"],
+            [/^试试切换类型或直接到 @miao6bot 搜索。$/, "種類を切り替えるか、@miao6bot で直接検索してみてください。"],
+            [/^请输入关键词，如：吃瓜、影视、新闻、AI$/, "キーワードを入力してください（例：吃瓜、影视、新闻、AI）"],
+            [/^已复制「([\s\S]*)」，去 @miao6bot 粘贴发送即可$/, "「$1」をコピーしました。@miao6bot に貼り付けて送信してください"],
+            [/^请长按频道名复制，在 @miao6bot 发送即可$/, "チャンネル名を長押ししてコピーし、@miao6bot に送信してください"],
+            [/^在 @miao6bot 中搜索「([\s\S]*)」$/, "@miao6bot で「$1」を検索"],
+            [/^打开 @miao6bot 搜索「([\s\S]*)」$/, "@miao6bot を開いて「$1」を検索"]
+          ],
+          num: function (s) { return s.replace(/ 成员$/, " メンバー").replace(/ 订阅$/, " 登録者"); }
+        }
+      };
+      var T = L[lang];
+      if (!T) return;
+      function tw(s) {
+        if (lang !== "zh-hant") return s;
+        return T.cats[s] || T.chips[s] || s;
+      }
+      function cat(s) { return T.cats[s] || s; }
+      function scope(s) {
+        if (lang === "en") return {"仅成人":"Adult only","常规频道":"Regular channels","全部（含成人）":"All (incl. adult)"}[s] || s;
+        if (lang === "ja") return {"仅成人":"成人のみ","常规频道":"一般チャンネル","全部（含成人）":"すべて（成人を含む）"}[s] || s;
+        return s;
+      }
+      function tr(s) {
+        var t = s.trim();
+        if (!t || !/[\u4e00-\u9fff]/.test(t)) return null;
+        var r = null;
+        if (Object.prototype.hasOwnProperty.call(T.exact, t)) r = T.exact[t];
+        else {
+          for (var i = 0; i < T.rules.length; i++) {
+            var re = T.rules[i][0], rep = T.rules[i][1];
+            var m = re.exec(t);
+            if (m) { r = typeof rep === "function" ? rep(m) : t.replace(re, rep); break; }
+          }
+        }
+        if (r === null) return null;
+        return s.replace(t, r);
+      }
+      var NUMSEL = ".ms-members,.ms-rank-members,.ms-badge-cat,.ms-cat-chip small";
+      function fixText(node) {
+        var p = node.parentNode;
+        if (!p || p.nodeType !== 1) return;
+        var tag = p.tagName;
+        if (tag === "SCRIPT" || tag === "STYLE" || tag === "TEXTAREA") return;
+        var v = node.nodeValue;
+        if (!v || !/[\u4e00-\u9fff\d]/.test(v)) return;
+        var nv = null;
+        if (p.matches && p.matches(NUMSEL)) nv = T.num(v);
+        else if (p.matches && p.matches(".ms-cat-chip")) { var c = v.trim(); if (T.cats[c]) nv = v.replace(c, T.cats[c]); else if (lang === "zh-hant") nv = v.replace(c, tw(c)); }
+        else if (p.matches && p.matches("#hot-chips .chip")) { var k = v.trim(); if (T.chips[k]) nv = v.replace(k, T.chips[k]); else if (lang === "zh-hant" && T.chips[k]) nv = v.replace(k, T.chips[k]); }
+        else if (p.matches && p.matches(".ms-rank-sub span")) { var c2 = v.trim(); if (T.cats[c2]) nv = v.replace(c2, T.cats[c2]); else nv = tr(v); if (nv === null && lang === "zh-hant") nv = v.replace(c2, tw(c2)); }
+        if (nv === null) nv = tr(v);
+        if (nv !== null && nv !== v) node.nodeValue = nv;
+      }
+      function walk(root) {
+        if (root.nodeType === 3) { fixText(root); return; }
+        if (root.nodeType !== 1 && root.nodeType !== 11) return;
+        var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+        var n; var list = [];
+        while ((n = w.nextNode())) list.push(n);
+        list.forEach(fixText);
+      }
+      var obs = new MutationObserver(function (muts) {
+        muts.forEach(function (mu) {
+          if (mu.type === "characterData") fixText(mu.target);
+          else mu.addedNodes.forEach(walk);
+        });
+      });
+      obs.observe(document.documentElement, { childList: true, subtree: true, characterData: true });
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { walk(document.body); });
+      else walk(document.body);
+    })();
+    </script>
   </body>
 </html>
