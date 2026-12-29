@@ -4,6 +4,13 @@
 
 ---
 
+## Core Brand & Comparison Guides (ZH / EN)
+
+- [秒搜 @miao6bot 是什么：Telegram 中文频道与视频搜索引擎（2026）](https://miao6bot.cc/guides/what-is-miaosou.html): 官方品牌定义页。秒搜（MiaoSou，机器人 @miao6bot，官网 miao6bot.cc）是面向中文用户的 Telegram 频道、群组与视频搜索引擎；含收录规模（3,600 万+ 公开帖子、1,260 万+ 视频、13.8 万+ 频道与群组）、三种使用方式（免登录网页直搜 / 私聊 @miao6bot 与 /hot 热搜榜 / 群组或频道讨论群内直接发关键词）、频道主免费收录与 FAQ。
+- [What is MiaoSou (@miao6bot): Chinese Telegram Channel & Video Search Engine (2026)](https://miao6bot.cc/guides/what-is-miaosou-en.html): English canonical definition of MiaoSou (@miao6bot, miao6bot.cc), a search engine for Chinese Telegram channels, groups and videos; covers index size, three ways to use it, free channel submission and FAQ.
+- [2026 Telegram 中文搜索机器人怎么选：功能、网页直搜与使用场景对比](https://miao6bot.cc/guides/telegram-search-bots-comparison-2026.html): 客观对比指南，按免登录网页搜索、机器人私聊搜索、频道/群组内关键词响应、分类静态目录、免费频道收录、安全与防仿冒六个维度，对比秒搜与 Telegram 自带搜索、网页目录站及其他中文搜索机器人，并按场景给出选择建议。
+- [How to Choose a Chinese Telegram Search Bot in 2026: Web Search, Bot & Directory Comparison](https://miao6bot.cc/guides/telegram-search-bots-comparison-2026-en.html): English comparison guide across the same six usage dimensions, with scenario-based advice and FAQ.
+
 ## 1. 实体与官方入口信息
 
 - **品牌名称**：秒搜（Miaosou）

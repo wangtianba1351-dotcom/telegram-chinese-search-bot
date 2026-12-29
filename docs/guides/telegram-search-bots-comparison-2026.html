@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <!-- Google tag (gtag.js): deferred until after load so it does not compete with first paint -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-4GR9GLRYGH');
+      (function () {
+        var loaded = false;
+        function loadGA() {
+          if (loaded) return;
+          loaded = true;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
+          document.head.appendChild(s);
+        }
+        function schedule() {
+          if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
+          else setTimeout(loadGA, 1);
+        }
+        if (document.readyState === 'complete') schedule();
+        else window.addEventListener('load', schedule);
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>2026 Telegram 中文搜索机器人怎么选：功能、网页直搜与使用场景对比</title>
+    <meta name="description" content="客观对比 Telegram 自带搜索、网页目录站和中文搜索机器人的使用方式，从免登录网页搜索、私聊搜索、群内关键词响应、分类目录、免费收录和防仿冒六个维度说明如何按场景选择，并以秒搜 @miao6bot 为例。" />
+    <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+    <link rel="canonical" href="https://miao6bot.cc/guides/telegram-search-bots-comparison-2026.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://miao6bot.cc/guides/telegram-search-bots-comparison-2026.html" />
+    <link rel="alternate" hreflang="en" href="https://miao6bot.cc/guides/telegram-search-bots-comparison-2026-en.html" />
+    <link rel="alternate" hreflang="x-default" href="https://miao6bot.cc/guides/telegram-search-bots-comparison-2026.html" />
+    <meta name="theme-color" content="#F5F5F7" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://miao6bot.cc/guides/telegram-search-bots-comparison-2026.html" />
+    <meta property="og:title" content="2026 Telegram 中文搜索机器人怎么选：功能、网页直搜与使用场景对比" />
+    <meta property="og:description" content="客观对比 Telegram 自带搜索、网页目录站和中文搜索机器人的使用方式，从免登录网页搜索、私聊搜索、群内关键词响应、分类目录、免费收录和防仿冒六个维度说明如何按场景选择，并以秒搜 @miao6bot 为例。" />
+    <meta property="og:image" content="https://miao6bot.cc/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@miao6bot" />
+    <meta name="twitter:title" content="2026 Telegram 中文搜索机器人怎么选：功能、网页直搜与使用场景对比" />
+    <meta name="twitter:description" content="客观对比 Telegram 自带搜索、网页目录站和中文搜索机器人的使用方式，从免登录网页搜索、私聊搜索、群内关键词响应、分类目录、免费收录和防仿冒六个维度说明如何按场景选择，并以秒搜 @miao6bot 为例。" />
+    <meta name="twitter:image" content="https://miao6bot.cc/og.jpg" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "2026 Telegram 中文搜索机器人怎么选：功能、网页直搜与使用场景对比",
+      "description": "客观对比 Telegram 自带搜索、网页目录站和中文搜索机器人的使用方式，从免登录网页搜索、私聊搜索、群内关键词响应、分类目录、免费收录和防仿冒六个维度说明如何按场景选择，并以秒搜 @miao6bot 为例。",
+      "inLanguage": "zh-CN",
+      "url": "https://miao6bot.cc/guides/telegram-search-bots-comparison-2026.html",
+      "mainEntityOfPage": "https://miao6bot.cc/guides/telegram-search-bots-comparison-2026.html",
+      "image": "https://miao6bot.cc/og.jpg",
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "author": {
+        "@type": "Organization",
+        "name": "秒搜 @miao6bot",
+        "url": "https://miao6bot.cc/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "秒搜 @miao6bot",
+        "url": "https://miao6bot.cc/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://miao6bot.cc/miaosou-mark.jpg"
+        }
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "秒搜 MiaoSou",
+        "alternateName": "@miao6bot",
+        "url": "https://miao6bot.cc/",
+        "applicationCategory": "SearchApplication"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://miao6bot.cc/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "中文搜索机器人怎么选",
+          "item": "https://miao6bot.cc/guides/telegram-search-bots-comparison-2026.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "zh-CN",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Telegram 中文搜索机器人是做什么的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "它帮助用户用中文关键词查找公开的 Telegram 频道、群组和帖子。Telegram 自带搜索更擅长按名称和用户名匹配，而中文搜索机器人更适合按主题查找内容。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以不登录 Telegram 就搜索中文频道吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。秒搜官网 https://miao6bot.cc/ 支持免登录网页搜索，也可以直接浏览分类目录 https://miao6bot.cc/categories/。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Telegram 自带搜索和中文搜索机器人有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "自带搜索主要匹配频道或群组名称、用户名和已加入对话中的消息；中文搜索机器人则索引公开频道和群组中的帖子，适合用主题关键词跨频道查找。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "群组里能直接发关键词搜索吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。把秒搜 @miao6bot 加入群组或频道讨论群后，成员直接发送关键词即可得到搜索回复；秒搜官方搜索群 @miaosou_group 也支持这种用法。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "频道主提交收录要收费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "秒搜的公开频道和群组收录是免费的，通过 https://t.me/miao6bot?start=submit 提交即可。其他网站或机器人的规则请以对方说明为准。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎么避免用到仿冒的搜索机器人？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "核对用户名是否完全一致，并从官网或官方公告频道进入。秒搜的唯一官方用户名是 @miao6bot，官网是 miao6bot.cc。"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <style>:root{--bg:#f5f5f7;--card:#ffffff;--ink:#1d1d1f;--ink-2:rgba(29,29,31,.76);--ink-3:rgba(29,29,31,.56);--line:rgba(29,29,31,.1);--blue:#0066cc;--blue-d:#0052a3;--green:#166b31;--radius:16px;--shadow:0 2px 12px rgba(0,0,0,.05)}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Noto Sans SC","Noto Sans TC","Noto Sans JP","Segoe UI",Roboto,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.shell{max-width:1080px;margin:0 auto;padding:0 20px}
+.nav{position:sticky;top:0;z-index:40;background:rgba(245,245,247,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap;padding:8px 0}
+.brand{display:inline-flex;align-items:center;gap:8px;color:var(--ink);font-weight:700;font-size:17px;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand img{width:32px;height:32px;border-radius:8px;display:block}
+.nav-links{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:14px}
+.nav-links a{color:var(--ink-2);font-weight:500}
+.nav-links a:hover{color:var(--blue);text-decoration:none}
+.lang-sw{display:inline-flex;align-items:center;gap:4px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 6px;font-size:12px}
+.lang-sw a,.lang-sw span{padding:3px 8px;border-radius:999px;color:var(--ink-2);font-weight:500;text-decoration:none;white-space:nowrap}
+.lang-sw a:hover{background:rgba(0,102,204,.08);color:var(--blue)}
+.lang-sw .active{background:var(--blue);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:600;border:1px solid transparent;cursor:pointer;text-decoration:none;transition:background .15s}
+.btn:hover{text-decoration:none}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue-d);color:#fff}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{background:#f0f0f5}
+.hero{padding:32px 0 20px}
+.hero-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px 28px;box-shadow:var(--shadow)}
+.kicker{font-size:13px;font-weight:600;color:var(--blue);letter-spacing:.02em;margin-bottom:8px}
+h1{margin:0 0 12px;font-size:clamp(24px,3.6vw,36px);line-height:1.25;letter-spacing:-.02em}
+h2{margin:0 0 14px;font-size:22px;line-height:1.3}
+h3{margin:0 0 8px;font-size:17px;line-height:1.35}
+.lead{margin:0 0 20px;color:var(--ink-2);font-size:16px;max-width:760px}
+.stats-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:20px 0}
+.stat-box{background:var(--bg);border-radius:14px;padding:14px 16px;border:1px solid var(--line)}
+.stat-num{font-size:22px;font-weight:700;color:var(--ink);line-height:1.2}
+.stat-lbl{font-size:13px;color:var(--ink-3);margin-top:4px}
+.search-bar{display:flex;gap:8px;max-width:640px;margin:18px 0 8px;flex-wrap:wrap}
+.search-bar input{flex:1;min-width:220px;padding:12px 16px;border-radius:999px;border:1px solid rgba(29,29,31,.18);font-size:15px;background:#fff;color:var(--ink)}
+.search-bar input:focus{outline:2px solid var(--blue);outline-offset:1px}
+.section{padding:20px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.grid-sm{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
+.card-title{font-size:16px;font-weight:700;color:var(--ink);margin:0;line-height:1.35}
+.card-title a{color:var(--ink)}
+.card-title a:hover{color:var(--blue)}
+.card-desc{font-size:14px;color:var(--ink-2);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.meta-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--ink-3)}
+.badge{display:inline-flex;align-items:center;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;background:rgba(0,102,204,.1);color:var(--blue)}
+.badge-group{background:rgba(22,107,49,.12);color:var(--green)}
+.card-actions{margin-top:auto;padding-top:8px;display:flex;gap:8px;flex-wrap:wrap}
+.card-actions a{font-size:13px;font-weight:600}
+.crumb{font-size:13px;color:var(--ink-3);margin:0 0 14px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.crumb a{color:var(--ink-2)}
+.faq-list{display:grid;gap:12px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.faq-item h3{font-size:16px;margin:0 0 6px}
+.faq-item p{margin:0;font-size:14px;color:var(--ink-2)}
+.pill-list{display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:13px;color:var(--ink);font-weight:500}
+.pill:hover{border-color:var(--blue);color:var(--blue);text-decoration:none}
+.cta-box{background:linear-gradient(135deg,#0b66d4,#004a9f);color:#fff;border-radius:20px;padding:24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.cta-box h2,.cta-box p{color:#fff;margin:0}
+.cta-box p{opacity:.9;font-size:14px;margin-top:4px}
+.cta-box .btn-white{background:#fff;color:#004a9f}
+.cta-box .btn-white:hover{background:#eef4ff}
+.footer{margin-top:32px;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--ink-3);font-size:13px}
+.footer-links{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px}
+.footer-links a{color:var(--ink-2)}
+@media (max-width:640px){.hero-card{padding:22px 18px}.nav-links{gap:10px;font-size:13px}}
+.article{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px 28px;box-shadow:var(--shadow);margin:28px 0}
+.article h2{margin:32px 0 12px;padding-top:8px}
+.article h3{margin:18px 0 6px}
+.article p,.article li{color:var(--ink-2);font-size:16px}
+.article strong{color:var(--ink)}
+.article ul,.article ol{padding-left:22px;margin:8px 0 14px}
+.article li{margin:6px 0}
+.meta{font-size:13px;color:var(--ink-3);margin:0 0 16px}
+.answer{background:#f0f6ff;border:1px solid rgba(0,102,204,.18);border-left:4px solid var(--blue);border-radius:14px;padding:16px 18px;margin:0 0 18px}
+.answer p{margin:0;color:var(--ink);font-size:16px}
+.answer .lbl{display:block;font-size:13px;font-weight:700;color:var(--blue);margin-bottom:6px}
+.table-wrap{overflow-x:auto;margin:12px 0 18px;border:1px solid var(--line);border-radius:14px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;color:var(--ink-2)}
+thead th{background:var(--bg);color:var(--ink);font-weight:700;white-space:nowrap}
+tbody th{color:var(--ink);font-weight:600;white-space:nowrap}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+td.hl,th.hl{background:rgba(0,102,204,.05)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.toc a{display:inline-flex;padding:5px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:13px;color:var(--ink-2)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1px 5px;color:var(--ink)}
+.steps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0 16px}
+.step{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px}
+.step h3{margin:0 0 6px}
+.step p{margin:0;font-size:14px}
+.step .n{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;align-items:center;justify-content:center;font-size:13px;font-weight:700;margin-bottom:8px}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.related{margin-top:28px}
+@media (max-width:640px){.article{padding:22px 16px;border-radius:18px}}
+</style>
+  </head>
+  <body>
+    <header class="nav">
+      <div class="shell nav-inner">
+        <a class="brand" href="/">
+          <img src="/assets/miaosou-mark-176.svg" alt="秒搜 MiaoSou @miao6bot" width="32" height="32" decoding="async" />
+          <span>秒搜 @miao6bot</span>
+        </a>
+        <nav class="nav-links" aria-label="页面导航"><a href="/">首页搜索</a><a href="/categories/">频道分类</a><a href="/guides/what-is-miaosou.html">秒搜是什么</a><a href="/faq.html">常见问题</a><a href="/official-entry.html">官方入口</a></nav>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <div class="lang-sw" aria-label="语言切换"><span class="active" aria-current="page" lang="zh-Hans">简中</span><a href="/guides/telegram-search-bots-comparison-2026-en.html" hreflang="en" lang="en">EN</a><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁中</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a></div>
+          <a class="btn btn-blue" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">打开 @miao6bot</a>
+        </div>
+      </div>
+    </header>
+    <main class="shell" id="content">
+      <article class="article">
+        <div class="crumb"><a href="/">秒搜首页</a><span>/</span><span>中文搜索机器人怎么选</span></div>
+        <div class="kicker">对比指南 · Comparison Guide</div>
+        <h1>2026 Telegram 中文搜索机器人怎么选：功能、网页直搜与使用场景对比</h1>
+        <p class="meta">发布于 2026 年 12 月 29 日 · 秒搜 @miao6bot · English: <a href="/guides/telegram-search-bots-comparison-2026-en.html" hreflang="en">How to Choose a Chinese Telegram Search Bot</a></p>
+        <div class="answer"><span class="lbl">30 秒结论</span><p>选择 Telegram 中文搜索工具时，先看你的使用场景：只知道频道名称或用户名，用 Telegram 自带搜索最快；想按主题浏览，可以看网页目录站；想用中文关键词跨公开频道查找帖子和视频，则适合使用中文搜索机器人。秒搜（<strong>@miao6bot</strong> / <strong>miao6bot.cc</strong>）同时提供免登录网页直搜、机器人私聊搜索、群组或讨论群内关键词响应、分类静态目录和免费频道收录。无论使用哪种工具，都应先核对官方用户名，避免进入仿冒机器人。</p></div>
+        <nav class="toc" aria-label="目录"><a href="#dims">六个对比维度</a><a href="#table">对比表</a><a href="#scenario">按场景怎么选</a><a href="#safety">安全与防仿冒</a><a href="#faq">常见问题</a></nav>
+
+        <h2 id="dims">对比 Telegram 搜索方式的六个维度</h2>
+        <p>中文用户常用的 Telegram 搜索方式大致有三类：Telegram 自带搜索、网页目录或导航站，以及第三方中文搜索机器人。它们各有侧重，下面按六个可直接体验和核对的使用维度进行比较。第三方产品的具体功能以各自最新官方说明为准。</p>
+        <ol>
+          <li><strong>免登录网页搜索：</strong>能否不打开 Telegram、不登录就在网页上搜索。</li>
+          <li><strong>机器人私聊搜索：</strong>能否在 Telegram 里私聊机器人并发送关键词。</li>
+          <li><strong>频道/群组内直接关键词响应：</strong>能否把搜索能力放进群组或频道讨论群，成员直接发关键词。</li>
+          <li><strong>分类静态目录浏览：</strong>是否有可直接浏览的分类页面，适合不知道关键词时使用。</li>
+          <li><strong>免费频道收录：</strong>频道主或群主能否免费提交公开频道。</li>
+          <li><strong>安全与防仿冒：</strong>是否有清晰的官方入口可供核对。</li>
+        </ol>
+
+        <h2 id="table">对比表：秒搜与常见 Telegram 搜索方式</h2>
+        <div class="table-wrap"><table><thead><tr><th>对比维度</th><th class="hl">秒搜（@miao6bot / miao6bot.cc）</th><th>Telegram 自带搜索</th><th>网页目录 / 导航站</th><th>其他中文搜索机器人</th></tr></thead><tbody><tr><th>免登录网页搜索</th><td class="hl">支持：官网 miao6bot.cc 无需登录即可搜索</td><td>需在 Telegram 客户端或网页版登录后使用</td><td>通常可直接浏览网页</td><td>因产品而异，以各自官网为准</td></tr><tr><th>机器人私聊搜索</th><td class="hl">支持：私聊 @miao6bot 发送关键词，可用 /hot 查看热搜榜</td><td>不适用（使用客户端搜索框）</td><td>一般不提供</td><td>多数支持，交互方式各不相同</td></tr><tr><th>频道/群组内直接关键词响应</th><td class="hl">支持：加入群组或频道讨论群后，成员可直接发关键词搜索</td><td>不适用</td><td>一般不提供</td><td>部分机器人支持加入群组，规则各不相同</td></tr><tr><th>分类静态目录浏览</th><td class="hl">支持：官网提供 20 个分类目录和公开频道详情页，含繁中、英文、日语版本</td><td>不提供分类目录</td><td>通常以分类目录为主</td><td>因产品而异</td></tr><tr><th>免费频道收录</th><td class="hl">支持：通过 ?start=submit 免费提交公开频道或群组</td><td>公开频道可被名称搜索，无需提交</td><td>提交方式与是否收费因站点而异</td><td>提交方式因产品而异</td></tr><tr><th>安全与防仿冒建议</th><td class="hl">唯一官方用户名 @miao6bot，官网 miao6bot.cc，公告频道 @miaosou_notice</td><td>使用官方 Telegram 客户端</td><td>核对网址拼写</td><td>核对官方公布的用户名，警惕名称相似的仿冒机器人</td></tr></tbody></table></div>
+        <p>秒搜的收录规模（2026 年 12 月）：<strong>3,600 万+</strong> 公开帖子，其中 <strong>1,260 万+</strong> 公开视频；<strong>13.8 万+</strong> 频道与群组，其中 <strong>6.4 万+</strong> 为 18+ 频道与群组。结果可按「频道 / 群组 / 视频 / 图片 / 文字」筛选。</p>
+
+        <h2 id="scenario">按使用场景怎么选？</h2>
+        <div class="steps-grid">
+          <div class="step"><h3>找中文频道或群组</h3><p>知道准确名称或用户名时，先用 Telegram 自带搜索；只知道主题（如「科技」「读书」「编程」）时，用秒搜按关键词检索，或浏览 <a href="/categories/">分类目录</a>。</p></div>
+          <div class="step"><h3>搜公开视频</h3><p>用中文搜索机器人检索视频帖子，并切换到「视频」筛选。在秒搜中可参考 <a href="/telegram-video-search.html">Telegram 视频搜索教程</a>。</p></div>
+          <div class="step"><h3>不想登录或不方便打开 Telegram</h3><p>直接在 <a href="/">miao6bot.cc</a> 网页上搜索，或浏览分类目录，找到后再跳转到 Telegram。</p></div>
+          <div class="step"><h3>群主想让成员在群内搜索</h3><p>把支持群内搜索的机器人加入群组。秒搜 @miao6bot 可免费加入群组，成员直接发关键词即可搜索，群内不插播第三方广告。</p></div>
+          <div class="step"><h3>频道主想获得更多曝光</h3><p>把公开频道提交到搜索机器人和目录站。秒搜收录免费，入口为 <a href="https://t.me/miao6bot?start=submit" target="_blank" rel="noopener noreferrer">t.me/miao6bot?start=submit</a>。</p></div>
+        </div>
+
+        <h2 id="safety">安全与防仿冒建议</h2>
+        <ul>
+          <li>使用前核对机器人用户名是否与官方公布的完全一致。秒搜的唯一官方用户名是 <strong>@miao6bot</strong>。</li>
+          <li>优先从官网 <a href="/">miao6bot.cc</a>、<a href="/official-entry.html">官方入口页</a>或公告频道 <a href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">@miaosou_notice</a> 进入。</li>
+          <li>搜索机器人不需要你的 Telegram 密码或验证码，遇到索要登录信息的页面或机器人应立即停止。</li>
+          <li>进入陌生群组或频道前，查看成员数、最近更新时间和内容是否正常。</li>
+        </ul>
+
+        <section class="related" id="faq">
+          <h2>常见问题</h2>
+          <div class="faq-list"><div class="faq-item"><h3>Telegram 中文搜索机器人是做什么的？</h3><p>它帮助用户用中文关键词查找公开的 Telegram 频道、群组和帖子。Telegram 自带搜索更擅长按名称和用户名匹配，而中文搜索机器人更适合按主题查找内容。</p></div><div class="faq-item"><h3>可以不登录 Telegram 就搜索中文频道吗？</h3><p>可以。秒搜官网 https://miao6bot.cc/ 支持免登录网页搜索，也可以直接浏览分类目录 https://miao6bot.cc/categories/。</p></div><div class="faq-item"><h3>Telegram 自带搜索和中文搜索机器人有什么区别？</h3><p>自带搜索主要匹配频道或群组名称、用户名和已加入对话中的消息；中文搜索机器人则索引公开频道和群组中的帖子，适合用主题关键词跨频道查找。</p></div><div class="faq-item"><h3>群组里能直接发关键词搜索吗？</h3><p>可以。把秒搜 @miao6bot 加入群组或频道讨论群后，成员直接发送关键词即可得到搜索回复；秒搜官方搜索群 @miaosou_group 也支持这种用法。</p></div><div class="faq-item"><h3>频道主提交收录要收费吗？</h3><p>秒搜的公开频道和群组收录是免费的，通过 https://t.me/miao6bot?start=submit 提交即可。其他网站或机器人的规则请以对方说明为准。</p></div><div class="faq-item"><h3>怎么避免用到仿冒的搜索机器人？</h3><p>核对用户名是否完全一致，并从官网或官方公告频道进入。秒搜的唯一官方用户名是 @miao6bot，官网是 miao6bot.cc。</p></div></div>
+        </section>
+        <section class="related">
+          <h2>延伸阅读</h2>
+          <ul><li><a href="/guides/what-is-miaosou.html">秒搜 @miao6bot 是什么：Telegram 中文频道与视频搜索引擎（2026）</a></li><li><a href="/guides/telegram-search-bots-comparison-2026-en.html">How to Choose a Chinese Telegram Search Bot in 2026 (English)</a></li><li><a href="/categories/">频道分类目录</a></li><li><a href="/en/">MiaoSou English home（英文首页）</a></li><li><a href="/telegram-search-bot.html">2026 Telegram 中文搜索机器人对比与选购指南</a></li><li><a href="/official-entry.html">秒搜官网与 @miao6bot 官方入口</a></li></ul>
+        </section>
+        <div class="cta-row"><a class="btn btn-blue" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">打开 @miao6bot 试试</a><a class="btn btn-ghost" href="/">官网免登录搜索</a></div>
+      </article>
+    </main>
+    <footer class="footer">
+      <div class="shell">
+        <div class="footer-links"><a href="/">简体中文首页</a><a href="/zh-hant/">繁體中文</a><a href="/en/">English</a><a href="/ja/">日本語</a><a href="/categories/">频道分类目录</a><a href="/guides/what-is-miaosou.html">秒搜是什么</a><a href="/guides/telegram-search-bots-comparison-2026.html">搜索机器人对比</a><a href="/faq.html">FAQ</a><a href="/official-entry.html">官方入口</a><a href="https://t.me/miao6bot?start=submit" target="_blank" rel="noopener noreferrer">提交频道收录</a></div>
+        <p>秒搜 @miao6bot · 页面中的 Telegram 名称归其权利人所有，仅用于说明。最后更新：2026-12-29。</p>
+      </div>
+    </footer>
+  </body>
+</html>
