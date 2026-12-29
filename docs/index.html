@@ -31,6 +31,11 @@
     <meta name="description" content="秒搜 @miao6bot 是 Telegram 中文搜索机器人。发送关键词即可检索公开频道、群组、视频、图片和文字，结果直达原帖。已收录 3,600 万+ 公开帖子、13.8 万+ 中文公开频道与群组。搜索免费，群组可免费接入，群内不插第三方广告。" />
     <meta name="robots" content="index,follow" />
     <link rel="canonical" href="https://miao6bot.cc/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://miao6bot.cc/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://miao6bot.cc/zh-hant/" />
+    <link rel="alternate" hreflang="en" href="https://miao6bot.cc/en/" />
+    <link rel="alternate" hreflang="ja" href="https://miao6bot.cc/ja/" />
+    <link rel="alternate" hreflang="x-default" href="https://miao6bot.cc/" />
     <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt" />
     <link rel="preconnect" href="https://api.miao6bot.cc" crossorigin />
     <meta name="theme-color" content="#F5F5F7" />
@@ -1015,7 +1020,9 @@
 .ms-rank-row:nth-child(1) .ms-rank-num { color: #b45309; }
 .guide-card p a,
 .guide-card span a { display: inline-block; line-height: 24px; min-height: 24px; padding: 1px 0; }
-#discover, #notice, #directory, #owners, #howto, #compare, #video-tutorial, #guides, #topics, #faq, .footer { content-visibility: auto; contain-intrinsic-size: auto 900px; }</style>
+#discover, #notice, #directory, #owners, #howto, #compare, #video-tutorial, #guides, #topics, #faq, .footer { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+.ms-lang-sw{display:inline-flex;align-items:center;gap:2px;background:#fff;border:1px solid rgba(29,29,31,.12);border-radius:999px;padding:2px 4px;font-size:12px}.ms-lang-sw a,.ms-lang-sw span{padding:3px 7px;border-radius:999px;color:rgba(29,29,31,.72);font-weight:600;text-decoration:none;white-space:nowrap}.ms-lang-sw a:hover{background:rgba(0,113,227,.08);color:#0071e3}.ms-lang-sw .active{background:#0071e3;color:#fff}
+    </style>
     <script defer src="/assets/search-v2.js"></script>
   </head>
   <body>
@@ -1032,12 +1039,14 @@
           <a href="#search">首页搜索</a>
           <a href="#notice">官方入口</a>
           <a href="#directory">热门分类</a>
+          <a href="/categories/">分类目录</a>
           <a href="#owners">群主合作</a>
           <a href="#howto">使用教程</a>
           <a href="#topics">检索专题</a>
           <a href="#faq">常见问题</a>
         </nav>
         <div class="nav-cta">
+          <div class="ms-lang-sw" aria-label="语言切换"><span class="active" aria-current="page">简中</span><a href="/zh-hant/">繁中</a><a href="/en/">EN</a><a href="/ja/">日本語</a></div>
           <a class="btn btn-ghost ms-submit-btn" href="https://t.me/miao6bot?start=submit" target="_blank" rel="noopener noreferrer">➕ 提交频道</a>
           <a class="btn btn-blue" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">打开 @miao6bot</a>
         </div>
@@ -1807,6 +1816,10 @@
             <h2>更多指南</h2>
             <ul>
               <li><a href="/">秒搜首页</a></li>
+              <li><a href="/categories/">频道分类目录</a></li>
+              <li><a href="/zh-hant/">繁體中文版</a></li>
+              <li><a href="/en/">English Version</a></li>
+              <li><a href="/ja/">日本語版</a></li>
               <li><a href="/telegram-search-bot.html">中文搜索机器人对比</a></li>
               <li><a href="/jisou-alternative.html">极搜替代</a></li>
               <li><a href="/telegram-group-search.html">群组与频道搜索</a></li>

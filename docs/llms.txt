@@ -76,3 +76,15 @@
 - [萌新视频教程：纸飞机搜不到中文？](https://youtu.be/4MCXi9enR84): 5 分 33 秒实操视频演示
 - [GitHub 仓库](https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot): 秒搜官网与指南开源文档仓库
 - [sitemap.xml](https://miao6bot.cc/sitemap.xml): 全站规范网址地图
+
+## 多语言门户与静态频道分类目录（2026-12 新增）
+
+- 简体中文首页：https://miao6bot.cc/
+- 繁體中文首頁：https://miao6bot.cc/zh-hant/
+- English Portal：https://miao6bot.cc/en/
+- 日本語ポータル：https://miao6bot.cc/ja/
+- 频道分类总目录（20 大分类，320 个精选非成人公开频道详情页）：https://miao6bot.cc/categories/
+- 繁體分類目錄：https://miao6bot.cc/zh-hant/categories/
+- English Directory：https://miao6bot.cc/en/categories/
+- 日本語カテゴリー一覧：https://miao6bot.cc/ja/categories/
+- 拆分 Sitemap 索引：https://miao6bot.cc/sitemap.xml
