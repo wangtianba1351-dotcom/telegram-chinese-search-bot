@@ -238,7 +238,7 @@
 
 .ms-badge-gp {
   background: rgba(52, 199, 89, 0.12);
-  color: #1f8a3e;
+  color: #166b31;
 }
 
 .ms-badge-cat {
@@ -690,5 +690,6 @@
 .ms-cat-chip small { opacity: 1; }
 .ms-cat-chip.is-adult-cat small { color: #be3457; }
 .ms-rank-row:nth-child(1) .ms-rank-num { color: #b45309; }
-.guide-card p a { display: inline-block; line-height: 24px; padding: 1px 0; }
+.guide-card p a,
+.guide-card span a { display: inline-block; line-height: 24px; min-height: 24px; padding: 1px 0; }
 #discover, #notice, #directory, #owners, #howto, #compare, #video-tutorial, #guides, #topics, #faq, .footer { content-visibility: auto; contain-intrinsic-size: auto 900px; }
