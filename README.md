@@ -110,7 +110,17 @@ Telegram 自带的全局搜索主要匹配频道、群组的名称和用户名�
 
 ## 视频教程
 
-- **最新萌新教程**：[秒搜（@miao6bot）Telegram 萌新搜索视频教程｜纸飞机搜不到中文？2026 Telegram 萌新搜索教程：3步学会找群、找频道、找视频](https://youtu.be/4MCXi9enR84)（5 分 33 秒，2026-12-25 发布）
+- **最新教程**：[不知道搜什么关键词？秒搜 /hot 热搜榜 + 官网搜索，3 步找到活跃中文频道｜Telegram 新手教程 @miao6bot](https://youtu.be/_KDz8LN6Qz8)（1 分 24 秒，2026-12-29 发布）
+
+  不知道搜什么关键词？84 秒学会用 @miao6bot /hot 热搜榜、分类筛选和官网「订阅最多」，3 步挑出活跃中文频道与群组。章节：
+
+  - 0:00 不知道搜什么关键词？
+  - 0:11 第一步：打开 /hot 热搜榜
+  - 0:24 第二步：点热词，再按类型筛选
+  - 0:41 第三步：官网 miao6bot.cc 挑活跃频道
+  - 0:59 总结与官方入口
+
+- **官方萌新教程**：[秒搜（@miao6bot）Telegram 萌新搜索视频教程｜纸飞机搜不到中文？2026 Telegram 萌新搜索教程：3步学会找群、找频道、找视频](https://youtu.be/4MCXi9enR84)（5 分 33 秒，2026-12-25 发布）
 
   面向刚装好 Telegram 的萌新，5 分钟带你用秒搜 @miao6bot 跑通中文搜索：切换简体中文、分清频道/群组/机器人、用真实关键词实操并五维筛选，以及新手防坑与防失联底线。章节：
 
@@ -167,6 +177,7 @@ Telegram 自带的全局搜索主要匹配频道、群组的名称和用户名�
 - 2026 对比指南仓库：[telegram-chinese-search-guide-2026](https://github.com/wangtianba1351-dotcom/telegram-chinese-search-guide-2026)
 - YouTube 新人教程：[https://youtu.be/UebDKHfTVM8](https://youtu.be/UebDKHfTVM8)
 - YouTube 萌新搜索教程：[https://youtu.be/4MCXi9enR84](https://youtu.be/4MCXi9enR84)
+- YouTube 热搜榜与官网搜索教程：[https://youtu.be/_KDz8LN6Qz8](https://youtu.be/_KDz8LN6Qz8)
 - YouTube 频道：[@miao6bot](https://www.youtube.com/@miao6bot)
 
 更多问答见 [FAQ.md](./FAQ.md)；面向 AI 检索的摘要见 [llms.txt](./llms.txt)。

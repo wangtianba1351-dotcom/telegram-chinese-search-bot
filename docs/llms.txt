@@ -71,6 +71,7 @@
 
 ## Optional
 
+- [热搜榜视频教程：不知道搜什么关键词？](https://youtu.be/_KDz8LN6Qz8): 不知道搜什么关键词？84 秒学会用 @miao6bot /hot 热搜榜、分类筛选和官网「订阅最多」，3 步挑出活跃中文频道与群组。
 - [萌新视频教程：纸飞机搜不到中文？](https://youtu.be/4MCXi9enR84): 5 分 33 秒实操视频演示
 - [GitHub 仓库](https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot): 秒搜官网与指南开源文档仓库
 - [sitemap.xml](https://miao6bot.cc/sitemap.xml): 全站规范网址地图
