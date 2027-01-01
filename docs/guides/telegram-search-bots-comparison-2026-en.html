@@ -21,6 +21,15 @@
           if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
           else setTimeout(loadGA, 1);
         }
+        function onInteract() {
+          loadGA();
+          window.removeEventListener('pointerdown', onInteract);
+          window.removeEventListener('keydown', onInteract);
+          window.removeEventListener('scroll', onInteract);
+        }
+        window.addEventListener('pointerdown', onInteract, { passive: true });
+        window.addEventListener('keydown', onInteract);
+        window.addEventListener('scroll', onInteract, { passive: true });
         if (document.readyState === 'complete') schedule();
         else window.addEventListener('load', schedule);
       })();

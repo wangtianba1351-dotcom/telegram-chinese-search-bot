@@ -21,6 +21,15 @@
           if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
           else setTimeout(loadGA, 1);
         }
+        function onInteract() {
+          loadGA();
+          window.removeEventListener('pointerdown', onInteract);
+          window.removeEventListener('keydown', onInteract);
+          window.removeEventListener('scroll', onInteract);
+        }
+        window.addEventListener('pointerdown', onInteract, { passive: true });
+        window.addEventListener('keydown', onInteract);
+        window.addEventListener('scroll', onInteract, { passive: true });
         if (document.readyState === 'complete') schedule();
         else window.addEventListener('load', schedule);
       })();
@@ -28,7 +37,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Telegram 搜视频怎么精准筛选？找不到、加载慢与无法播放的 6 步排查（2026 实操） — 秒搜 @miao6bot</title>
-    <meta name="description" content="在 Telegram 搜视频总是混进大量文字广告、搜不到想看的片段，或者点开后一直转圈、黑屏无画面、提示无法显示？本文总结 3 种精准筛选词写法与 6 步实操排查顺序，配合秒搜 @miao6bot（1,260 万+ 公开视频）快速定位并正常播放。" />
+    <meta name="description" content="在 Telegram 搜视频总是混进大量文字广告、搜不到想看的片段，或者点开后一直转圈、黑屏无画面、提示无法显示？本文总结 3 种精准筛选词写法与 6 步实操排查顺序，配合秒搜 @miao6bot快速定位并正常播放。" />
     <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
     <link rel="canonical" href="https://miao6bot.cc/guides/telegram-video-filter-and-playback-fix.html" />
     <meta name="theme-color" content="#F5F5F7" />
@@ -38,7 +47,7 @@
     <meta property="og:locale" content="zh_CN" />
     <meta property="og:url" content="https://miao6bot.cc/guides/telegram-video-filter-and-playback-fix.html" />
     <meta property="og:title" content="Telegram 搜视频怎么精准筛选？找不到、加载慢与无法播放的 6 步排查（2026 实操） — 秒搜 @miao6bot" />
-    <meta property="og:description" content="3 种精准视频关键词写法 + 6 步排查搜不到、转圈缓冲、黑屏无画面与敏感内容提示，覆盖 1,260 万+ Telegram 公开视频检索实战。" />
+    <meta property="og:description" content="3 种精准视频关键词写法 + 6 步排查搜不到、转圈缓冲、黑屏无画面与敏感内容提示，覆盖 Telegram 公开视频检索实战。" />
     <meta property="og:image" content="https://miao6bot.cc/og.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
@@ -147,13 +156,13 @@
       <article class="reader-card topic-card">
         <p class="crumb"><a href="/">首页</a> / <a href="/telegram-video-search.html">Telegram 视频搜索</a> / 精准筛选与 6 步排查</p>
         <h1>Telegram 搜视频怎么精准筛选？找不到、加载慢与无法播放的 6 步排查（2026 实操）</h1>
-        <p class="meta">发布于 2026 年 12 月 29 日 · 秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 实战指南 · 索引规模 1,260 万+ 公开视频</p>
+        <p class="meta">发布于 2026 年 12 月 29 日 · 秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 实战指南 · 可按「视频」筛选公开结果</p>
 
         <div class="callout">
           <strong>这篇指南解决什么问题：</strong>如果你已经知道 <a href="/telegram-video-search.html">Telegram 怎么搜视频</a>，但在实际操作中遇到<strong>结果太杂、搜不到想看的视频、点开一直转圈、有声音没画面或提示无法显示</strong>，按下面「3 种筛选词写法 + 6 步排查清单」逐项处理即可。
         </div>
 
-        <p>截至 2026 年 12 月 29 日，秒搜 <strong><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a></strong> 全库已覆盖 <strong>3,600 万+ 公开帖子</strong>、<strong>1,260 万+ 公开视频</strong>与 <strong>13.8 万+ 中文公开频道与群组</strong>（含 6.4 万+ 18+ 频道与群组）。视频量级大了以后，能不能在 10 秒内定位到能播的原帖，关键在于<strong>会用筛选词</strong>和<strong>分清是搜索问题还是播放问题</strong>。</p>
+        <p>截至 2026 年 12 月 29 日，秒搜 <strong><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a></strong> 全库已覆盖 <strong>4,220 万+ 公开帖子</strong>、<strong>公开视频</strong>与 <strong>14.0 万+ 中文公开频道与群组</strong>（含 6.6 万+ 18+ 频道与群组）。视频量级大了以后，能不能在 10 秒内定位到能播的原帖，关键在于<strong>会用筛选词</strong>和<strong>分清是搜索问题还是播放问题</strong>。</p>
 
         <h2>一、结果太杂怎么办？3 种视频精准筛选写法</h2>
         <p>在 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> 里发完关键词后，第一步先点结果底部的<strong>「视频」</strong>标签过滤纯文字帖，再配合下面 3 种组合词把范围收窄：</p>
@@ -262,7 +271,7 @@
         <div class="footer-grid">
           <div>
             <h2>秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a></h2>
-            <p class="legal">面向中文用户的 Telegram 群组、频道与公开视频搜索引擎。截至 2026 年 12 月 29 日已收录 3,600 万+ 公开帖子（含 1,260 万+ 视频）与 13.8 万+ 公开频道与群组。</p>
+            <p class="legal">面向中文用户的 Telegram 群组、频道与公开视频搜索引擎。截至 2026 年 12 月 29 日已收录 4,220 万+ 公开帖子（含 公开视频）与 14.0 万+ 公开频道与群组。</p>
           </div>
           <div>
             <h2>官方入口</h2>

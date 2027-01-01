@@ -22,6 +22,15 @@
           if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
           else setTimeout(loadGA, 1);
         }
+        function onInteract() {
+          loadGA();
+          window.removeEventListener('pointerdown', onInteract);
+          window.removeEventListener('keydown', onInteract);
+          window.removeEventListener('scroll', onInteract);
+        }
+        window.addEventListener('pointerdown', onInteract, { passive: true });
+        window.addEventListener('keydown', onInteract);
+        window.addEventListener('scroll', onInteract, { passive: true });
         if (document.readyState === 'complete') schedule();
         else window.addEventListener('load', schedule);
       })();
@@ -42,7 +51,7 @@
 <meta property="og:image" content="https://miao6bot.cc/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/changelog.css?v=be1ebdb87d">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "官网接入 IndexNow 更新通知，首页加载和手机浏览体验继续优化", "description": "官网增加了向搜索引擎通知页面更新的配置，统一了公开数据口径，并对首页加载速度和无障碍体验进行了优化。", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://miao6bot.cc/changelog/indexnow-and-homepage-performance.html", "author": {"@type": "Organization", "name": "秒搜", "url": "https://miao6bot.cc/"}, "publisher": {"@type": "Organization", "name": "秒搜", "url": "https://miao6bot.cc/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "秒搜首页", "item": "https://miao6bot.cc/"}, {"@type": "ListItem", "position": 2, "name": "产品更新日志", "item": "https://miao6bot.cc/changelog/"}, {"@type": "ListItem", "position": 3, "name": "官网接入 IndexNow 更新通知，首页加载和手机浏览体验继续优化", "item": "https://miao6bot.cc/changelog/indexnow-and-homepage-performance.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "image": "https://miao6bot.cc/og.jpg", "headline": "官网接入 IndexNow 更新通知，首页加载和手机浏览体验继续优化", "description": "官网增加了向搜索引擎通知页面更新的配置，统一了公开数据口径，并对首页加载速度和无障碍体验进行了优化。", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://miao6bot.cc/changelog/indexnow-and-homepage-performance.html", "author": {"@type": "Organization", "name": "秒搜", "url": "https://miao6bot.cc/"}, "publisher": {"@type": "Organization", "name": "秒搜", "url": "https://miao6bot.cc/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "秒搜首页", "item": "https://miao6bot.cc/"}, {"@type": "ListItem", "position": 2, "name": "产品更新日志", "item": "https://miao6bot.cc/changelog/"}, {"@type": "ListItem", "position": 3, "name": "官网接入 IndexNow 更新通知，首页加载和手机浏览体验继续优化", "item": "https://miao6bot.cc/changelog/indexnow-and-homepage-performance.html"}]}]}</script>
 </head>
 <body class="changelog-body">
 <header class="nav">
@@ -79,7 +88,7 @@
 <h1>官网接入 IndexNow 更新通知，首页加载和手机浏览体验继续优化</h1>
 <p class="cl-summary">官网增加了向搜索引擎通知页面更新的配置，统一了公开数据口径，并对首页加载速度和无障碍体验进行了优化。</p>
 </header>
-<section class="cl-section" id="changes"><h2><span class="cl-number">1</span>本次做了什么变动</h2><ul><li>发布 IndexNow 验证文件，用于向 Bing 等支持该协议的搜索引擎提交通知。</li><li>完善 robots.txt 抓取规则，更新 llms.txt 与 llms-full.txt，并补充网站组织信息的结构化数据。</li><li>全站接入访问统计，用于了解访客使用哪些页面；为跳转到 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 的链接增加来源标记，区分官网首页和教程页面。</li></ul></section><section class="cl-section" id="data"><h2><span class="cl-number">2</span>更新了什么数据</h2><ul><li>当天先将项目介绍中的数据更新为 3,150 万+ 公开帖子和 13.5 万+ 频道与群组。</li><li>随后统一各处公开数据为 3,200 万+ 公开帖子、1,100 万+ 视频、13.5 万+ 频道与群组，其中 18+ 频道与群组为 6.1 万+。</li></ul><p class="cl-note">以上为该次更新时的历史记录，当前数据可能已发生变化。</p></section><section class="cl-section" id="optimizations"><h2><span class="cl-number">3</span>优化了什么</h2><ul><li>提高部分文字的对比度，修正页面的 ARIA 标记和冗余图片说明，改善链接点击区域。</li><li>将访问统计脚本延后到页面加载后获取，减少对首次打开页面的影响。</li><li>首页屏幕外的区域延迟渲染，减少手机浏览器的主线程工作。</li></ul></section><section class="cl-section" id="impact"><h2><span class="cl-number">4</span>对用户有什么变化</h2><ul><li>用户从不同官网页面看到的索引规模保持一致。</li><li>搜索引擎可以更快收到官网页面更新的通知；搜索引擎是否收录仍由其自身决定。</li><li>使用手机浏览时，阅读文字和点击入口更加方便。</li></ul></section>
+<section class="cl-section" id="changes"><h2><span class="cl-number">1</span>本次做了什么变动</h2><ul><li>发布 IndexNow 验证文件，用于向 Bing 等支持该协议的搜索引擎提交通知。</li><li>完善 robots.txt 抓取规则，更新 llms.txt 与 llms-full.txt，并补充网站组织信息的结构化数据。</li><li>全站接入访问统计，用于了解访客使用哪些页面；为跳转到 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 的链接增加来源标记，区分官网首页和教程页面。</li></ul></section><section class="cl-section" id="data"><h2><span class="cl-number">2</span>更新了什么数据</h2><ul><li>当天先将项目介绍中的数据更新为 3,150 万+ 公开帖子和 14.0 万+ 频道与群组。</li><li>随后统一各处公开数据为 4,220 万+ 公开帖子、14.0 万+ 频道与群组，其中 18+ 频道与群组为 6.6 万+。</li></ul><p class="cl-note">以上为该次更新时的历史记录，当前数据可能已发生变化。</p></section><section class="cl-section" id="optimizations"><h2><span class="cl-number">3</span>优化了什么</h2><ul><li>提高部分文字的对比度，修正页面的 ARIA 标记和冗余图片说明，改善链接点击区域。</li><li>将访问统计脚本延后到页面加载后获取，减少对首次打开页面的影响。</li><li>首页屏幕外的区域延迟渲染，减少手机浏览器的主线程工作。</li></ul></section><section class="cl-section" id="impact"><h2><span class="cl-number">4</span>对用户有什么变化</h2><ul><li>用户从不同官网页面看到的索引规模保持一致。</li><li>搜索引擎可以更快收到官网页面更新的通知；搜索引擎是否收录仍由其自身决定。</li><li>使用手机浏览时，阅读文字和点击入口更加方便。</li></ul></section>
 <aside class="cl-related"><h2>相关页面</h2><ul><li><a href="/">秒搜首页</a></li><li><a href="/faq.html">常见问题</a></li></ul></aside>
 <section class="cl-cta" aria-label="开始搜索">
 <div><h2>打开秒搜，开始查找 Telegram 公开内容</h2><p>发送中文关键词，查找频道、群组、视频、图片和文字。</p></div>

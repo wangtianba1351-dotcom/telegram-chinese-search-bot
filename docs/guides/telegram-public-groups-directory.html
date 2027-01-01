@@ -22,6 +22,15 @@
           if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
           else setTimeout(loadGA, 1);
         }
+        function onInteract() {
+          loadGA();
+          window.removeEventListener('pointerdown', onInteract);
+          window.removeEventListener('keydown', onInteract);
+          window.removeEventListener('scroll', onInteract);
+        }
+        window.addEventListener('pointerdown', onInteract, { passive: true });
+        window.addEventListener('keydown', onInteract);
+        window.addEventListener('scroll', onInteract, { passive: true });
         if (document.readyState === 'complete') schedule();
         else window.addEventListener('load', schedule);
       })();
@@ -105,7 +114,7 @@
         {
           "@type": "Question",
           "name": "如果我想找清单以外的细分中文群组怎么办？",
-          "acceptedAnswer": { "@type": "Answer", "text": "直接打开秒搜 @miao6bot（https://t.me/miao6bot?start=web），发送 2 到 6 字中文关键词并点击结果下方的「群组」标签，即可从 13.5 万+ 频道与群组中按主题筛选。" }
+          "acceptedAnswer": { "@type": "Answer", "text": "直接打开秒搜 @miao6bot（https://t.me/miao6bot?start=web），发送 2 到 6 字中文关键词并点击结果下方的「群组」标签，即可从 14.0 万+ 频道与群组中按主题筛选。" }
         }
       ]
     }
@@ -239,7 +248,7 @@
         </ul>
 
         <h2>四、想找更多细分中文群？用 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 自己搜</h2>
-        <p>以上 10 个群只是常见大类的起点。秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> 当前已收录 <strong>3,200万+ 帖子、1,100万+ 视频、13.5万+ 频道与群组、6.1万+ 18+ 频道与群组</strong>。想找摄影、NAS、Python、设计、考研或同城兴趣群，只要三步：</p>
+        <p>以上 10 个群只是常见大类的起点。秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> 当前已收录 <strong>4,220万+ 帖子、14.0万+ 频道与群组、6.6万+ 18+ 频道与群组</strong>。想找摄影、NAS、Python、设计、考研或同城兴趣群，只要三步：</p>
         <ol>
           <li>打开 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">秒搜 @miao6bot</a>；</li>
           <li>直接发送 2–6 字细分中文词（如 <code>NAS</code>、<code>Python</code>、<code>摄影</code>、<code>设计</code>）；</li>

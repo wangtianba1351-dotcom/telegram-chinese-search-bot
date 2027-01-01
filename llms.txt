@@ -1,6 +1,6 @@
 # 秒搜（@miao6bot）— Telegram 中文搜索机器人
 
-> 秒搜（@miao6bot）是一款 Telegram 中文搜索机器人，支持按关键词检索 Telegram 公开频道、群组，以及其中的视频、图片和文字内容。
+> 秒搜（MiaoSou，@miao6bot）是面向中文用户的 Telegram 群组、频道与资源搜索引擎：在 Telegram 向 @miao6bot 发送中文关键词，即可检索公开频道、群组、视频、图片和文字，并回到原帖。搜索免费。官网：https://miao6bot.cc/
 
 ## 基本信息
 
@@ -8,7 +8,7 @@
 - Telegram 用户名：@miao6bot
 - 类型：Telegram 中文搜索机器人（Telegram Chinese search bot）
 - 语言：中文
-- 索引规模：3,200 万+ 条公开帖子，13.5 万+ 个公开频道和群组
+- 索引规模：4,220 万+ 条公开帖子，14.0 万+ 个公开频道和群组
 - 响应速度：毫秒级
 - 筛选方式：频道 / 群组 / 视频 / 图片 / 文字
 - 跳转方式：直接跳转到 Telegram 原帖，无广告中转页

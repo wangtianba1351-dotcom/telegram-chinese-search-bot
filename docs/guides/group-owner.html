@@ -1,13 +1,37 @@
 <!doctype html>
 <html lang="zh-Hans">
   <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-4GR9GLRYGH');
+      (function () {
+        var loaded = false;
+        function loadGA() {
+          if (loaded) return;
+          loaded = true;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
+          document.head.appendChild(s);
+        }
+        function schedule() {
+          if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2500 });
+          else setTimeout(loadGA, 1);
+        }
+        function onInteract() {
+          loadGA();
+          window.removeEventListener('pointerdown', onInteract);
+          window.removeEventListener('keydown', onInteract);
+          window.removeEventListener('scroll', onInteract);
+        }
+        window.addEventListener('pointerdown', onInteract, { passive: true });
+        window.addEventListener('keydown', onInteract);
+        window.addEventListener('scroll', onInteract, { passive: true });
+        if (document.readyState === 'complete') schedule();
+        else window.addEventListener('load', schedule);
+      })();
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -38,6 +62,8 @@
           "url": "https://miao6bot.cc/guides/group-owner.html",
           "mainEntityOfPage": "https://miao6bot.cc/guides/group-owner.html",
           "inLanguage": "zh-Hans",
+          "datePublished": "2026-12-26",
+          "dateModified": "2027-01-01",
           "image": "https://miao6bot.cc/og.jpg",
           "author": {
             "@type": "Organization",

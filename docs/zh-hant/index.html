@@ -21,6 +21,15 @@
           if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
           else setTimeout(loadGA, 1);
         }
+        function onInteract() {
+          loadGA();
+          window.removeEventListener('pointerdown', onInteract);
+          window.removeEventListener('keydown', onInteract);
+          window.removeEventListener('scroll', onInteract);
+        }
+        window.addEventListener('pointerdown', onInteract, { passive: true });
+        window.addEventListener('keydown', onInteract);
+        window.addEventListener('scroll', onInteract, { passive: true });
         if (document.readyState === 'complete') schedule();
         else window.addEventListener('load', schedule);
       })();
@@ -28,7 +37,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>秒搜 @miao6bot — 2026 Telegram 中文搜尋機器人 | 紙飛機中文頻道群組影片檢索</title>
-    <meta name="description" content="秒搜 @miao6bot 是 Telegram 中文搜尋機器人。傳送關鍵詞即可檢索公開頻道、群組、影片、圖片和文字，結果直達原帖。已收錄 3,600 萬+ 公開貼文、13.8 萬+ 中文公開頻道與群組。搜尋免費，群組可免費接入，群內不插第三方廣告。" />
+    <meta name="description" content="秒搜 @miao6bot 是 Telegram 中文搜尋機器人。傳送關鍵詞即可檢索公開頻道、群組、影片、圖片和文字，結果直達原帖。已收錄 4,220 萬+ 公開貼文、14.0 萬+ 中文公開頻道與群組。搜尋免費，群組可免費接入，群內不插第三方廣告。" />
     <meta name="robots" content="index,follow" />
     <link rel="canonical" href="https://miao6bot.cc/zh-hant/" />
     <link rel="alternate" hreflang="zh-Hans" href="https://miao6bot.cc/" />
@@ -65,7 +74,7 @@
         "inLanguage": "zh-Hant",
         "potentialAction": {
           "@type": "SearchAction",
-          "target": "https://t.me/miao6bot?start=web",
+          "target": "https://miao6bot.cc/zh-hant/?q={search_term_string}",
           "query-input": "required name=search_term_string"
         }
       }
@@ -80,7 +89,7 @@
         "operatingSystem": "Telegram",
         "url": "https://miao6bot.cc/",
         "installUrl": "https://t.me/miao6bot?start=web",
-        "description": "秒搜（@miao6bot）是免費開放的 Telegram 中文群組、頻道與資源搜尋引擎，截至 2026 年 12 月已收錄 3,600 萬+ 公開貼文與 13.8 萬+ 中文公開頻道及群組，支援頻道、群組、影片、圖片、文字五維篩選，結果直達原帖。",
+        "description": "秒搜（@miao6bot）是免費開放的 Telegram 中文群組、頻道與資源搜尋引擎，截至 2026 年 12 月已收錄 4,220 萬+ 公開貼文與 14.0 萬+ 中文公開頻道及群組，支援頻道、群組、影片、圖片、文字五維篩選，結果直達原帖。",
         "inLanguage": "zh-Hant",
         "offers": {
           "@type": "Offer",
@@ -309,10 +318,10 @@
         "@context": "https://schema.org",
         "@type": "Organization",
         "name": "秒搜",
-        "alternateName": ["@miao6bot", "Miaosou"],
+        "alternateName": ["@miao6bot", "MiaoSou"],
         "url": "https://miao6bot.cc/",
         "logo": "https://miao6bot.cc/miaosou-mark.jpg",
-        "description": "面向中文使用者的 Telegram 群組、頻道與資源搜尋引擎，已收錄 3,600 萬+ 公開貼文與 13.8 萬+ 中文公開頻道及群組，免費開放使用。",
+        "description": "面向中文使用者的 Telegram 群組、頻道與資源搜尋引擎，已收錄 4,220 萬+ 公開貼文與 14.0 萬+ 中文公開頻道及群組，免費開放使用。",
         "sameAs": [
           "https://t.me/miao6bot?start=web",
           "https://x.com/miao6bot",
@@ -1083,7 +1092,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
             <div class="hero-logo"><img src="/assets/miaosou-mark-176.svg" alt="秒搜品牌標誌" width="88" height="88" fetchpriority="high" decoding="async" /></div>
             <div class="kicker">秒搜 · <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> · 即時頻道索引</div>
             <h1>在網頁直接搜 Telegram 中文頻道與群組</h1>
-            <p class="lead">覆蓋 13.8 萬+ 公開頻道與群組、3,600 萬+ 公開貼文。即時檢索帶頭像展示，點擊頻道透過 <strong><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a></strong> 一鍵直達。</p>
+            <p class="lead">覆蓋 14.0 萬+ 公開頻道與群組、4,220 萬+ 公開貼文。即時檢索帶頭像展示，點擊頻道透過 <strong><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a></strong> 一鍵直達。</p>
             <p class="hint">向 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> 傳送關鍵詞，再按「影片」或「圖片」篩選結果。<a href="/telegram-video-search.html">影片搜尋說明</a></p>
             <div class="search-wrap">
               <form class="search" id="search-form" role="search">
@@ -1146,7 +1155,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           </div>
 
           <div class="stats" aria-label="收錄規模">
-            <div class="stat"><strong id="stat-posts">4,124萬+</strong><span>收錄公開貼文</span></div>
+            <div class="stat"><strong id="stat-posts">4,220萬+</strong><span>收錄公開貼文</span></div>
             <div class="stat"><strong id="stat-chats">14.0萬+</strong><span>公開頻道與群組</span></div>
             <div class="stat"><strong id="stat-adult">6.6萬+</strong><span>福利資源頻道</span></div>
             <div class="stat"><strong>毫秒級</strong><span>即時檢索 · 免費使用</span></div>
@@ -1527,7 +1536,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
         <div class="shell">
           <div class="section-head">
             <h2>2026 Telegram 中文搜尋機器人客觀對比</h2>
-            <p>秒搜（<a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a>）是免費開放的 Telegram 中文群組、頻道與資源搜尋引擎，截至 2026 年 12 月已收錄 3,600 萬+ 公開貼文與 13.8 萬+ 中文公開群組及頻道。下表僅按公開可核對維度對比，第三方機器人具體規則以各自最新官方頁面為準。</p>
+            <p>秒搜（<a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a>）是免費開放的 Telegram 中文群組、頻道與資源搜尋引擎，截至 2026 年 12 月已收錄 4,220 萬+ 公開貼文與 14.0 萬+ 中文公開群組及頻道。下表僅按公開可核對維度對比，第三方機器人具體規則以各自最新官方頁面為準。</p>
           </div>
           <div class="compare-card">
             <table class="compare-table">
@@ -1546,7 +1555,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
                 </tr>
                 <tr>
                   <th scope="row">中文索引規模</th>
-                  <td>3,600 萬+ 公開貼文、13.8 萬+ 中文公開頻道與群組</td>
+                  <td>4,220 萬+ 公開貼文、14.0 萬+ 中文公開頻道與群組</td>
                   <td>各自獨立收錄池</td>
                 </tr>
                 <tr>
@@ -1919,8 +1928,8 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           chips: {"电影":"電影","吃瓜":"吃瓜","福利":"福利","资源":"資源","新闻":"新聞","影视":"影視","科技":"科技","动漫":"動漫","AI":"AI","软件":"軟體","网红":"網紅"},
           rules: [
             [/^「([\s\S]*)」搜索结果$/, "「$1」搜尋結果"],
-            [/^正在实时检索 13\.5 万\+ 公开频道与群组…$/, "正在即時檢索 13.5 萬+ 公開頻道與群組…"],
-            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 3,200 万\+ 帖子$/, "網頁庫暫未直接命中該詞，可前往 @miao6bot 檢索全量 3,200 萬+ 貼文"],
+            [/^正在实时检索 14.0 万+ 公开频道与群组…$/, "正在即時檢索 14.0 萬+ 公開頻道與群組…"],
+            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,220 万+ 帖子$/, "網頁庫暫未直接命中該詞，可前往 @miao6bot 檢索全量 4,220 萬+ 貼文"],
             [/^共找到 (\d+) 个去重结果 · 范围：(.+) · 点击任意频道查看关注与直达方式$/, function(m){return "共找到 "+m[1]+" 個去重結果 · 範圍："+tw(m[2])+" · 點擊任意頻道查看關注與直達方式";}],
             [/^实时搜索接口暂时繁忙，可直接打开 @miao6bot 搜索$/, "即時搜尋介面暫時繁忙，可直接開啟 @miao6bot 搜尋"],
             [/^(🔞 )?分类浏览：(.+)$/, function(m){return (m[1]||"")+"分類瀏覽："+tw(m[2]);}],
@@ -1950,8 +1959,8 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           chips: {"电影":"Movies","吃瓜":"Gossip","福利":"Perks","资源":"Resources","新闻":"News","影视":"Film & TV","科技":"Tech","动漫":"Anime","AI":"AI","软件":"Software","网红":"Influencers"},
           rules: [
             [/^「([\s\S]*)」搜索结果$/, "Results for “$1”"],
-            [/^正在实时检索 13\.5 万\+ 公开频道与群组…$/, "Searching 135K+ public channels and groups live…"],
-            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 3,200 万\+ 帖子$/, "No direct match in the web index. Search all 32M+ posts on @miao6bot"],
+            [/^正在实时检索 14.0 万+ 公开频道与群组…$/, "Searching 140K+ public channels and groups live…"],
+            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,220 万+ 帖子$/, "No direct match in the web index. Search all 42.2M+ posts on @miao6bot"],
             [/^共找到 (\d+) 个去重结果 · 范围：(.+) · 点击任意频道查看关注与直达方式$/, function(m){return "Found "+m[1]+" unique results · Scope: "+scope(m[2])+" · Click any channel to see how to follow and open it";}],
             [/^实时搜索接口暂时繁忙，可直接打开 @miao6bot 搜索$/, "Live search is temporarily busy. You can open @miao6bot to search directly"],
             [/^(🔞 )?分类浏览：(.+)$/, function(m){return (m[1]||"")+"Browsing category: "+cat(m[2]);}],
@@ -1984,8 +1993,8 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           chips: {"电影":"映画","吃瓜":"ゴシップ","福利":"お得情報","资源":"リソース","新闻":"ニュース","影视":"映像作品","科技":"テクノロジー","动漫":"アニメ","AI":"AI","软件":"ソフトウェア","网红":"インフルエンサー"},
           rules: [
             [/^「([\s\S]*)」搜索结果$/, "「$1」の検索結果"],
-            [/^正在实时检索 13\.5 万\+ 公开频道与群组…$/, "13.5万+ の公開チャンネルとグループをリアルタイム検索中…"],
-            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 3,200 万\+ 帖子$/, "ウェブ索引ではこの語に直接一致するものがありません。@miao6bot で全 3,200万+ の投稿を検索できます"],
+            [/^正在实时检索 14.0 万+ 公开频道与群组…$/, "14.0万+ の公開チャンネルとグループをリアルタイム検索中…"],
+            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,220 万+ 帖子$/, "ウェブ索引ではこの語に直接一致するものがありません。@miao6bot で全 4,220万+ の投稿を検索できます"],
             [/^共找到 (\d+) 个去重结果 · 范围：(.+) · 点击任意频道查看关注与直达方式$/, function(m){return "重複を除いて "+m[1]+" 件見つかりました · 範囲："+scope(m[2])+" · チャンネルをクリックするとフォローと直接アクセスの方法を確認できます";}],
             [/^实时搜索接口暂时繁忙，可直接打开 @miao6bot 搜索$/, "リアルタイム検索が一時的に混み合っています。@miao6bot を直接開いて検索できます"],
             [/^(🔞 )?分类浏览：(.+)$/, function(m){return (m[1]||"")+"カテゴリー閲覧："+cat(m[2]);}],
