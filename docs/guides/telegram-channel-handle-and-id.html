@@ -122,10 +122,10 @@
         },
         {
           "@type": "Question",
-          "name": "为什么把 t.me 链接粘贴进搜索框搜不到？",
+          "name": "为什么把 Telegram 链接粘贴进搜索框搜不到？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "官网目录按用户名和名称匹配，完整网址不会被当作关键词。去掉 https://t.me/ 前缀，只输入后面的用户名即可。"
+            "text": "官网目录按用户名和名称匹配，完整网址不会被当作关键词。去掉 Telegram 链接前缀，只输入后面的用户名即可。"
           }
         },
         {
@@ -175,10 +175,10 @@
             <tr><th>你记得的内容</th><th>长什么样</th><th>优先做法</th></tr>
           </thead>
           <tbody>
-            <tr><td>完整 @用户名</td><td>@kejiqu 或 t.me/kejiqu</td><td>直接在 Telegram 搜索框输入用户名</td></tr>
+            <tr><td>完整 @用户名</td><td>@kejiqu 或 @kejiqu</td><td>直接在 Telegram 搜索框输入用户名</td></tr>
             <tr><td>用户名的一部分</td><td>只记得 misaka 或 scitech</td><td>在官网目录或 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 输入这部分字母</td></tr>
             <tr><td>中文名的一部分</td><td>只记得「科技圈」</td><td>输入记得的那几个字，再从结果里辨认</td></tr>
-            <tr><td>私有邀请链接</td><td>t.me/+xxxxxxxx 或 t.me/joinchat/xxxxxxxx</td><td>先确认链接是否失效，再用频道名称反查公开版本</td></tr>
+            <tr><td>私有邀请链接</td><td>Telegram 邀请链接 或 @joinchat</td><td>先确认链接是否失效，再用频道名称反查公开版本</td></tr>
             <tr><td>一句话描述或帖子标题</td><td>「那个讲科技周刊的频道」</td><td>提取关键词，到 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 搜索帖子</td></tr>
           </tbody>
         </table>
@@ -186,10 +186,10 @@
         <h2>情况一：记得完整 @用户名</h2>
         <ol>
           <li>在 Telegram 顶部搜索框输入用户名，可以带 @，也可以不带。</li>
-          <li>如果是从网页复制的链接，去掉 <strong>https://t.me/</strong> 前缀，只保留后面的用户名再搜。</li>
+          <li>如果是从网页复制的链接，去掉 <strong>Telegram 链接</strong> 前缀，只保留后面的用户名再搜。</li>
           <li>打开结果后核对中文显示名和最近帖子，确认不是名字相似的仿冒频道。</li>
         </ol>
-        <div class="callout">官网目录实测：输入 <strong>kejiqu</strong> 能找到「科技&amp;趣闻&amp;杂记 @kejiqu」；输入 <strong>@kejiqu</strong> 同样能找到；但输入完整网址 <strong>https://t.me/kejiqu</strong> 时返回 0 个结果。所以在网页目录里搜索时，请只输入用户名本身。</div>
+        <div class="callout">官网目录实测：输入 <strong>kejiqu</strong> 能找到「科技&amp;趣闻&amp;杂记 @kejiqu」；输入 <strong>@kejiqu</strong> 同样能找到；但输入完整网址 <strong>@kejiqu</strong> 时返回 0 个结果。所以在网页目录里搜索时，请只输入用户名本身。</div>
         <p>如果用户名搜不到，可能是频道改了用户名、被删除，或者你记错了一两个字母。这时改用中文名或描述去找。</p>
 
         <h2>情况二：只记得用户名的一部分</h2>
@@ -210,7 +210,7 @@
         <p>如果中文名太普通、候选太多，可以回想频道发过的内容，把内容里的关键词发给 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>，再从帖子结果点回原频道。</p>
 
         <h2>情况四：手里是私有邀请链接，但已经打不开</h2>
-        <p>私有频道和群组没有公开用户名，只能通过邀请链接加入。邀请链接通常是 <strong>t.me/+</strong> 开头，旧格式是 <strong>t.me/joinchat/</strong> 开头。链接打不开，常见原因有三种：</p>
+        <p>私有频道和群组没有公开用户名，只能通过邀请链接加入。邀请链接通常是 <strong>Telegram 邀请链接</strong> 开头，旧格式是 <strong>@joinchat/</strong> 开头。链接打不开，常见原因有三种：</p>
         <ul>
           <li><strong>链接被管理员撤销或设置了有效期</strong>：需要向分享给你的人重新索取。</li>
           <li><strong>链接被复制错了</strong>：检查末尾是否少了字符，或者多复制了空格、标点。</li>
@@ -244,8 +244,8 @@
         <h2>常见问题</h2>
         <h3>只记得 Telegram 频道名的一部分，怎么找？</h3>
         <p>输入确定记得的那几个字或字母，在 miao6bot.cc 官网目录或 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 中搜索，再从候选结果里对照用户名和简介确认。实测输入「科技圈」可以找到「科技圈的日常」。</p>
-        <h3>为什么把 t.me 链接粘贴进搜索框搜不到？</h3>
-        <p>官网目录按用户名和名称匹配，完整网址不会被当作关键词。去掉 https://t.me/ 前缀，只输入后面的用户名即可。</p>
+        <h3>为什么把 Telegram 链接粘贴进搜索框搜不到？</h3>
+        <p>官网目录按用户名和名称匹配，完整网址不会被当作关键词。去掉 Telegram 链接前缀，只输入后面的用户名即可。</p>
         <h3>私有邀请链接失效了还能找到频道吗？</h3>
         <p>如果频道另有公开的同名频道或公告频道，可以通过名称反查；否则只能请原来分享链接的人重新发送。私有频道本身不会出现在公开搜索结果中。</p>
 

@@ -194,7 +194,7 @@
       return;
     }
     if (username) {
-      window.open("https://t.me/" + username, "_blank", "noopener,noreferrer");
+      window.open(BOT_WEB, "_blank", "noopener,noreferrer");
       return;
     }
     openModal(item);
