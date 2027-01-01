@@ -8,7 +8,7 @@
 
   const state = {
     q: "",
-    type: "all",       // all | channel | group
+    type: "all",       // all | channel | group | post
     sort: "rel",       // rel | members
     adult: "1",        // 1 (全部含福利资源，默认) | only (福利资源) | 0 (常规频道)
     category: "",
@@ -18,8 +18,46 @@
     loading: false,
     items: [],
     total: 0,
+    chatsTotal: null,
+    postsTotal: null,
     seed: 1,
   };
+
+  const PAGE_LANG = String(document.documentElement.lang || "zh-Hans").toLowerCase();
+  const I18N = PAGE_LANG.startsWith("en")
+    ? { video: "Video", photo: "Photo", message: "Message", views: " views", postFallback: "Open @miao6bot to view this post", stats: (chats, posts) => "Found " + chats + " channels/groups + " + posts + " posts" }
+    : PAGE_LANG.startsWith("ja")
+      ? { video: "動画", photo: "画像", message: "メッセージ", views: " 回視聴", postFallback: "@miao6bot でこの投稿を開く", stats: (chats, posts) => "チャンネル/グループ " + chats + " 件 + 投稿 " + posts + " 件" }
+      : PAGE_LANG.includes("hant")
+        ? { video: "影片", photo: "圖片", message: "訊息", views: " 次瀏覽", postFallback: "點擊後透過 @miao6bot 查看這則訊息", stats: (chats, posts) => "共找到 " + chats + " 個頻道/群組 + " + posts + " 條訊息" }
+        : { video: "视频", photo: "图片", message: "消息", views: " 次浏览", postFallback: "点击后通过 @miao6bot 查看这条消息", stats: (chats, posts) => "共找到 " + chats + " 个频道/群组 + " + posts + " 条消息" };
+
+  function isPost(item) {
+    return Boolean(item && item.kind === "post");
+  }
+
+  function mediaBadgeLabel(item) {
+    const media = String((item && item.media_type) || "").toLowerCase();
+    if (media === "video" || media === "animation" || media === "video_note") return I18N.video;
+    if (media === "photo" || media === "image") return I18N.photo;
+    return I18N.message;
+  }
+
+  function postMetaText(item) {
+    const source = String((item && (item.chat_title || item.username)) || "").trim();
+    const views = item && item.views;
+    const hasViews = views !== null && views !== undefined && views !== "" && Number(views) >= 0;
+    if (source && hasViews) return source + " · " + fmtNum(views) + I18N.views;
+    if (source) return source;
+    if (hasViews) return fmtNum(views) + I18N.views;
+    return "";
+  }
+
+  function postBotUrl(item) {
+    const url = String((item && item.bot_url) || "").trim();
+    if (/^https:\/\/t\.me\/miao6bot\?start=p_[A-Za-z0-9_-]+$/.test(url)) return url;
+    return BOT_WEB;
+  }
 
   // DOM refs
   const $ = (sel) => document.querySelector(sel);
@@ -131,18 +169,23 @@
   }
 
   function renderChannelCard(item) {
+    const post = isPost(item);
     const isGroup = item.kind === "group";
-    const kindBadge = isGroup
-      ? '<span class="ms-badge ms-badge-gp">群组</span>'
-      : '<span class="ms-badge ms-badge-ch">频道</span>';
+    const kindBadge = post
+      ? '<span class="ms-badge ms-badge-post">' + escHtml(mediaBadgeLabel(item)) + "</span>"
+      : isGroup
+        ? '<span class="ms-badge ms-badge-gp">群组</span>'
+        : '<span class="ms-badge ms-badge-ch">频道</span>';
     const adultBadge = item.adult
       ? '<span class="ms-badge ms-badge-adult">福利资源</span>'
       : "";
     const catBadge = item.category && item.category !== "成人"
       ? '<span class="ms-badge ms-badge-cat">' + escHtml(item.category === "成人" ? "福利资源" : item.category) + "</span>"
       : "";
-    const membersTxt = fmtNum(item.members) + (isGroup ? " 成员" : " 订阅");
-    const desc = item.description ? escHtml(item.description) : "点击查看如何通过 @miao6bot 直达该" + (isGroup ? "群组" : "频道");
+    const membersTxt = post
+      ? escHtml(postMetaText(item))
+      : fmtNum(item.members) + (isGroup ? " 成员" : " 订阅");
+    const desc = item.description ? escHtml(item.description) : (post ? I18N.postFallback : "点击查看如何通过 @miao6bot 直达该" + (isGroup ? "群组" : "频道"));
 
     const btn = document.createElement("button");
     btn.type = "button";
@@ -184,6 +227,10 @@
   }
 
   function openChannel(item) {
+    if (isPost(item)) {
+      window.open(postBotUrl(item), "_blank", "noopener,noreferrer");
+      return;
+    }
     const username = String((item && item.username) || "").trim();
     if (item && item.detail) {
       window.location.href = item.detail;
@@ -203,13 +250,18 @@
   function openModal(item) {
     activeModalItem = item;
     if (!modalBackdrop) return;
+    const post = isPost(item);
     const isGroup = item.kind === "group";
-    const kindBadge = isGroup
-      ? '<span class="ms-badge ms-badge-gp">群组</span>'
-      : '<span class="ms-badge ms-badge-ch">频道</span>';
+    const kindBadge = post
+      ? '<span class="ms-badge ms-badge-post">' + escHtml(mediaBadgeLabel(item)) + "</span>"
+      : isGroup
+        ? '<span class="ms-badge ms-badge-gp">群组</span>'
+        : '<span class="ms-badge ms-badge-ch">频道</span>';
     const adultBadge = item.adult ? '<span class="ms-badge ms-badge-adult">福利资源</span>' : "";
     const catBadge = item.category ? '<span class="ms-badge ms-badge-cat">' + escHtml(item.category === "成人" ? "福利资源" : item.category) + "</span>" : "";
-    const memBadge = '<span class="ms-badge ms-badge-cat">' + fmtNum(item.members) + (isGroup ? " 成员" : " 订阅") + "</span>";
+    const memBadge = post
+      ? '<span class="ms-badge ms-badge-cat">' + escHtml(postMetaText(item)) + "</span>"
+      : '<span class="ms-badge ms-badge-cat">' + fmtNum(item.members) + (isGroup ? " 成员" : " 订阅") + "</span>";
 
     modalAvatar.innerHTML = renderAvatarHtml(item, "ms-modal-avatar");
     modalTitle.textContent = item.title || item.username;
@@ -224,7 +276,7 @@
 
     modalStepTitle1.textContent = item.title || item.username;
     modalStepTitle2.textContent = item.title || item.username;
-    modalPrimaryCta.href = BOT_WEB;
+    modalPrimaryCta.href = post ? postBotUrl(item) : BOT_WEB;
     modalSearchSimilar.href = BOT_WEB;
 
     modalBackdrop.hidden = false;
@@ -447,6 +499,8 @@
       });
       const data = await apiGet("/api/search?" + qs.toString());
       state.total = data.total || 0;
+      state.chatsTotal = data.chats_total;
+      state.postsTotal = data.posts_total;
       state.hasMore = Boolean(data.has_more);
       const items = Array.isArray(data.items) ? data.items : [];
       state.items = append ? state.items.concat(items) : items;
@@ -463,7 +517,11 @@
         resultsMoreWrap.hidden = true;
       } else {
         const modeLabel = state.adult === "only" ? "福利资源" : state.adult === "0" ? "常规频道" : "全部（含福利资源）";
-        resultsMeta.textContent = "共找到 " + state.total + " 个去重结果 · 范围：" + modeLabel + " · 点击任意频道查看关注与直达方式";
+        const hasSplit = state.chatsTotal !== null && state.chatsTotal !== undefined && state.postsTotal !== null && state.postsTotal !== undefined;
+        const foundText = hasSplit
+          ? I18N.stats(state.chatsTotal, state.postsTotal)
+          : "共找到 " + state.total + " 个去重结果";
+        resultsMeta.textContent = foundText + " · 范围：" + modeLabel + " · 点击任意结果通过 @miao6bot 打开";
         items.forEach((item) => resultsGrid.appendChild(renderChannelCard(item)));
         resultsMoreWrap.hidden = !state.hasMore;
       }
