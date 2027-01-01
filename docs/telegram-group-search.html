@@ -18,10 +18,6 @@
           s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
           document.head.appendChild(s);
         }
-        function schedule() {
-          if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
-          else setTimeout(loadGA, 1);
-        }
         function onInteract() {
           loadGA();
           window.removeEventListener('pointerdown', onInteract);
@@ -31,8 +27,6 @@
         window.addEventListener('pointerdown', onInteract, { passive: true });
         window.addEventListener('keydown', onInteract);
         window.addEventListener('scroll', onInteract, { passive: true });
-        if (document.readyState === 'complete') schedule();
-        else window.addEventListener('load', schedule);
       })();
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -168,7 +162,7 @@
             <tr><td><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">秒搜 @miao6bot</a></td><td>只知道中文主题词，需要全库检索并按「群组」精准过滤</td><td>仅检索公开群组与频道，不涉及私有邀请群</td></tr>
           </tbody>
         </table>
-        <p>截至 2026 年 12 月，秒搜索引库已覆盖 <strong>4,220万+ 帖子、14.0万+ 频道与群组、6.6万+ 18+ 频道与群组</strong>，支持在 Telegram 内直接按「群组 / 频道 / 视频 / 图片 / 文字」五维切换。</p>
+        <p>截至 2026 年 12 月，秒搜索引库已覆盖 <strong>4,225万+ 帖子、14.0万+ 频道与群组、6.6万+ 福利资源频道与群组</strong>，支持在 Telegram 内直接按「群组 / 频道 / 视频 / 图片 / 文字」五维切换。</p>
 
         <h2 id="steps">4 步用 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 精准找到中文公开群组</h2>
         <ol>
@@ -202,7 +196,7 @@
         </ul>
 
         <div class="callout">
-          <p><strong>想直接逛一批已核验的真实中文公开群？</strong>查看我们从实时索引库筛选出的 10 个非 18+、公开活跃中文群组清单：<a href="/guides/telegram-public-groups-directory.html">Telegram 公开中文群组精选与活跃度鉴别指南（2026 实测）</a>，含成员数、真实简介与一键直达链接。</p>
+          <p><strong>想直接逛一批已核验的真实中文公开群？</strong>查看我们从实时索引库筛选出的 10 个非福利资源、公开活跃中文群组清单：<a href="/guides/telegram-public-groups-directory.html">Telegram 公开中文群组精选与活跃度鉴别指南（2026 实测）</a>，含成员数、真实简介与一键直达链接。</p>
         </div>
 
         <h2>常见问题（FAQ）</h2>

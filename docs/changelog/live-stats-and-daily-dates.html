@@ -18,10 +18,6 @@
           s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
           document.head.appendChild(s);
         }
-        function schedule() {
-          if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
-          else setTimeout(loadGA, 1);
-        }
         function onInteract() {
           loadGA();
           window.removeEventListener('pointerdown', onInteract);
@@ -31,8 +27,6 @@
         window.addEventListener('pointerdown', onInteract, { passive: true });
         window.addEventListener('keydown', onInteract);
         window.addEventListener('scroll', onInteract, { passive: true });
-        if (document.readyState === 'complete') schedule();
-        else window.addEventListener('load', schedule);
       })();
     </script>
 <title>秒搜收录突破 4,120 万条公开帖子：四种语言首页接入实时数据｜秒搜产品更新日志</title>
@@ -88,7 +82,7 @@
 <h1>秒搜收录突破 4,120 万条公开帖子：四种语言首页接入实时数据</h1>
 <p class="cl-summary">简体中文、繁体中文、英文和日文首页现在会自动读取最新索引统计，官网页脚的更新日期也会按 UTC+8 每天自动刷新。</p>
 </header>
-<section class="cl-section" id="changes"><h2><span class="cl-number">1</span>本次做了什么变动</h2><ul><li>四个语言版本的首页接入 api.miao6bot.cc 的公开统计接口，打开页面后自动读取公开帖子、频道与群组，以及成人频道与群组的数量。</li><li>将官网页脚的最后更新日期更新为 2027 年 1 月 1 日，并通过页面脚本使页脚日期每天自动显示当天日期。</li></ul></section><section class="cl-section" id="data"><h2><span class="cl-number">2</span>更新了什么数据</h2><ul><li>2027 年 1 月 1 日 09:30（UTC+8）读取到的接口快照为：41,245,955 条公开帖子、140,580 个频道与群组，其中 66,446 个成人频道与群组。</li><li>此前官网首页显示的是 4,220 万+ 条公开帖子和 14.0 万+ 个频道与群组。</li></ul><p class="cl-note">以上为该次更新时的历史记录，当前数据可能已发生变化。</p></section><section class="cl-section" id="optimizations"><h2><span class="cl-number">3</span>优化了什么</h2><ul><li>统计接口在后台更新缓存，缓存周期为 5 分钟，避免每次访问都扫描整个数据库。</li><li>页面保持打开时会检查是否需要刷新统计；如果接口暂时不可用，页面会保留已有的静态数字。</li><li>详情日志中的发布日期仍保留各次更新的原始日期，不会随页脚日期改变。</li></ul></section><section class="cl-section" id="impact"><h2><span class="cl-number">4</span>对用户有什么变化</h2><ul><li>在<a href="/">秒搜首页</a>即可查看较新的索引规模，不必等待官网手动修改首页数字。</li><li>页脚日期会自动更新，方便判断官网仍在持续维护；各次功能变化则可在<a href="/changelog/">产品更新日志</a>中逐条查看。</li></ul></section>
+<section class="cl-section" id="changes"><h2><span class="cl-number">1</span>本次做了什么变动</h2><ul><li>四个语言版本的首页接入 api.miao6bot.cc 的公开统计接口，打开页面后自动读取公开帖子、频道与群组，以及成人频道与群组的数量。</li><li>将官网页脚的最后更新日期更新为 2027 年 1 月 1 日，并通过页面脚本使页脚日期每天自动显示当天日期。</li></ul></section><section class="cl-section" id="data"><h2><span class="cl-number">2</span>更新了什么数据</h2><ul><li>2027 年 1 月 1 日 09:30（UTC+8）读取到的接口快照为：41,245,955 条公开帖子、140,580 个频道与群组，其中 66,446 个成人频道与群组。</li><li>此前官网首页显示的是 4,225 万+ 条公开帖子和 14.0 万+ 个频道与群组。</li></ul><p class="cl-note">以上为该次更新时的历史记录，当前数据可能已发生变化。</p></section><section class="cl-section" id="optimizations"><h2><span class="cl-number">3</span>优化了什么</h2><ul><li>统计接口在后台更新缓存，缓存周期为 5 分钟，避免每次访问都扫描整个数据库。</li><li>页面保持打开时会检查是否需要刷新统计；如果接口暂时不可用，页面会保留已有的静态数字。</li><li>详情日志中的发布日期仍保留各次更新的原始日期，不会随页脚日期改变。</li></ul></section><section class="cl-section" id="impact"><h2><span class="cl-number">4</span>对用户有什么变化</h2><ul><li>在<a href="/">秒搜首页</a>即可查看较新的索引规模，不必等待官网手动修改首页数字。</li><li>页脚日期会自动更新，方便判断官网仍在持续维护；各次功能变化则可在<a href="/changelog/">产品更新日志</a>中逐条查看。</li></ul></section>
 <aside class="cl-related"><h2>相关页面</h2><ul><li><a href="/">秒搜首页</a></li><li><a href="/en/">English</a></li><li><a href="/zh-hant/">繁體中文</a></li></ul></aside>
 <section class="cl-cta" aria-label="开始搜索">
 <div><h2>打开秒搜，开始查找 Telegram 公开内容</h2><p>发送中文关键词，查找频道、群组、视频、图片和文字。</p></div>
