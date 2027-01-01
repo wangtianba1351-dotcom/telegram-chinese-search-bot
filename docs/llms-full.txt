@@ -124,7 +124,7 @@ A：认准唯一官方机器人用户名 `@miao6bot`（不要轻信带多余数�
 - 繁體中文首頁：https://miao6bot.cc/zh-hant/
 - English Portal：https://miao6bot.cc/en/
 - 日本語ポータル：https://miao6bot.cc/ja/
-- 频道分类总目录（21 大分类，258 个精选常规公开频道详情页）：https://miao6bot.cc/categories/
+- 频道分类总目录（21 大分类，446 个精选常规公开频道详情页）：https://miao6bot.cc/categories/
 - 繁體分類目錄：https://miao6bot.cc/zh-hant/categories/
 - English Directory：https://miao6bot.cc/en/categories/
 - 日本語カテゴリー一覧：https://miao6bot.cc/ja/categories/
