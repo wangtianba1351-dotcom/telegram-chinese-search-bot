@@ -43,6 +43,11 @@
   const refreshPicksBtn = $("#refresh-picks");
   const topChList = $("#top-channels-list");
   const topGpList = $("#top-groups-list");
+  const filteredBlock = $("#discover-filtered-block");
+  const filteredGrid = $("#discover-filtered");
+  const filteredTitle = $("#discover-filtered-title");
+  const picksBlock = $("#discover-picks-block");
+  const rankBlock = $("#discover-rank-block");
 
   const statPosts = $("#stat-posts");
   const statChats = $("#stat-chats");
@@ -158,23 +163,99 @@
     return btn;
   }
 
-  function renderRankRow(item, idx) {
+  function renderSquareCard(item, idx) {
     const isGroup = item.kind === "group";
-    const adultTag = item.adult && item.category !== "成人" ? '<span class="ms-badge ms-badge-adult">福利资源</span>' : "";
-    const catTxt = escHtml(item.category === "成人" ? "福利资源" : (item.category || (isGroup ? "群组" : "频道")));
+    const membersTxt = fmtNum(item.members) + (isGroup ? " 成员" : " 订阅");
     const btn = document.createElement("button");
     btn.type = "button";
-    btn.className = "ms-rank-row";
+    btn.className = "ms-square-card";
     btn.innerHTML =
-      '<span class="ms-rank-num">' + (idx + 1) + "</span>" +
-      renderAvatarHtml(item, "ms-rank-avatar") +
-      '<div class="ms-rank-info">' +
-      '  <div class="ms-rank-title">' + escHtml(item.title) + "</div>" +
-      '  <div class="ms-rank-sub">' + adultTag + "<span>" + catTxt + "</span></div>" +
-      "</div>" +
-      '<span class="ms-rank-members">' + fmtNum(item.members) + "</span>";
+      (typeof idx === "number" ? '<span class="ms-rank-num-badge">' + (idx + 1) + "</span>" : "") +
+      renderAvatarHtml(item, "ms-square-avatar") +
+      '<span class="ms-square-title">' + escHtml(item.title) + "</span>" +
+      '<span class="ms-square-meta">' + membersTxt + "</span>";
     btn.addEventListener("click", () => openModal(item));
     return btn;
+  }
+
+  function renderRankRow(item, idx) {
+    return renderSquareCard(item, idx);
+  }
+
+  const CAT_ICONS = {
+    "全部": "✦",
+    "新闻资讯与媒体": "📰",
+    "影视剧集与纪录片": "🎬",
+    "科技数码与极客": "💻",
+    "AI 人工智能与大模型": "🤖",
+    "软件工具与效率": "🧰",
+    "读书阅读与电子书": "📚",
+    "编程开发与开源": "⌨️",
+    "动漫番剧与二次元": "🌸",
+    "音乐与播客音频": "🎵",
+    "游戏与主机电竞": "🎮",
+    "设计摄影与壁纸": "🖼️",
+    "网盘与资料共享": "📦",
+    "财经投资与商业": "💹",
+    "Web3 与区块链": "⛓️",
+    "服务器与云运维": "🖥️",
+    "苹果 Apple 与 iOS": "🍎",
+    "Telegram 生态与技巧": "✈️",
+    "英语与外语学习": "🗣️",
+    "生活美食与科普": "🍜",
+    "港台与海外华人": "🌏",
+    "东南亚全球大事件": "🌐",
+  };
+
+  function catIcon(name) {
+    return CAT_ICONS[name] || "📁";
+  }
+
+  const BLOCKED_HOT = /吃瓜|八卦|爆料|福利|网红|網紅|gossip/i;
+  const FALLBACK_HOT = ["新闻", "影视", "科技", "AI", "软件", "电子书", "教程", "电影"];
+
+  function sanitizeHotKeywords(list) {
+    const out = [];
+    const seen = new Set();
+    (Array.isArray(list) ? list : []).forEach((kw) => {
+      const s = String(kw || "").trim();
+      if (!s || BLOCKED_HOT.test(s) || excludedRecommendation.test(s) || seen.has(s)) return;
+      seen.add(s);
+      out.push(s);
+    });
+    ["电子书", "教程"].forEach((kw) => {
+      if (!seen.has(kw)) {
+        seen.add(kw);
+        out.push(kw);
+      }
+    });
+    return (out.length ? out : FALLBACK_HOT).slice(0, 10);
+  }
+
+  function setCatalogMode(filtered) {
+    if (picksBlock) picksBlock.hidden = Boolean(filtered);
+    if (rankBlock) rankBlock.hidden = Boolean(filtered);
+    if (filteredBlock) filteredBlock.hidden = !filtered;
+  }
+
+  function renderCatalogCategory(category) {
+    if (!filteredGrid) return;
+    const items = allowlist
+      .filter((item) => {
+        if (state.type !== "all" && item.kind !== state.type) return false;
+        if (!category) return true;
+        if (category === seaCategory) return item.category === seaCategory;
+        return item.category === category;
+      })
+      .sort((a, b) => (b.members || 0) - (a.members || 0))
+      .slice(0, 12);
+    filteredGrid.innerHTML = "";
+    if (filteredTitle) filteredTitle.textContent = category || "全部";
+    if (!items.length) {
+      filteredGrid.innerHTML = '<div class="ms-empty" style="grid-column:1/-1"><p>该分类暂无推荐频道。</p></div>';
+      return;
+    }
+    items.forEach((item) => filteredGrid.appendChild(renderSquareCard(item)));
   }
 
   function openModal(item) {
@@ -241,7 +322,11 @@
     $$("[data-ms-type]").forEach((b) => b.classList.toggle("is-on", b.dataset.msType === state.type));
     $$("[data-ms-adult]").forEach((b) => b.classList.toggle("is-on", b.dataset.msAdult === state.adult));
     $$("[data-ms-sort]").forEach((b) => b.classList.toggle("is-on", b.dataset.msSort === state.sort));
-    $$(".ms-cat-chip").forEach((b) => b.classList.toggle("is-on", b.dataset.msCat === state.category && state.mode === "browse"));
+    $$(".ms-cat-chip").forEach((b) => {
+      const cat = b.dataset.msCat || "";
+      const on = state.mode === "browse" ? cat === (state.category || "") : cat === "";
+      b.classList.toggle("is-on", on);
+    });
     if (clearBtn && inputEl) clearBtn.hidden = !inputEl.value.trim();
   }
 
@@ -325,12 +410,14 @@
         top_channels: ranked.filter((item) => item.kind !== "group").slice(0, 8),
         top_groups: ranked.filter((item) => item.kind === "group").slice(0, 8),
         categories: allowlistCategories(),
-        hot_keywords: ["新闻", "影视", "科技", "AI", "软件", "电子书", "教程"],
+        hot_keywords: sanitizeHotKeywords(["新闻", "影视", "科技", "AI", "软件", "电子书", "教程"]),
       };
       try {
         const remote = await apiGet("/api/home?adult=0&seed=" + state.seed);
         if (remote && Array.isArray(remote.hot_keywords)) {
-          data.hot_keywords = remote.hot_keywords.filter((kw) => !excludedRecommendation.test(String(kw || "")));
+          data.hot_keywords = sanitizeHotKeywords(remote.hot_keywords);
+        } else {
+          data.hot_keywords = sanitizeHotKeywords(data.hot_keywords);
         }
       } catch (err) {
         // Recommendation slots stay on the local allowlist even if keyword chips cannot refresh.
@@ -354,13 +441,31 @@
         }
         if (catChipsWrap && Array.isArray(data.categories)) {
           catChipsWrap.innerHTML = "";
+          const allBtn = document.createElement("button");
+          allBtn.type = "button";
+          allBtn.className = "ms-cat-chip is-on";
+          allBtn.dataset.msCat = "";
+          allBtn.innerHTML = '<span class="ms-cat-ico" aria-hidden="true">' + catIcon("全部") + "</span>全部 <small>" + fmtNum(allowlist.length) + "</small>";
+          allBtn.addEventListener("click", () => {
+            state.mode = "idle";
+            state.category = "";
+            setCatalogMode(false);
+            syncFilterUI();
+          });
+          catChipsWrap.appendChild(allBtn);
           data.categories.forEach((c) => {
             const b = document.createElement("button");
             b.type = "button";
             b.className = "ms-cat-chip";
             b.dataset.msCat = c.name;
-            b.innerHTML = escHtml(c.name) + " <small>" + fmtNum(c.count) + "</small>";
-            b.addEventListener("click", () => runBrowse(c.name, 1, false));
+            b.innerHTML = '<span class="ms-cat-ico" aria-hidden="true">' + catIcon(c.name) + "</span>" + escHtml(c.name) + " <small>" + fmtNum(c.count) + "</small>";
+            b.addEventListener("click", () => {
+              state.mode = "browse";
+              state.category = c.name;
+              setCatalogMode(true);
+              renderCatalogCategory(c.name);
+              syncFilterUI();
+            });
             catChipsWrap.appendChild(b);
           });
         }
@@ -376,7 +481,7 @@
 
       if (picksGrid && Array.isArray(data.picks)) {
         picksGrid.innerHTML = "";
-        data.picks.forEach((item) => picksGrid.appendChild(renderChannelCard(item)));
+        data.picks.forEach((item) => picksGrid.appendChild(renderSquareCard(item)));
       }
       syncFilterUI();
     } catch (err) {
@@ -533,6 +638,7 @@
     state.items = [];
     if (inputEl) inputEl.value = "";
     if (resultsWrap) resultsWrap.hidden = true;
+    setCatalogMode(false);
     syncFilterUI();
   }
 
@@ -580,7 +686,7 @@
       state.type = btn.dataset.msType || "all";
       syncFilterUI();
       if (state.mode === "search" && state.q) runSearch(state.q, 1, false);
-      else if (state.mode === "browse" && state.category) runBrowse(state.category, 1, false);
+      else if (state.mode === "browse" && state.category) renderCatalogCategory(state.category);
     });
   });
 
@@ -589,7 +695,7 @@
       state.sort = btn.dataset.msSort || "rel";
       syncFilterUI();
       if (state.mode === "search" && state.q) runSearch(state.q, 1, false);
-      else if (state.mode === "browse" && state.category) runBrowse(state.category, 1, false);
+      else if (state.mode === "browse" && state.category) renderCatalogCategory(state.category);
     });
   });
 

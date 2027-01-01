@@ -41,7 +41,7 @@
     <link rel="alternate" hreflang="x-default" href="https://miao6bot.cc/" />
     <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt" />
     <link rel="preconnect" href="https://api.miao6bot.cc" crossorigin />
-    <meta name="theme-color" content="#F5F5F7" />
+    <meta name="theme-color" content="#EEF3F8" />
     <link rel="icon" href="/favicon-32.png" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta property="og:type" content="website" />
@@ -1026,7 +1026,7 @@
 #discover, #notice, #directory, #owners, #howto, #compare, #video-tutorial, #guides, #topics, #faq, .footer { content-visibility: auto; contain-intrinsic-size: auto 900px; }
 .ms-lang-sw{display:inline-flex;align-items:center;gap:2px;background:#fff;border:1px solid rgba(29,29,31,.12);border-radius:999px;padding:2px 4px;font-size:12px}.ms-lang-sw a,.ms-lang-sw span{padding:3px 7px;border-radius:999px;color:rgba(29,29,31,.72);font-weight:600;text-decoration:none;white-space:nowrap}.ms-lang-sw a:hover{background:rgba(0,113,227,.08);color:#0071e3}.ms-lang-sw .active{background:#0071e3;color:#fff}
     </style>
-    <script defer src="/assets/search-v2.js?v=20270101-allow"></script>
+    <script defer src="/assets/search-v2.js?v=20270101-glass"></script>
   <style id="changelog-nav-style">@media(min-width:1121px){ .nav-inner{width:min(1320px,calc(100% - 40px));gap:12px} .nav .brand{flex:none} .nav .brand-name,.nav .brand-pill{white-space:nowrap} .nav-links{gap:0;white-space:nowrap} .nav-links a{white-space:nowrap;padding:8px 7px;font-size:13px} .nav-cta{flex:none} } @media(min-width:1121px) and (max-width:1399px){ .nav .brand-pill{display:none} .nav-cta .ms-submit-btn{display:none} } @media(min-width:981px) and (max-width:1120px){ .nav-links,.nav .brand-pill{display:none} .menu-btn{display:inline-flex;margin-left:auto} .nav-cta{margin-left:0} .nav-links.is-open{display:flex;position:absolute;top:calc(var(--nav-h) - 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);flex-direction:column;align-items:stretch;padding:10px 16px 16px;gap:2px} .nav-links a{white-space:nowrap} }</style>
   <style id="compact-footer-style">
 footer.footer.footer-compact{margin-top:36px;padding:30px 0 28px;border-top:1px solid var(--line);color:var(--ink-2);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","PingFang TC","Hiragino Sans","Noto Sans SC",sans-serif;font-size:13px;line-height:1.45;text-align:left}
@@ -1049,7 +1049,538 @@ footer.footer.footer-compact .legal{margin-top:20px;padding-top:14px}
 footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
 }
   </style>
-  </head>
+  <style id="theme-glass">
+/* 秒搜共用视觉：淡蓝橙渐变 + 磨砂玻璃 + 胶囊导航。无大图，保证 PageSpeed。 */
+:root {
+  --bg: #eef3f8;
+  --glass: rgba(255, 255, 255, 0.78);
+  --glass-solid: #f7f9fc;
+  --glass-border: rgba(255, 255, 255, 0.72);
+  --ink: #1d1d1f;
+  --ink-2: rgba(29, 29, 31, 0.78);
+  --ink-3: rgba(29, 29, 31, 0.66);
+  --blue: #0066d6;
+  --gold: #b45309;
+}
+
+html {
+  background-color: #eef3f8;
+}
+
+body {
+  background-color: #eef3f8 !important;
+  background-image:
+    radial-gradient(1100px 520px at 0% -8%, rgba(0, 113, 227, 0.16), transparent 58%),
+    radial-gradient(900px 480px at 100% -4%, rgba(217, 119, 6, 0.14), transparent 54%),
+    linear-gradient(180deg, #eaf2fb 0%, #f6f1ea 46%, #eef3f8 100%) !important;
+  background-attachment: scroll;
+  color: var(--ink);
+}
+
+.nav {
+  background: rgba(238, 243, 248, 0.82) !important;
+  border-bottom: 1px solid rgba(29, 29, 31, 0.08);
+}
+
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .nav {
+    -webkit-backdrop-filter: saturate(170%) blur(18px);
+    backdrop-filter: saturate(170%) blur(18px);
+  }
+}
+
+.brand-name,
+.brand > span:not(.logo-wrap) {
+  white-space: nowrap;
+}
+
+.nav-links#nav-links {
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid rgba(29, 29, 31, 0.08);
+  border-radius: 999px;
+  padding: 3px;
+  gap: 1px !important;
+}
+
+.nav-links a {
+  border-radius: 999px !important;
+}
+
+.nav-links#nav-links a {
+  padding: 6px 8px !important;
+  font-size: 13px;
+}
+
+@media (min-width: 1121px) and (max-width: 1520px) {
+  .nav .brand-pill {
+    display: none;
+  }
+  .nav-inner {
+    width: min(1400px, calc(100% - 24px));
+  }
+}
+
+.nav-links a:hover,
+.nav-links a.is-active {
+  background: #fff !important;
+  color: var(--ink) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.ms-lang-sw,
+.lang-sw {
+  background: rgba(255, 255, 255, 0.78) !important;
+  border-radius: 999px !important;
+  padding: 3px !important;
+}
+
+.btn,
+.pill,
+.chip,
+.ms-btn-ghost,
+.ms-seg,
+.lang-sw,
+.ms-lang-sw {
+  border-radius: 999px;
+}
+
+.ms-seg {
+  background: rgba(255, 255, 255, 0.7) !important;
+  border: 1px solid rgba(29, 29, 31, 0.08) !important;
+  padding: 3px !important;
+}
+
+.ms-seg button.is-on {
+  background: #fff !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.hero-card,
+.search,
+.stat,
+.notice,
+.dir-card,
+.bento-card,
+.step,
+.guide-card,
+.compare-card,
+.faq-item,
+.reader-card,
+.results,
+.ms-results-wrap,
+.ms-card,
+.ms-rank-panel,
+.card,
+.hero .hero-card,
+.stat-box,
+.faq-item,
+.cl-card,
+.cl-detail {
+  background: var(--glass-solid) !important;
+  border: 1px solid rgba(255, 255, 255, 0.8) !important;
+  box-shadow: 0 10px 28px rgba(15, 40, 80, 0.06);
+}
+
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .hero-card,
+  .search,
+  .stat,
+  .notice,
+  .dir-card,
+  .bento-card,
+  .step,
+  .guide-card,
+  .compare-card,
+  .faq-item,
+  .reader-card,
+  .results,
+  .ms-results-wrap,
+  .ms-card,
+  .ms-rank-panel,
+  .card,
+  .stat-box,
+  .cl-card,
+  .cl-detail {
+    background: rgba(255, 255, 255, 0.82) !important;
+    -webkit-backdrop-filter: blur(14px) saturate(150%);
+    backdrop-filter: blur(14px) saturate(150%);
+  }
+}
+
+/* Keep LCP cheap: hero stays translucent without forcing a large blur layer. */
+.hero-card {
+  background: rgba(255, 255, 255, 0.9) !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.search {
+  background: #fff !important;
+}
+
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .search {
+    background: rgba(255, 255, 255, 0.86) !important;
+  }
+}
+
+.hero-card,
+.stat,
+.notice,
+.reader-card,
+.card,
+.dir-card {
+  color: var(--ink);
+}
+
+.lead,
+.hint,
+.stat span,
+.section-head p,
+.reader p,
+.reader li,
+.card-desc,
+.ms-desc {
+  color: rgba(29, 29, 31, 0.78) !important;
+}
+
+a {
+  color: #005bb5;
+}
+
+.hero-card a,
+.hint a,
+.lead a,
+.define a,
+.reader p a,
+.reader li a,
+.section-head a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.kicker {
+  color: #9a4d05 !important;
+}
+
+/* Homepage catalog: desktop rail + square cards */
+.ms-catalog {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+  max-width: 100%;
+}
+
+.ms-catalog-main,
+.ms-cat-rail-wrap,
+.ms-discover-block {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ms-cat-rail-wrap {
+  position: sticky;
+  top: calc(var(--nav-h, 68px) + 12px);
+  background: var(--glass-solid);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 22px;
+  padding: 14px 10px;
+  box-shadow: 0 10px 28px rgba(15, 40, 80, 0.06);
+}
+
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .ms-cat-rail-wrap {
+    background: rgba(255, 255, 255, 0.74);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    backdrop-filter: blur(18px) saturate(160%);
+  }
+}
+
+.ms-cat-rail-wrap .ms-block-head {
+  padding: 0 8px 8px;
+  margin-bottom: 8px;
+}
+
+.ms-cat-rail {
+  display: flex !important;
+  flex-direction: column;
+  flex-wrap: nowrap !important;
+  gap: 4px !important;
+  max-height: min(70vh, 640px);
+  overflow: auto;
+}
+
+.ms-cat-rail .ms-cat-chip {
+  width: 100%;
+  justify-content: flex-start;
+  border-radius: 14px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 8px 10px !important;
+  color: var(--ink) !important;
+}
+
+.ms-cat-rail .ms-cat-chip small {
+  margin-left: auto;
+  color: rgba(29, 29, 31, 0.66);
+  font-weight: 650;
+}
+
+.ms-cat-rail .ms-cat-chip.is-on {
+  background: #fff !important;
+  color: var(--ink) !important;
+  box-shadow: 0 4px 14px rgba(0, 80, 180, 0.1) !important;
+  border-color: rgba(0, 113, 227, 0.22) !important;
+}
+
+.ms-cat-ico {
+  width: 28px;
+  height: 28px;
+  border-radius: 9px;
+  display: inline-grid;
+  place-items: center;
+  background: rgba(0, 113, 227, 0.1);
+  font-size: 14px;
+  flex: none;
+}
+
+.ms-square-grid,
+.ms-grid-3.ms-square-grid,
+#discover-picks,
+#top-channels-list,
+#top-groups-list,
+#discover-filtered {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+  max-width: 100%;
+}
+
+.ms-square-card {
+  min-width: 0;
+}
+
+.ms-square-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  min-height: 188px;
+  padding: 16px 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+  background: var(--glass-solid);
+  color: var(--ink);
+  cursor: pointer;
+  width: 100%;
+  box-shadow: 0 8px 22px rgba(15, 40, 80, 0.05);
+}
+
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .ms-square-card {
+    background: rgba(255, 255, 255, 0.76);
+    -webkit-backdrop-filter: blur(16px) saturate(160%);
+    backdrop-filter: blur(16px) saturate(160%);
+  }
+}
+
+.ms-square-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(15, 40, 80, 0.1);
+}
+
+.ms-square-card .ms-avatar,
+.ms-square-avatar {
+  width: 72px !important;
+  height: 72px !important;
+  font-size: 26px !important;
+  border-radius: 22px !important;
+}
+
+.ms-square-card .ms-card-title,
+.ms-square-title {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--ink);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  max-width: 100%;
+}
+
+.ms-square-meta {
+  font-size: 12px;
+  color: rgba(29, 29, 31, 0.66);
+  font-weight: 600;
+}
+
+.ms-rank-num-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: rgba(29, 29, 31, 0.08);
+  color: #9a4d05;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ms-square-card {
+  position: relative;
+}
+
+.ms-rank-grid {
+  grid-template-columns: 1fr !important;
+}
+
+.ms-rank-panel {
+  padding: 16px !important;
+}
+
+.ms-rank-list {
+  display: grid !important;
+}
+
+.nav-links a[data-mobile-lang] {
+  display: none;
+}
+
+@media (max-width: 980px) {
+  .nav-links.is-open a[data-mobile-lang] {
+    display: block;
+  }
+}
+
+@media (max-width: 980px) {
+  .ms-catalog {
+    grid-template-columns: 1fr;
+  }
+
+  .ms-cat-rail-wrap {
+    position: static;
+    padding: 10px 8px;
+  }
+
+  .ms-cat-rail {
+    flex-direction: row !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+    max-height: none;
+    max-width: 100%;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+  }
+
+  .ms-cat-rail .ms-cat-chip {
+    width: auto;
+    flex: none;
+    white-space: nowrap;
+    border-radius: 999px !important;
+    background: rgba(255, 255, 255, 0.8) !important;
+    border: 1px solid rgba(29, 29, 31, 0.08) !important;
+  }
+
+  .ms-square-grid,
+  .ms-grid-3.ms-square-grid,
+  #discover-picks,
+  #top-channels-list,
+  #top-groups-list,
+  #discover-filtered {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nav-links#nav-links {
+    background: #fff;
+    border-radius: 0;
+    border: 0;
+    padding: 10px 16px 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .ms-square-grid,
+  .ms-grid-3.ms-square-grid,
+  #discover-picks,
+  #top-channels-list,
+  #top-groups-list,
+  #discover-filtered {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nav-inner {
+    gap: 8px !important;
+    min-width: 0;
+  }
+
+  .brand {
+    flex: none;
+    min-width: 0;
+  }
+
+  .brand-name {
+    font-size: 16px !important;
+    white-space: nowrap !important;
+  }
+
+  .nav .brand-pill,
+  .nav-cta .ms-submit-btn,
+  .nav-cta .ms-lang-sw,
+  .nav-cta .lang-sw {
+    display: none !important;
+  }
+
+  .nav-cta {
+    margin-left: auto !important;
+    flex: none;
+  }
+
+  .nav-cta .btn,
+  .nav-cta .btn-blue {
+    min-height: 36px !important;
+    padding: 0 10px !important;
+    font-size: 12px !important;
+  }
+
+  .menu-btn {
+    flex: none;
+    margin-left: 0 !important;
+  }
+
+  .shell {
+    width: min(var(--shell, 1200px), calc(100% - 24px)) !important;
+  }
+}
+
+@media (max-width: 390px) {
+  .nav-cta .btn-blue {
+    max-width: 118px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+/* Keep adult/welfare filter available in DOM if present, but not prominent */
+.ms-filter-bar .ms-seg[aria-label*="内容范围"],
+.ms-filter-bar .ms-seg[aria-label*="內容範圍"],
+.ms-filter-bar .ms-seg[aria-label*="Content scope"],
+.ms-filter-bar .ms-seg[aria-label*="内容の範囲"] {
+  display: none !important;
+}
+
+</style>
+</head>
   <body>
     <a class="skip" href="#search">跳到搜索</a>
     <header class="nav">
@@ -1070,6 +1601,10 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           <a href="#topics">检索专题</a>
           <a href="#faq">常见问题</a>
           <a href="/changelog/">产品更新日志</a>
+        
+          <a data-mobile-lang href="/zh-hant/">繁中</a>
+          <a data-mobile-lang href="/en/">EN</a>
+          <a data-mobile-lang href="/ja/">日本語</a>
         </nav>
         <div class="nav-cta">
           <div class="ms-lang-sw" aria-label="语言切换"><span class="active" aria-current="page">简中</span><a href="/zh-hant/">繁中</a><a href="/en/">EN</a><a href="/ja/">日本語</a></div>
@@ -1098,11 +1633,6 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
               </form>
 
               <div class="ms-filter-bar" aria-label="搜索筛选">
-                <div class="ms-seg" role="group" aria-label="内容范围">
-                  <button type="button" class="is-on" data-ms-adult="1">全部内容</button>
-                  <button type="button" class="is-adult" data-ms-adult="only">福利资源</button>
-                  <button type="button" data-ms-adult="0">常规频道</button>
-                </div>
                 <div class="ms-seg" role="group" aria-label="类型筛选">
                   <button type="button" class="is-on" data-ms-type="all">全部</button>
                   <button type="button" data-ms-type="channel">频道</button>
@@ -1166,18 +1696,22 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
             <p>按主题即时筛选，或随机浏览高订阅中文频道。点击任意频道卡片，按引导打开 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 即可快速获取。</p>
           </div>
 
+          <div class="ms-catalog">
+          <aside class="ms-cat-rail-wrap">
           <div class="ms-discover-block" style="margin-top:0">
             <div class="ms-block-head">
               <h3>按主题找</h3>
               <p>点击标签直接筛选对应分类</p>
             </div>
-            <div class="ms-cat-chips" id="discover-cats" aria-label="主题分类">
+            <div class="ms-cat-chips ms-cat-rail" id="discover-cats" aria-label="主题分类">
               <span class="ms-cat-chip">加载分类中…</span>
             </div>
             <p class="ms-news-category-link" style="margin:10px 0 0"><a href="/categories/sea-global-events.html">东南亚全球大事件 →</a></p>
           </div>
 
-          <div class="ms-discover-block">
+          </aside>
+          <div class="ms-catalog-main">
+          <div class="ms-discover-block" id="discover-picks-block">
             <div class="ms-block-head">
               <div>
                 <h3>随便看看</h3>
@@ -1185,7 +1719,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
               </div>
               <button class="ms-btn-ghost" id="refresh-picks" type="button">换一批</button>
             </div>
-            <div class="ms-grid-3" id="discover-picks">
+            <div class="ms-grid-3 ms-square-grid" id="discover-picks">
               <div class="ms-skeleton"></div>
               <div class="ms-skeleton"></div>
               <div class="ms-skeleton"></div>
@@ -1195,14 +1729,14 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
             </div>
           </div>
 
-          <div class="ms-discover-block">
+          <div class="ms-discover-block" id="discover-rank-block">
             <div class="ms-rank-grid">
               <div class="ms-rank-panel">
                 <div class="ms-rank-panel-head">
                   <h3>热门频道榜</h3>
                   <span class="tag">按订阅数 · 已去重</span>
                 </div>
-                <div class="ms-rank-list" id="top-channels-list">
+                <div class="ms-rank-list ms-square-grid" id="top-channels-list">
                   <div class="ms-skeleton"></div>
                   <div class="ms-skeleton"></div>
                 </div>
@@ -1212,12 +1746,21 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
                   <h3>热门群组榜</h3>
                   <span class="tag">按成员数 · 已去重</span>
                 </div>
-                <div class="ms-rank-list" id="top-groups-list">
+                <div class="ms-rank-list ms-square-grid" id="top-groups-list">
                   <div class="ms-skeleton"></div>
                   <div class="ms-skeleton"></div>
                 </div>
               </div>
             </div>
+          </div>
+          <div class="ms-discover-block" id="discover-filtered-block" hidden>
+            <div class="ms-block-head">
+              <h3 id="discover-filtered-title">分类精选</h3>
+              <p>点左侧分类即可筛选审核白名单中的频道与群组。</p>
+            </div>
+            <div class="ms-square-grid" id="discover-filtered"></div>
+          </div>
+          </div>
           </div>
         </div>
       </section>
