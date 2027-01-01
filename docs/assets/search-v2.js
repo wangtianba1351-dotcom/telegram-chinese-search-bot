@@ -645,6 +645,77 @@
     });
   });
 
+  // Link visible bot mentions rendered dynamically, after UI translation.
+  (() => {
+    const skip = "a,button,head,script,style,title,textarea,pre,template,option,select,noscript,svg,iframe,[contenteditable]";
+    const pending = new Set();
+    let scheduled = false;
+
+    function linkText(node) {
+      const parent = node.parentElement;
+      if (!parent || !document.body || !document.body.contains(parent) || parent.closest(skip)) return;
+      const value = node.nodeValue || "";
+      if (!/@miao6bot/i.test(value)) return;
+      const re = /@miao6bot/gi;
+      let match, last = 0, frag = null;
+      while ((match = re.exec(value)) !== null) {
+        const start = match.index, end = start + match[0].length;
+        const before = start ? value[start - 1] : "";
+        const after = value[end] || "";
+        const after2 = value[end + 1] || "";
+        if ((before && /[A-Za-z0-9_@.\/%&#-]/.test(before)) ||
+            (after && (/[A-Za-z0-9_@-]/.test(after) || (after === "." && /[A-Za-z0-9_-]/.test(after2))))) continue;
+        if (!frag) frag = document.createDocumentFragment();
+        frag.appendChild(document.createTextNode(value.slice(last, start)));
+        const a = document.createElement("a");
+        a.href = "https://t.me/miao6bot";
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.textContent = match[0];
+        frag.appendChild(a);
+        last = end;
+      }
+      if (frag) {
+        frag.appendChild(document.createTextNode(value.slice(last)));
+        node.replaceWith(frag);
+      }
+    }
+
+    function flush() {
+      scheduled = false;
+      const roots = [...pending];
+      pending.clear();
+      roots.forEach((root) => {
+        if (root.nodeType === 3) { linkText(root); return; }
+        if (root.nodeType !== 1 || !root.isConnected) return;
+        const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+        const nodes = [];
+        while (walker.nextNode()) nodes.push(walker.currentNode);
+        nodes.forEach(linkText);
+      });
+    }
+
+    function queue(root) {
+      pending.add(root);
+      if (!scheduled) {
+        scheduled = true;
+        setTimeout(flush, 0);
+      }
+    }
+
+    new MutationObserver((mutations) => {
+      mutations.forEach((mutation) => {
+        if (mutation.type === "characterData") queue(mutation.target);
+        else mutation.addedNodes.forEach(queue);
+      });
+    }).observe(document.body, { childList: true, subtree: true, characterData: true });
+    if (document.readyState === "complete") queue(document.body);
+    else {
+      document.addEventListener("DOMContentLoaded", () => queue(document.body));
+      window.addEventListener("load", () => queue(document.body));
+    }
+  })();
+
   // Support ?q= deep link on homepage
   const urlQ = new URLSearchParams(window.location.search).get("q");
   loadHome(false);
