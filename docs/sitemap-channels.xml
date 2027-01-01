@@ -2197,18 +2197,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miao6bot.cc/channels/pixiv_top50.html</loc>
-    <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://miao6bot.cc/channels/galgamer_channel.html</loc>
-    <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://miao6bot.cc/channels/visualgalgame.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -2222,12 +2210,6 @@
   </url>
   <url>
     <loc>https://miao6bot.cc/channels/yeqingjie.html</loc>
-    <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://miao6bot.cc/channels/hengjiazhihui.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2366,12 +2348,6 @@
   </url>
   <url>
     <loc>https://miao6bot.cc/channels/dushufenxiang_chat.html</loc>
-    <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://miao6bot.cc/channels/someacg.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
