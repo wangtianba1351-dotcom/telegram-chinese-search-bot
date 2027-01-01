@@ -282,7 +282,7 @@
     if (excludedUsers.has(username)) return true;
     if (item && (item.adult === 1 || item.adult === true || item.adult === "1")) return true;
     const category = String(item.category || "");
-    if (category === "招聘求职" || category === "招聘求職" || category === "成人" || category === "福利资源" || category === "福利資源") return true;
+    if (category === "招聘求职" || category === "招聘求職" || category === "成人" || category === "福利资源" || category === "福利資源" || category === "Web3 与区块链" || category === "Web3 與區塊鏈") return true;
     const text = [item.title || "", item.description || "", username].join(" ").normalize("NFKC");
     return excludedRecommendation.test(text.replace(benignRecommendation, " "));
   }
@@ -296,7 +296,7 @@
           out.push({ name: seaCategory, count: c.name === seaCategory ? c.count : seaChannels.length });
           added = true;
         }
-      } else if (c.name !== "成人" && c.name !== "福利资源" && c.name !== "福利資源" && !excludedRecommendation.test(String(c.name || ""))) {
+      } else if (c.name !== "成人" && c.name !== "福利资源" && c.name !== "福利資源" && c.name !== "Web3 与区块链" && c.name !== "Web3 與區塊鏈" && !excludedRecommendation.test(String(c.name || ""))) {
         out.push(c);
       }
     }

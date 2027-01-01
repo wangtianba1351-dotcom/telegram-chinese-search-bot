@@ -113,7 +113,7 @@
 - 繁體中文首頁：https://miao6bot.cc/zh-hant/
 - English Portal：https://miao6bot.cc/en/
 - 日本語ポータル：https://miao6bot.cc/ja/
-- 频道分类总目录（21 大分类，442 个精选常规公开频道详情页）：https://miao6bot.cc/categories/
+- 频道分类总目录（20 大分类，422 个精选常规公开频道详情页）：https://miao6bot.cc/categories/
 - 繁體分類目錄：https://miao6bot.cc/zh-hant/categories/
 - English Directory：https://miao6bot.cc/en/categories/
 - 日本語カテゴリー一覧：https://miao6bot.cc/ja/categories/
@@ -129,7 +129,6 @@
 - [新闻资讯与媒体](https://miao6bot.cc/categories/news.html)
 - [东南亚全球大事件](https://miao6bot.cc/categories/sea-global-events.html)
 - [财经投资与商业](https://miao6bot.cc/categories/finance.html)
-- [Web3 与区块链](https://miao6bot.cc/categories/crypto.html)
 - [软件工具与效率](https://miao6bot.cc/categories/software.html)
 - [网盘与资料共享](https://miao6bot.cc/categories/cloud-drive.html)
 - [影视剧集与纪录片](https://miao6bot.cc/categories/movies.html)
