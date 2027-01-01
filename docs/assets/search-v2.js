@@ -255,8 +255,9 @@
   function isExcludedRecommendation(item) {
     const username = String(item.username || "").toLowerCase();
     if (excludedUsers.has(username)) return true;
+    if (item && (item.adult === 1 || item.adult === true || item.adult === "1")) return true;
     const category = String(item.category || "");
-    if (category === "招聘求职" || category === "招聘求職") return true;
+    if (category === "招聘求职" || category === "招聘求職" || category === "成人" || category === "福利资源" || category === "福利資源") return true;
     const text = [item.title || "", item.description || "", username].join(" ").normalize("NFKC");
     return excludedRecommendation.test(text.replace(benignRecommendation, " "));
   }
@@ -270,7 +271,7 @@
           out.push({ name: seaCategory, count: c.name === seaCategory ? c.count : seaChannels.length });
           added = true;
         }
-      } else if (!excludedRecommendation.test(String(c.name || ""))) {
+      } else if (c.name !== "成人" && c.name !== "福利资源" && c.name !== "福利資源" && !excludedRecommendation.test(String(c.name || ""))) {
         out.push(c);
       }
     }
@@ -282,7 +283,7 @@
       renderSkeletons(picksGrid, 6);
     }
     try {
-      const data = await apiGet("/api/home?adult=" + encodeURIComponent(state.adult) + "&seed=" + state.seed);
+      const data = await apiGet("/api/home?adult=0&seed=" + state.seed);
       if (!data || !data.ok) throw new Error("bad home payload");
       for (const key of ["picks", "top_channels", "top_groups"]) {
         if (Array.isArray(data[key])) data[key] = data[key].filter((item) => !isExcludedRecommendation(item));
@@ -311,9 +312,9 @@
           data.categories.forEach((c) => {
             const b = document.createElement("button");
             b.type = "button";
-            b.className = "ms-cat-chip" + (c.name === "成人" ? " is-adult-cat" : "");
+            b.className = "ms-cat-chip";
             b.dataset.msCat = c.name;
-            b.innerHTML = escHtml(c.name === "成人" ? "福利资源" : c.name) + " <small>" + fmtNum(c.count) + "</small>";
+            b.innerHTML = escHtml(c.name) + " <small>" + fmtNum(c.count) + "</small>";
             b.addEventListener("click", () => runBrowse(c.name, 1, false));
             catChipsWrap.appendChild(b);
           });
@@ -446,7 +447,7 @@
         category,
         type: state.type,
         sort: state.sort === "members" ? "members" : "members",
-        adult: category === "成人" ? "only" : state.adult,
+        adult: "0",
         page: String(page),
         limit: "20",
       });

@@ -1034,7 +1034,7 @@
     /* i18n: on wide desktop the English brand text would otherwise shrink under the nav links */
     @media (min-width: 1201px) { .brand{flex-shrink:0} }
     </style>
-    <script defer src="/assets/search-v2.js?v=20270101-fuli"></script>
+    <script defer src="/assets/search-v2.js?v=20270101-recs"></script>
   <style id="changelog-nav-style">@media(min-width:1121px){ .nav-inner{width:min(1320px,calc(100% - 40px));gap:12px} .nav .brand{flex:none} .nav .brand-name,.nav .brand-pill{white-space:nowrap} .nav-links{gap:0;white-space:nowrap} .nav-links a{white-space:nowrap;padding:8px 7px;font-size:13px} .nav-cta{flex:none} } @media(min-width:1121px) and (max-width:1399px){ .nav .brand-pill{display:none} .nav-cta .ms-submit-btn{display:none} } @media(min-width:981px) and (max-width:1120px){ .nav-links,.nav .brand-pill{display:none} .menu-btn{display:inline-flex;margin-left:auto} .nav-cta{margin-left:0} .nav-links.is-open{display:flex;position:absolute;top:calc(var(--nav-h) - 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);flex-direction:column;align-items:stretch;padding:10px 16px 16px;gap:2px} .nav-links a{white-space:nowrap} }</style>
   <style id="compact-footer-style">
 footer.footer.footer-compact{margin-top:36px;padding:30px 0 28px;border-top:1px solid var(--line);color:var(--ink-2);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","PingFang TC","Hiragino Sans","Noto Sans SC",sans-serif;font-size:13px;line-height:1.45;text-align:left}
@@ -1107,7 +1107,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
               <div class="ms-filter-bar" aria-label="Search filters">
                 <div class="ms-seg" role="group" aria-label="Content scope">
                   <button type="button" class="is-on" data-ms-adult="1">All content</button>
-                  <button type="button" class="is-adult" data-ms-adult="only">Featured Media</button>
+                  <button type="button" class="is-adult" data-ms-adult="only">福利资源</button>
                   <button type="button" data-ms-adult="0">Regular channels</button>
                 </div>
                 <div class="ms-seg" role="group" aria-label="Type filter">
@@ -1159,7 +1159,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           <div class="stats" aria-label="Index size">
             <div class="stat"><strong id="stat-posts">42.2M+</strong><span>Public posts indexed</span></div>
             <div class="stat"><strong id="stat-chats">140K+</strong><span>Public channels and groups</span></div>
-            <div class="stat"><strong id="stat-adult">66K+</strong><span>Featured Media Channels</span></div>
+            <div class="stat"><strong id="stat-adult">66K+</strong><span>福利资源 channels</span></div>
             <div class="stat"><strong>Milliseconds</strong><span>Live search · Free to use</span></div>
           </div>
           <p class="stat-note" id="stat-note">Data syncs live from the MiaoSou index. Search is free, and the full index is deduplicated and ranked.</p>
@@ -1188,7 +1188,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
             <div class="ms-block-head">
               <div>
                 <h3>Take a look</h3>
-                <p>Curated high-subscriber Chinese channels and groups (featured media channels are included by default; switch at the top)</p>
+                <p>Curated Chinese channels on tech, news, learning, and public resources. 福利资源 stays a search category and is not placed in recommendation slots.</p>
               </div>
               <button class="ms-btn-ghost" id="refresh-picks" type="button">Shuffle</button>
             </div>
@@ -1956,8 +1956,8 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           num: function (s) { return s.replace(/亿/g, "億").replace(/万/g, "萬").replace(/ 成员$/, " 成員").replace(/ 订阅$/, " 訂閱"); }
         },
         "en": {
-          exact: {"群组":"Group","频道":"Channel","🔞 成人":"Featured Media","福利资源":"Featured Media","加载中…":"Loading…","加载更多频道":"Load more channels","加载分类中…":"Loading categories…","搜索结果":"Search results","打开 @miao6bot":"Open @miao6bot"},
-          cats: {"成人":"Featured Media","福利资源":"Featured Media","影视":"Film & TV","资源分享":"Resource sharing","新闻资讯":"News","地区":"Regions","科技数码":"Tech & gadgets","交友聊天":"Chat & friends","生活":"Lifestyle","东南亚全球大事件":"SEA & Global Events","读书学习":"Books & study","游戏":"Gaming","动漫":"Anime","音乐":"Music","编程开发":"Programming"},
+          exact: {"群组":"Group","频道":"Channel","🔞 成人":"福利资源","福利资源":"福利资源","加载中…":"Loading…","加载更多频道":"Load more channels","加载分类中…":"Loading categories…","搜索结果":"Search results","打开 @miao6bot":"Open @miao6bot"},
+          cats: {"成人":"福利资源","福利资源":"福利资源","影视":"Film & TV","资源分享":"Resource sharing","新闻资讯":"News","地区":"Regions","科技数码":"Tech & gadgets","交友聊天":"Chat & friends","生活":"Lifestyle","东南亚全球大事件":"SEA & Global Events","读书学习":"Books & study","游戏":"Gaming","动漫":"Anime","音乐":"Music","编程开发":"Programming"},
           chips: {"电影":"Movies","吃瓜":"Gossip","福利":"Perks","资源":"Resources","新闻":"News","影视":"Film & TV","科技":"Tech","动漫":"Anime","AI":"AI","软件":"Software","网红":"Influencers"},
           rules: [
             [/^「([\s\S]*)」搜索结果$/, "Results for “$1”"],
@@ -1990,8 +1990,8 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           }
         },
         "ja": {
-          exact: {"群组":"グループ","频道":"チャンネル","🔞 成人":"特選メディア","福利资源":"特選メディア","加载中…":"読み込み中…","加载更多频道":"チャンネルをもっと読み込む","加载分类中…":"カテゴリーを読み込み中…","搜索结果":"検索結果"},
-          cats: {"成人":"特選メディア","福利资源":"特選メディア","影视":"映像作品","资源分享":"リソース共有","新闻资讯":"ニュース","地区":"地域","科技数码":"テクノロジー・デジタル","交友聊天":"交流・チャット","生活":"生活","东南亚全球大事件":"東南アジア・世界のニュース","读书学习":"読書・学習","游戏":"ゲーム","动漫":"アニメ","音乐":"音楽","编程开发":"プログラミング"},
+          exact: {"群组":"グループ","频道":"チャンネル","🔞 成人":"福利资源","福利资源":"福利资源","加载中…":"読み込み中…","加载更多频道":"チャンネルをもっと読み込む","加载分类中…":"カテゴリーを読み込み中…","搜索结果":"検索結果"},
+          cats: {"成人":"福利资源","福利资源":"福利资源","影视":"映像作品","资源分享":"リソース共有","新闻资讯":"ニュース","地区":"地域","科技数码":"テクノロジー・デジタル","交友聊天":"交流・チャット","生活":"生活","东南亚全球大事件":"東南アジア・世界のニュース","读书学习":"読書・学習","游戏":"ゲーム","动漫":"アニメ","音乐":"音楽","编程开发":"プログラミング"},
           chips: {"电影":"映画","吃瓜":"ゴシップ","福利":"お得情報","资源":"リソース","新闻":"ニュース","影视":"映像作品","科技":"テクノロジー","动漫":"アニメ","AI":"AI","软件":"ソフトウェア","网红":"インフルエンサー"},
           rules: [
             [/^「([\s\S]*)」搜索结果$/, "「$1」の検索結果"],
@@ -2028,8 +2028,8 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
       }
       function cat(s) { return T.cats[s] || s; }
       function scope(s) {
-        if (lang === "en") return {"仅成人":"Featured Media","福利资源":"Featured Media","常规频道":"Regular channels","全部（含成人）":"All (incl. featured media)","全部（含福利资源）":"All (incl. featured media)"}[s] || s;
-        if (lang === "ja") return {"仅成人":"特選メディア","福利资源":"特選メディア","常规频道":"一般チャンネル","全部（含成人）":"すべて（特選メディアを含む）","全部（含福利资源）":"すべて（特選メディアを含む）"}[s] || s;
+        if (lang === "en") return {"仅成人":"福利资源","福利资源":"福利资源","常规频道":"Regular channels","全部（含成人）":"All (incl. 福利资源)","全部（含福利资源）":"All (incl. 福利资源)"}[s] || s;
+        if (lang === "ja") return {"仅成人":"福利资源","福利资源":"福利资源","常规频道":"一般チャンネル","全部（含成人）":"すべて（福利资源を含む）","全部（含福利资源）":"すべて（福利资源を含む）"}[s] || s;
         return s;
       }
       function tr(s) {
