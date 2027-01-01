@@ -16,10 +16,6 @@
           s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
           document.head.appendChild(s);
         }
-        function schedule() {
-          if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
-          else setTimeout(loadGA, 1);
-        }
         function onInteract() {
           loadGA();
           window.removeEventListener('pointerdown', onInteract);
@@ -29,8 +25,6 @@
         window.addEventListener('pointerdown', onInteract, { passive: true });
         window.addEventListener('keydown', onInteract);
         window.addEventListener('scroll', onInteract, { passive: true });
-        if (document.readyState === 'complete') schedule();
-        else window.addEventListener('load', schedule);
       })();
     </script>
     <meta charset="UTF-8" />
@@ -164,7 +158,7 @@ h3{margin:0 0 8px;font-size:17px;line-height:1.35}
       <section class="section">
         <div class="card">
           <h2>访问与安全提示</h2>
-          <p style="margin:0;font-size:14px;color:var(--ink-2)">1. 本页仅展示 Telegram 公开频道/群组的基础公开信息（数据同步于 2026-12-29），实际内容请以 Telegram 客户端内显示为准。<br />2. 如遇链接无法直接打开，可复制用户名 <strong>@zhujiwiki_info</strong> 到 Telegram 搜索框，或在官方机器人 <strong><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a></strong> 中直接发送频道名检索。<br />3. 如你是该频道管理员并希望更新收录信息或撤下展示，请通过 <a href="https://t.me/miao6bot?start=submit" target="_blank" rel="noopener noreferrer">@miao6bot 提交入口</a> 联系。</p>
+          <p style="margin:0;font-size:14px;color:var(--ink-2)">1. 本页仅展示 Telegram 公开频道/群组的基础公开信息，实际内容请以 Telegram 客户端内显示为准。<br />2. 如遇链接无法直接打开，可复制用户名 <strong>@zhujiwiki_info</strong> 到 Telegram 搜索框，或在官方机器人 <strong><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a></strong> 中直接发送频道名检索。<br />3. 如你是该频道管理员并希望更新收录信息或撤下展示，请通过 <a href="https://t.me/miao6bot?start=submit" target="_blank" rel="noopener noreferrer">@miao6bot 提交入口</a> 联系。</p>
         </div>
       </section>
       <section class="section">

@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
     <!-- Google tag (gtag.js): queue config immediately, fetch gtag.js after load so it does not compete with first paint -->
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -17,10 +18,6 @@
           s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
           document.head.appendChild(s);
         }
-        function schedule() {
-          if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
-          else setTimeout(loadGA, 1);
-        }
         function onInteract() {
           loadGA();
           window.removeEventListener('pointerdown', onInteract);
@@ -30,11 +27,8 @@
         window.addEventListener('pointerdown', onInteract, { passive: true });
         window.addEventListener('keydown', onInteract);
         window.addEventListener('scroll', onInteract, { passive: true });
-        if (document.readyState === 'complete') schedule();
-        else window.addEventListener('load', schedule);
       })();
     </script>
-    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>MiaoSou @miao6bot — 2026 Telegram Chinese Search Bot | Chinese Channels, Groups &amp; Videos</title>
     <meta name="description" content="MiaoSou @miao6bot is a Telegram Chinese search bot. Send a keyword to search public channels, groups, videos, photos, and text, and open the original post. It has indexed 42.2M+ public posts and 140K+ Chinese public channels and groups. Search is free, groups can add it for free, and groups show no third-party ads." />
@@ -1034,7 +1028,7 @@
     /* i18n: on wide desktop the English brand text would otherwise shrink under the nav links */
     @media (min-width: 1201px) { .brand{flex-shrink:0} }
     </style>
-    <script defer src="/assets/search-v2.js?v=20270101-recs"></script>
+    <script defer src="/assets/search-v2.js?v=20270101-allow"></script>
   <style id="changelog-nav-style">@media(min-width:1121px){ .nav-inner{width:min(1320px,calc(100% - 40px));gap:12px} .nav .brand{flex:none} .nav .brand-name,.nav .brand-pill{white-space:nowrap} .nav-links{gap:0;white-space:nowrap} .nav-links a{white-space:nowrap;padding:8px 7px;font-size:13px} .nav-cta{flex:none} } @media(min-width:1121px) and (max-width:1399px){ .nav .brand-pill{display:none} .nav-cta .ms-submit-btn{display:none} } @media(min-width:981px) and (max-width:1120px){ .nav-links,.nav .brand-pill{display:none} .menu-btn{display:inline-flex;margin-left:auto} .nav-cta{margin-left:0} .nav-links.is-open{display:flex;position:absolute;top:calc(var(--nav-h) - 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);flex-direction:column;align-items:stretch;padding:10px 16px 16px;gap:2px} .nav-links a{white-space:nowrap} }</style>
   <style id="compact-footer-style">
 footer.footer.footer-compact{margin-top:36px;padding:30px 0 28px;border-top:1px solid var(--line);color:var(--ink-2);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","PingFang TC","Hiragino Sans","Noto Sans SC",sans-serif;font-size:13px;line-height:1.45;text-align:left}
@@ -1096,10 +1090,11 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
             <h1>Search Telegram Chinese channels and groups right on the web</h1>
             <p class="lead">Covers 140K+ public channels and groups and 42.2M+ public posts. Live results show avatars; click a channel to open it through <strong><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a></strong> in one tap.</p>
             <p class="hint">Send a keyword to <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>, then filter results by video or image. <a href="/telegram-video-search.html">Video search guide</a></p>
+            <p class="define">MiaoSou (秒搜) is <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> and miao6bot.cc: search public channels, groups, videos, images and text, then filter by type. As of 1 January 2027 it indexes 42.2M+ posts.</p>
             <div class="search-wrap">
               <form class="search" id="search-form" role="search">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M20 20l-3.2-3.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-                <input id="q" name="q" type="search" aria-label="Search keyword" placeholder="Type a keyword to search channels and groups live, e.g. 吃瓜, 福利, 影视, 新闻, AI" autocomplete="off" />
+                <input id="q" name="q" type="search" aria-label="Search keyword" placeholder="Any resource can be found. Try a keyword" autocomplete="off" />
                 <button class="ms-clear-btn" id="q-clear" type="button" aria-label="Clear" hidden>&times;</button>
                 <button class="btn btn-blue" id="search-go" type="submit">Live search</button>
               </form>
@@ -1460,7 +1455,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           </div>
           <div class="empty" id="dir-empty">
             <p>No entries match the current filter. Try another keyword, or search the full index in <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a>.</p>
-            <p style="margin-top:14px"><button class="btn btn-blue" id="empty-go" type="button">Search the full index on @miao6bot</button></p>
+            <p style="margin-top:14px"><a class="btn btn-blue" id="empty-go" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">Search the full index on @miao6bot</a></p>
           </div>
         </div>
       </section>
@@ -1588,13 +1583,13 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
             <p>Official beginner tutorial. Follow along once to start searching Chinese Telegram content, and use trending searches and this site to find active Chinese channels.</p>
           </div>
           <div class="guide-grid">
-            <a class="guide-card" href="https://youtu.be/_KDz8LN6Qz8" target="_blank" rel="noopener noreferrer">
+            <div class="guide-card">
               <img src="https://i.ytimg.com/vi/_KDz8LN6Qz8/hqdefault.jpg" alt="Don’t know what to search? MiaoSou /hot trending list + website search video thumbnail" width="480" height="360" loading="lazy" style="width:100%;height:auto;border-radius:14px;margin-bottom:12px" />
               <small>Latest tutorial · 1 min 24 sec</small>
-              <h3>Don’t know what to search? MiaoSou /hot trending list + website search, 3 steps to active Chinese channels | Telegram beginner tutorial @miao6bot</h3>
-              <p>Don’t know what to search? In 84 seconds, learn @miao6bot /hot trending searches, category filters, and “Most subscribers” on this site, and pick active Chinese channels and groups in 3 steps.</p>
-              <span>Watch on YouTube</span>
-            </a>
+              <h3><a href="https://youtu.be/_KDz8LN6Qz8">Don’t know what to search? MiaoSou /hot trending list + website search, 3 steps to active Chinese channels | Telegram beginner tutorial</a> <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a></h3>
+              <p>Don’t know what to search? In 84 seconds, learn <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> /hot trending searches, category filters, and “Most subscribers” on this site, and pick active Chinese channels and groups in 3 steps.</p>
+              <span><a href="https://youtu.be/_KDz8LN6Qz8" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></span>
+            </div>
             <article class="guide-card">
               <small>Video chapters</small>
               <h3>Chapters: /hot trending list and website search tutorial</h3>
@@ -1607,13 +1602,13 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
               </p>
               <span><a href="https://www.youtube.com/@miao6bot" target="_blank" rel="noopener noreferrer">More videos · YouTube @miao6bot</a></span>
             </article>
-            <a class="guide-card" href="https://youtu.be/4MCXi9enR84" target="_blank" rel="noopener noreferrer">
+            <div class="guide-card">
               <img src="https://i.ytimg.com/vi/4MCXi9enR84/hqdefault.jpg" alt="Can’t find Chinese on Telegram? 2026 Telegram beginner search tutorial video thumbnail" width="480" height="360" loading="lazy" style="width:100%;height:auto;border-radius:14px;margin-bottom:12px" />
               <small>Official beginner tutorial · 5 min 33 sec</small>
-              <h3>Can’t find Chinese on Telegram? 2026 Telegram beginner search tutorial: find groups, channels, and videos in 3 steps</h3>
-              <p>Shows switching to Simplified Chinese, telling channels, groups, and bots apart, opening MiaoSou @miao6bot correctly, practicing with real keywords and type filters, and beginner safety and stay-reachable basics.</p>
-              <span>Watch on YouTube</span>
-            </a>
+              <h3><a href="https://youtu.be/4MCXi9enR84">Can’t find Chinese on Telegram? 2026 Telegram beginner search tutorial: find groups, channels, and videos in 3 steps</a></h3>
+              <p>Shows switching to Simplified Chinese, telling channels, groups, and bots apart, opening MiaoSou <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> correctly, practicing with real keywords and type filters, and beginner safety and stay-reachable basics.</p>
+              <span><a href="https://youtu.be/4MCXi9enR84" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></span>
+            </div>
             <article class="guide-card">
               <small>Video chapters</small>
               <h3>Beginner search tutorial chapters</h3>
@@ -1668,30 +1663,30 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
               <p>First distinguish client limits, content filters, expired links, and removed content, then troubleshoot step by step in the official client.</p>
               <span>Read the full guide</span>
             </a>
-            <a class="guide-card" href="/guides/group-owner.html">
+            <div class="guide-card">
               <small>Group owners</small>
-              <h3>TG group owner guide: how to add a free, ad-free Chinese search bot to your group</h3>
-              <p>Add @miao6bot to the group so members can search with a keyword or /s, and confirm the group shows no third-party ads.</p>
+              <h3><a href="/guides/group-owner.html">TG group owner guide: how to add a free, ad-free Chinese search bot to your group</a></h3>
+              <p>Add <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> to the group so members can search with a keyword or /s, and confirm the group shows no third-party ads.</p>
               <span>Read the full guide</span>
-            </a>
-            <a class="guide-card" href="/guides/cn-channel-search-guide.html">
+            </div>
+            <div class="guide-card">
               <small>Search guide</small>
-              <h3>Complete guide to searching Chinese Telegram channels (2026 hands-on edition)</h3>
-              <p>Compares built-in search, the website channel directory, and @miao6bot, with tested keyword combinations, type-filter examples, and ways to judge whether a channel is active and genuine.</p>
+              <h3><a href="/guides/cn-channel-search-guide.html">Complete guide to searching Chinese Telegram channels (2026 hands-on edition)</a></h3>
+              <p>Compares built-in search, the website channel directory, and <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>, with tested keyword combinations, type-filter examples, and ways to judge whether a channel is active and genuine.</p>
               <span>Read the full guide</span>
-            </a>
+            </div>
             <a class="guide-card" href="/guides/telegram-channel-handle-and-id.html">
               <small>Precise lookup</small>
               <h3>How to precisely search a Telegram channel by username, private invite link, or Chinese name?</h3>
               <p>When you remember only part of a Chinese name or username, or an invite link has expired, use the clues you have to find the original channel step by step.</p>
               <span>Read the full guide</span>
             </a>
-            <a class="guide-card" href="/guides/telegram-channel-no-results-fix.html">
+            <div class="guide-card">
               <small>Common troubleshooting</small>
-              <h3>Why can’t Telegram’s built-in search find Chinese channels? 5 practical troubleshooting steps</h3>
-              <p>Check the search box location, keyword wording, sensitive-content filters, and channel status in order, then use @miao6bot to search Chinese content.</p>
+              <h3><a href="/guides/telegram-channel-no-results-fix.html">Why can’t Telegram’s built-in search find Chinese channels? 5 practical troubleshooting steps</a></h3>
+              <p>Check the search box location, keyword wording, sensitive-content filters, and channel status in order, then use <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> to search Chinese content.</p>
               <span>Read the full guide</span>
-            </a>
+            </div>
             <a class="guide-card" href="/guides/telegram-public-groups-directory.html">
               <small>Public groups</small>
               <h3>Curated public Chinese Telegram groups and activity checks (2026 hands-on)</h3>
@@ -1721,12 +1716,12 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
               <p>Explains how to choose a Telegram Chinese search tool by username, five-way filters, original-post links, and in-group use.</p>
               <span>Read the topic</span>
             </a>
-            <a class="guide-card" href="/jisou-alternative.html">
+            <div class="guide-card">
               <small>Why use MiaoSou</small>
-              <h3>Why use MiaoSou to search Chinese content</h3>
-              <p>Open @miao6bot, send a keyword, then filter by video, image, channel, or group. Results open the original post.</p>
+              <h3><a href="/jisou-alternative.html">Why use MiaoSou to search Chinese content</a></h3>
+              <p>Open <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>, send a keyword, then filter by video, image, channel, or group. Results open the original post.</p>
               <span>Read the topic</span>
-            </a>
+            </div>
             <a class="guide-card" href="/telegram-group-search.html">
               <small>Group search</small>
               <h3>How to search Chinese groups and public channels on Telegram</h3>
@@ -1739,12 +1734,12 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
               <p>Collects the bot, announcement channel, search group, navigation, and GitHub guide, and explains how group owners can add it for free.</p>
               <span>Read the topic</span>
             </a>
-            <a class="guide-card" href="/telegram-video-search.html">
+            <div class="guide-card">
               <small>Video search</small>
-              <h3>How to search videos on Telegram? Chinese video search tutorial</h3>
-              <p>Explains why built-in search misses Chinese videos, and how to search with @miao6bot and then filter “Video”.</p>
+              <h3><a href="/telegram-video-search.html">How to search videos on Telegram? Chinese video search tutorial</a></h3>
+              <p>Explains why built-in search misses Chinese videos, and how to search with <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> and then filter “Video”.</p>
               <span>Read the topic</span>
-            </a>
+            </div>
             <a class="guide-card" href="/telegram-channel-search.html">
               <small>Channel search</small>
               <h3>Telegram Chinese channel search: find public channels in 3 steps</h3>
@@ -1757,12 +1752,12 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
               <p>When Telegram global search returns no Chinese results, check each cause, then search with a Chinese keyword.</p>
               <span>Read the topic</span>
             </a>
-            <a class="guide-card" href="/faq.html">
+            <div class="guide-card">
               <small>FAQ</small>
-              <h3>MiaoSou (@miao6bot) FAQ</h3>
+              <h3><a href="/faq.html">MiaoSou FAQ</a> <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a></h3>
               <p>Complete Q&amp;A on Telegram Chinese search, filters, official links, group owner setup, and beginner tutorials.</p>
               <span>Read the topic</span>
-            </a>
+            </div>
           </div>
           <p class="topic-github">Official notes are also available in the <a href="https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot" target="_blank" rel="noopener noreferrer">GitHub guide repository</a> .</p>
         </div>
@@ -1784,7 +1779,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
               <div class="answer">MiaoSou <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> lets you send a Chinese keyword, then filter by channel, group, video, photo, and text, and return to the original post. Confirm the username first. Entry changes follow the official announcement channel @miaosou_notice.</div>
             </article>
             <article class="faq-item">
-              <button type="button" aria-expanded="false"><span>How do I use MiaoSou @miao6bot?</span><span>+</span></button>
+              <button type="button" aria-expanded="false"><span>How do I use MiaoSou?</span><span>+</span></button>
               <div class="answer">Open <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> in Telegram, tap Start, then send a Chinese keyword. You can also type a keyword on this page for a preview search, then jump to the bot to view the matching resources.</div>
             </article>
             <article class="faq-item">
@@ -1883,7 +1878,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
         <p>This page only filters curated entries. For full-index results, send the keyword to the official bot in Telegram. You can copy the keyword first, or copy the search command that works in groups.</p>
         <div class="keyword-box" id="launch-keyword"></div>
         <div class="launch-actions">
-          <button class="btn btn-blue" id="open-bot" type="button">Open @miao6bot</button>
+          <a class="btn btn-blue" id="open-bot" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">Open @miao6bot</a>
           <button class="btn btn-ghost" id="copy-keyword" type="button">Copy keyword</button>
           <button class="btn btn-ghost" id="copy-cmd" type="button">Copy /s keyword</button>
           <button class="btn btn-ghost" id="close-launch" type="button">Close</button>
@@ -1931,7 +1926,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           rules: [
             [/^「([\s\S]*)」搜索结果$/, "「$1」搜尋結果"],
             [/^正在实时检索 14.0 万+ 公开频道与群组…$/, "正在即時檢索 14.0 萬+ 公開頻道與群組…"],
-            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,220 万+ 帖子$/, "網頁庫暫未直接命中該詞，可前往 @miao6bot 檢索全量 4,220 萬+ 貼文"],
+            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,225 万+ 帖子$/, "網頁庫暫未直接命中該詞，可前往 @miao6bot 檢索全量 4,225 萬+ 貼文"],
             [/^共找到 (\d+) 个去重结果 · 范围：(.+) · 点击任意频道查看关注与直达方式$/, function(m){return "共找到 "+m[1]+" 個去重結果 · 範圍："+tw(m[2])+" · 點擊任意頻道查看關注與直達方式";}],
             [/^实时搜索接口暂时繁忙，可直接打开 @miao6bot 搜索$/, "即時搜尋介面暫時繁忙，可直接開啟 @miao6bot 搜尋"],
             [/^(🔞 )?分类浏览：(.+)$/, function(m){return (m[1]||"")+"分類瀏覽："+tw(m[2]);}],
@@ -1946,7 +1941,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
             [/^没有找到直接匹配的频道，但 @miao6bot 支持检索海量帖子、视频与图片。$/, "沒有找到直接匹配的頻道，但 @miao6bot 支援檢索海量貼文、影片與圖片。"],
             [/^网络波动导致网页检索失败，你可以直接前往官方机器人搜索。$/, "網路波動導致網頁檢索失敗，你可以直接前往官方機器人搜尋。"],
             [/^试试切换类型或直接到 @miao6bot 搜索。$/, "試試切換類型或直接到 @miao6bot 搜尋。"],
-            [/^请输入关键词，如：吃瓜、影视、新闻、AI$/, "請輸入關鍵詞，如：吃瓜、影視、新聞、AI"],
+            [/^什么资源都能搜，输入关键词试试$/, "什麼資源都能搜，輸入關鍵詞試試"],
             [/^已复制「([\s\S]*)」，去 @miao6bot 粘贴发送即可$/, "已複製「$1」，去 @miao6bot 貼上傳送即可"],
             [/^请长按频道名复制，在 @miao6bot 发送即可$/, "請長按頻道名複製，在 @miao6bot 傳送即可"],
             [/^在 @miao6bot 中搜索「([\s\S]*)」$/, "在 @miao6bot 中搜尋「$1」"],
@@ -1962,7 +1957,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           rules: [
             [/^「([\s\S]*)」搜索结果$/, "Results for “$1”"],
             [/^正在实时检索 14.0 万+ 公开频道与群组…$/, "Searching 140K+ public channels and groups live…"],
-            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,220 万+ 帖子$/, "No direct match in the web index. Search all 42.2M+ posts on @miao6bot"],
+            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,225 万+ 帖子$/, "No direct match in the web index. Search all 42.2M+ posts on @miao6bot"],
             [/^共找到 (\d+) 个去重结果 · 范围：(.+) · 点击任意频道查看关注与直达方式$/, function(m){return "Found "+m[1]+" unique results · Scope: "+scope(m[2])+" · Click any channel to see how to follow and open it";}],
             [/^实时搜索接口暂时繁忙，可直接打开 @miao6bot 搜索$/, "Live search is temporarily busy. You can open @miao6bot to search directly"],
             [/^(🔞 )?分类浏览：(.+)$/, function(m){return (m[1]||"")+"Browsing category: "+cat(m[2]);}],
@@ -1977,7 +1972,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
             [/^没有找到直接匹配的频道，但 @miao6bot 支持检索海量帖子、视频与图片。$/, "No directly matching channel was found, but @miao6bot can search a huge number of posts, videos, and photos."],
             [/^网络波动导致网页检索失败，你可以直接前往官方机器人搜索。$/, "A network issue caused the web search to fail. You can search directly in the official bot."],
             [/^试试切换类型或直接到 @miao6bot 搜索。$/, "Try switching the type, or search directly on @miao6bot."],
-            [/^请输入关键词，如：吃瓜、影视、新闻、AI$/, "Please enter a keyword, e.g. 吃瓜, 影视, 新闻, AI"],
+            [/^什么资源都能搜，输入关键词试试$/, "Any resource can be found. Try a keyword"],
             [/^已复制「([\s\S]*)」，去 @miao6bot 粘贴发送即可$/, "Copied “$1”. Paste and send it to @miao6bot"],
             [/^请长按频道名复制，在 @miao6bot 发送即可$/, "Long-press the channel name to copy it, then send it to @miao6bot"],
             [/^在 @miao6bot 中搜索「([\s\S]*)」$/, "Search “$1” in @miao6bot"],
@@ -1996,7 +1991,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           rules: [
             [/^「([\s\S]*)」搜索结果$/, "「$1」の検索結果"],
             [/^正在实时检索 14.0 万+ 公开频道与群组…$/, "14.0万+ の公開チャンネルとグループをリアルタイム検索中…"],
-            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,220 万+ 帖子$/, "ウェブ索引ではこの語に直接一致するものがありません。@miao6bot で全 4,220万+ の投稿を検索できます"],
+            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,225 万+ 帖子$/, "ウェブ索引ではこの語に直接一致するものがありません。@miao6bot で全 4,225万+ の投稿を検索できます"],
             [/^共找到 (\d+) 个去重结果 · 范围：(.+) · 点击任意频道查看关注与直达方式$/, function(m){return "重複を除いて "+m[1]+" 件見つかりました · 範囲："+scope(m[2])+" · チャンネルをクリックするとフォローと直接アクセスの方法を確認できます";}],
             [/^实时搜索接口暂时繁忙，可直接打开 @miao6bot 搜索$/, "リアルタイム検索が一時的に混み合っています。@miao6bot を直接開いて検索できます"],
             [/^(🔞 )?分类浏览：(.+)$/, function(m){return (m[1]||"")+"カテゴリー閲覧："+cat(m[2]);}],
@@ -2011,7 +2006,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
             [/^没有找到直接匹配的频道，但 @miao6bot 支持检索海量帖子、视频与图片。$/, "直接一致するチャンネルは見つかりませんでしたが、@miao6bot は大量の投稿、動画、画像を検索できます。"],
             [/^网络波动导致网页检索失败，你可以直接前往官方机器人搜索。$/, "ネットワークの問題でウェブ検索に失敗しました。公式ボットで直接検索できます。"],
             [/^试试切换类型或直接到 @miao6bot 搜索。$/, "種類を切り替えるか、@miao6bot で直接検索してみてください。"],
-            [/^请输入关键词，如：吃瓜、影视、新闻、AI$/, "キーワードを入力してください（例：吃瓜、影视、新闻、AI）"],
+            [/^什么资源都能搜，输入关键词试试$/, "どんな資料でも検索できます。キーワードを入力"],
             [/^已复制「([\s\S]*)」，去 @miao6bot 粘贴发送即可$/, "「$1」をコピーしました。@miao6bot に貼り付けて送信してください"],
             [/^请长按频道名复制，在 @miao6bot 发送即可$/, "チャンネル名を長押ししてコピーし、@miao6bot に送信してください"],
             [/^在 @miao6bot 中搜索「([\s\S]*)」$/, "@miao6bot で「$1」を検索"],

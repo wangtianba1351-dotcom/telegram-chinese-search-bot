@@ -16,10 +16,6 @@
           s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
           document.head.appendChild(s);
         }
-        function schedule() {
-          if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
-          else setTimeout(loadGA, 1);
-        }
         function onInteract() {
           loadGA();
           window.removeEventListener('pointerdown', onInteract);
@@ -29,8 +25,6 @@
         window.addEventListener('pointerdown', onInteract, { passive: true });
         window.addEventListener('keydown', onInteract);
         window.addEventListener('scroll', onInteract, { passive: true });
-        if (document.readyState === 'complete') schedule();
-        else window.addEventListener('load', schedule);
       })();
     </script>
     <meta charset="UTF-8" />
@@ -146,7 +140,7 @@ h3{margin:0 0 8px;font-size:17px;line-height:1.35}
         <div class="hero-card">
           <div class="crumb"><a href="/">秒搜首页</a><span>/</span><span>Telegram 频道分类目录</span></div>
           <h1>Telegram 频道分类目录</h1>
-          <p class="lead">精选 21 个热门分类、258 个高活跃非成人公开频道与群组。点击分类查看完整清单，或使用 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 搜索全库 14.0 万+ 频道。</p>
+          <p class="lead">精选 21 个热门分类、258 个高活跃常规公开频道与群组。点击分类查看完整清单，或使用 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 搜索全库 14.0 万+ 频道。</p>
           <div style="display:flex;gap:10px;flex-wrap:wrap">
             <a class="btn btn-blue" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">打开 @miao6bot</a>
             <a class="btn btn-ghost" href="https://t.me/miao6bot?start=submit" target="_blank" rel="noopener noreferrer">➕ 免费提交频道收录</a>

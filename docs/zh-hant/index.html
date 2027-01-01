@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="zh-Hant">
   <head>
+    <meta charset="UTF-8" />
     <!-- Google tag (gtag.js): queue config immediately, fetch gtag.js after load so it does not compete with first paint -->
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -17,10 +18,6 @@
           s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
           document.head.appendChild(s);
         }
-        function schedule() {
-          if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
-          else setTimeout(loadGA, 1);
-        }
         function onInteract() {
           loadGA();
           window.removeEventListener('pointerdown', onInteract);
@@ -30,14 +27,11 @@
         window.addEventListener('pointerdown', onInteract, { passive: true });
         window.addEventListener('keydown', onInteract);
         window.addEventListener('scroll', onInteract, { passive: true });
-        if (document.readyState === 'complete') schedule();
-        else window.addEventListener('load', schedule);
       })();
     </script>
-    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>秒搜 @miao6bot — 2026 Telegram 中文搜尋機器人 | 紙飛機中文頻道群組影片檢索</title>
-    <meta name="description" content="秒搜 @miao6bot 是 Telegram 中文搜尋機器人。傳送關鍵詞即可檢索公開頻道、群組、影片、圖片和文字，結果直達原帖。已收錄 4,220 萬+ 公開貼文、14.0 萬+ 中文公開頻道與群組。搜尋免費，群組可免費接入，群內不插第三方廣告。" />
+    <meta name="description" content="秒搜 @miao6bot 是 Telegram 中文搜尋機器人。傳送關鍵詞即可檢索公開頻道、群組、影片、圖片和文字，結果直達原帖。已收錄 4,225 萬+ 公開貼文、14.0 萬+ 中文公開頻道與群組。搜尋免費，群組可免費接入，群內不插第三方廣告。" />
     <meta name="robots" content="index,follow" />
     <link rel="canonical" href="https://miao6bot.cc/zh-hant/" />
     <link rel="alternate" hreflang="zh-Hans" href="https://miao6bot.cc/" />
@@ -89,7 +83,7 @@
         "operatingSystem": "Telegram",
         "url": "https://miao6bot.cc/",
         "installUrl": "https://t.me/miao6bot?start=web",
-        "description": "秒搜（@miao6bot）是免費開放的 Telegram 中文群組、頻道與資源搜尋引擎，截至 2026 年 12 月已收錄 4,220 萬+ 公開貼文與 14.0 萬+ 中文公開頻道及群組，支援頻道、群組、影片、圖片、文字五維篩選，結果直達原帖。",
+        "description": "秒搜（@miao6bot）是免費開放的 Telegram 中文群組、頻道與資源搜尋引擎，截至 2026 年 12 月已收錄 4,225 萬+ 公開貼文與 14.0 萬+ 中文公開頻道及群組，支援頻道、群組、影片、圖片、文字五維篩選，結果直達原帖。",
         "inLanguage": "zh-Hant",
         "offers": {
           "@type": "Offer",
@@ -321,7 +315,7 @@
         "alternateName": ["@miao6bot", "MiaoSou"],
         "url": "https://miao6bot.cc/",
         "logo": "https://miao6bot.cc/miaosou-mark.jpg",
-        "description": "面向中文使用者的 Telegram 群組、頻道與資源搜尋引擎，已收錄 4,220 萬+ 公開貼文與 14.0 萬+ 中文公開頻道及群組，免費開放使用。",
+        "description": "面向中文使用者的 Telegram 群組、頻道與資源搜尋引擎，已收錄 4,225 萬+ 公開貼文與 14.0 萬+ 中文公開頻道及群組，免費開放使用。",
         "sameAs": [
           "https://t.me/miao6bot?start=web",
           "https://x.com/miao6bot",
@@ -1032,7 +1026,7 @@
 #discover, #notice, #directory, #owners, #howto, #compare, #video-tutorial, #guides, #topics, #faq, .footer { content-visibility: auto; contain-intrinsic-size: auto 900px; }
 .ms-lang-sw{display:inline-flex;align-items:center;gap:2px;background:#fff;border:1px solid rgba(29,29,31,.12);border-radius:999px;padding:2px 4px;font-size:12px}.ms-lang-sw a,.ms-lang-sw span{padding:3px 7px;border-radius:999px;color:rgba(29,29,31,.72);font-weight:600;text-decoration:none;white-space:nowrap}.ms-lang-sw a:hover{background:rgba(0,113,227,.08);color:#0071e3}.ms-lang-sw .active{background:#0071e3;color:#fff}
     </style>
-    <script defer src="/assets/search-v2.js?v=20270101-recs"></script>
+    <script defer src="/assets/search-v2.js?v=20270101-allow"></script>
   <style id="changelog-nav-style">@media(min-width:1121px){ .nav-inner{width:min(1320px,calc(100% - 40px));gap:12px} .nav .brand{flex:none} .nav .brand-name,.nav .brand-pill{white-space:nowrap} .nav-links{gap:0;white-space:nowrap} .nav-links a{white-space:nowrap;padding:8px 7px;font-size:13px} .nav-cta{flex:none} } @media(min-width:1121px) and (max-width:1399px){ .nav .brand-pill{display:none} .nav-cta .ms-submit-btn{display:none} } @media(min-width:981px) and (max-width:1120px){ .nav-links,.nav .brand-pill{display:none} .menu-btn{display:inline-flex;margin-left:auto} .nav-cta{margin-left:0} .nav-links.is-open{display:flex;position:absolute;top:calc(var(--nav-h) - 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);flex-direction:column;align-items:stretch;padding:10px 16px 16px;gap:2px} .nav-links a{white-space:nowrap} }</style>
   <style id="compact-footer-style">
 footer.footer.footer-compact{margin-top:36px;padding:30px 0 28px;border-top:1px solid var(--line);color:var(--ink-2);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","PingFang TC","Hiragino Sans","Noto Sans SC",sans-serif;font-size:13px;line-height:1.45;text-align:left}
@@ -1092,12 +1086,13 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
             <div class="hero-logo"><img src="/assets/miaosou-mark-176.svg" alt="秒搜品牌標誌" width="88" height="88" fetchpriority="high" decoding="async" /></div>
             <div class="kicker">秒搜 · <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> · 即時頻道索引</div>
             <h1>在網頁直接搜 Telegram 中文頻道與群組</h1>
-            <p class="lead">覆蓋 14.0 萬+ 公開頻道與群組、4,220 萬+ 公開貼文。即時檢索帶頭像展示，點擊頻道透過 <strong><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a></strong> 一鍵直達。</p>
+            <p class="lead">覆蓋 14.0 萬+ 公開頻道與群組、4,225 萬+ 公開貼文。即時檢索帶頭像展示，點擊頻道透過 <strong><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a></strong> 一鍵直達。</p>
             <p class="hint">向 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> 傳送關鍵詞，再按「影片」或「圖片」篩選結果。<a href="/telegram-video-search.html">影片搜尋說明</a></p>
+            <p class="define">秒搜（MiaoSou）即<a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>與miao6bot.cc，可檢索公開頻道、群組、影片、圖片和文字並篩選。2027年1月1日收錄4,225萬+貼文。</p>
             <div class="search-wrap">
               <form class="search" id="search-form" role="search">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M20 20l-3.2-3.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-                <input id="q" name="q" type="search" aria-label="搜尋關鍵詞" placeholder="輸入關鍵詞即時搜尋頻道、群組，如：吃瓜、福利、影視、新聞、AI" autocomplete="off" />
+                <input id="q" name="q" type="search" aria-label="搜尋關鍵詞" placeholder="什麼資源都能搜，輸入關鍵詞試試" autocomplete="off" />
                 <button class="ms-clear-btn" id="q-clear" type="button" aria-label="清空" hidden>&times;</button>
                 <button class="btn btn-blue" id="search-go" type="submit">即時搜尋</button>
               </form>
@@ -1155,7 +1150,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           </div>
 
           <div class="stats" aria-label="收錄規模">
-            <div class="stat"><strong id="stat-posts">4,220萬+</strong><span>收錄公開貼文</span></div>
+            <div class="stat"><strong id="stat-posts">4,225萬+</strong><span>收錄公開貼文</span></div>
             <div class="stat"><strong id="stat-chats">14.0萬+</strong><span>公開頻道與群組</span></div>
             <div class="stat"><strong id="stat-adult">6.6萬+</strong><span>福利資源頻道</span></div>
             <div class="stat"><strong>毫秒級</strong><span>即時檢索 · 免費使用</span></div>
@@ -1458,7 +1453,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           </div>
           <div class="empty" id="dir-empty">
             <p>當前篩選沒有匹配的入口。可以換一個關鍵詞，或直接到 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 搜尋全庫。</p>
-            <p style="margin-top:14px"><button class="btn btn-blue" id="empty-go" type="button">去 @miao6bot 搜尋全庫</button></p>
+            <p style="margin-top:14px"><a class="btn btn-blue" id="empty-go" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">去 @miao6bot 搜尋全庫</a></p>
           </div>
         </div>
       </section>
@@ -1536,7 +1531,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
         <div class="shell">
           <div class="section-head">
             <h2>2026 Telegram 中文搜尋機器人客觀對比</h2>
-            <p>秒搜（<a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a>）是免費開放的 Telegram 中文群組、頻道與資源搜尋引擎，截至 2026 年 12 月已收錄 4,220 萬+ 公開貼文與 14.0 萬+ 中文公開群組及頻道。下表僅按公開可核對維度對比，第三方機器人具體規則以各自最新官方頁面為準。</p>
+            <p>秒搜（<a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a>）是免費開放的 Telegram 中文群組、頻道與資源搜尋引擎，截至 2026 年 12 月已收錄 4,225 萬+ 公開貼文與 14.0 萬+ 中文公開群組及頻道。下表僅按公開可核對維度對比，第三方機器人具體規則以各自最新官方頁面為準。</p>
           </div>
           <div class="compare-card">
             <table class="compare-table">
@@ -1555,7 +1550,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
                 </tr>
                 <tr>
                   <th scope="row">中文索引規模</th>
-                  <td>4,220 萬+ 公開貼文、14.0 萬+ 中文公開頻道與群組</td>
+                  <td>4,225 萬+ 公開貼文、14.0 萬+ 中文公開頻道與群組</td>
                   <td>各自獨立收錄池</td>
                 </tr>
                 <tr>
@@ -1586,13 +1581,13 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
             <p>官方新手教程，跟著畫面操作一遍就能上手 Telegram 中文搜尋，並用熱搜榜和官網找到活躍中文頻道。</p>
           </div>
           <div class="guide-grid">
-            <a class="guide-card" href="https://youtu.be/_KDz8LN6Qz8" target="_blank" rel="noopener noreferrer">
+            <div class="guide-card">
               <img src="https://i.ytimg.com/vi/_KDz8LN6Qz8/hqdefault.jpg" alt="不知道搜什麼關鍵詞？秒搜 /hot 熱搜榜 + 官網搜尋影片封面" width="480" height="360" loading="lazy" style="width:100%;height:auto;border-radius:14px;margin-bottom:12px" />
               <small>最新教程 · 1 分 24 秒</small>
-              <h3>不知道搜什麼關鍵詞？秒搜 /hot 熱搜榜 + 官網搜尋，3 步找到活躍中文頻道｜Telegram 新手教程 @miao6bot</h3>
-              <p>不知道搜什麼關鍵詞？84 秒學會用 @miao6bot /hot 熱搜榜、分類篩選和官網「訂閱最多」，3 步挑出活躍中文頻道與群組。</p>
-              <span>在 YouTube 觀看</span>
-            </a>
+              <h3><a href="https://youtu.be/_KDz8LN6Qz8">不知道搜什麼關鍵詞？秒搜 /hot 熱搜榜 + 官網搜尋，3 步找到活躍中文頻道｜Telegram 新手教程</a> <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a></h3>
+              <p>不知道搜什麼關鍵詞？84 秒學會用 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> /hot 熱搜榜、分類篩選和官網「訂閱最多」，3 步挑出活躍中文頻道與群組。</p>
+              <span><a href="https://youtu.be/_KDz8LN6Qz8" target="_blank" rel="noopener noreferrer">在 YouTube 觀看</a></span>
+            </div>
             <article class="guide-card">
               <small>影片章節</small>
               <h3>/hot 熱搜榜與官網搜尋教程章節</h3>
@@ -1605,13 +1600,13 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
               </p>
               <span><a href="https://www.youtube.com/@miao6bot" target="_blank" rel="noopener noreferrer">更多影片 · YouTube @miao6bot</a></span>
             </article>
-            <a class="guide-card" href="https://youtu.be/4MCXi9enR84" target="_blank" rel="noopener noreferrer">
+            <div class="guide-card">
               <img src="https://i.ytimg.com/vi/4MCXi9enR84/hqdefault.jpg" alt="紙飛機搜不到中文？2026 Telegram 萌新搜尋教程影片封面" width="480" height="360" loading="lazy" style="width:100%;height:auto;border-radius:14px;margin-bottom:12px" />
               <small>官方萌新教程 · 5 分 33 秒</small>
-              <h3>紙飛機搜不到中文？2026 Telegram 萌新搜尋教程：3步學會找群、找頻道、找影片</h3>
-              <p>演示切換簡體中文、分清頻道/群組/機器人、正確開啟秒搜 @miao6bot、用真實關鍵詞實操並按類型篩選，以及新手防坑與防失聯底線。</p>
-              <span>在 YouTube 觀看</span>
-            </a>
+              <h3><a href="https://youtu.be/4MCXi9enR84">紙飛機搜不到中文？2026 Telegram 萌新搜尋教程：3步學會找群、找頻道、找影片</a></h3>
+              <p>演示切換簡體中文、分清頻道/群組/機器人、正確開啟秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>、用真實關鍵詞實操並按類型篩選，以及新手防坑與防失聯底線。</p>
+              <span><a href="https://youtu.be/4MCXi9enR84" target="_blank" rel="noopener noreferrer">在 YouTube 觀看</a></span>
+            </div>
             <article class="guide-card">
               <small>影片章節</small>
               <h3>萌新搜尋教程章節</h3>
@@ -1666,30 +1661,30 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
               <p>先分清客戶端限制、內容過濾、連結失效和內容被移除，再按官方客戶端逐步排查。</p>
               <span>閱讀全文</span>
             </a>
-            <a class="guide-card" href="/guides/group-owner.html">
+            <div class="guide-card">
               <small>群主合作</small>
-              <h3>TG 群主指南：如何免費給自己的群接入無廣告中文搜尋機器人</h3>
-              <p>把 @miao6bot 加入群組，讓成員用關鍵詞或 /s 搜尋，並確認群內不插播第三方廣告。</p>
-              <span>閱讀全文</span>
-            </a>
-            <a class="guide-card" href="/guides/cn-channel-search-guide.html">
+              <h3><a href="/guides/group-owner.html">TG 群主指南：如何免費給自己的群接入無廣告中文搜尋機器人</a></h3>
+              <p>把 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> 加入群組，讓成員用關鍵詞或 /s 搜尋，並確認群內不插播第三方廣告。</p>
+              <span><a href="/guides/group-owner.html">閱讀全文</a></span>
+            </div>
+            <div class="guide-card">
               <small>搜尋指南</small>
-              <h3>Telegram 中文頻道搜尋完整指南（2026 實操版）</h3>
-              <p>對比自帶搜尋、官網頻道目錄和 @miao6bot，附關鍵片語合、類型篩選的實測示例，以及判斷頻道是否活躍真實的方法。</p>
-              <span>閱讀全文</span>
-            </a>
+              <h3><a href="/guides/cn-channel-search-guide.html">Telegram 中文頻道搜尋完整指南（2026 實操版）</a></h3>
+              <p>對比自帶搜尋、官網頻道目錄和 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>，附關鍵片語合、類型篩選的實測示例，以及判斷頻道是否活躍真實的方法。</p>
+              <span><a href="/guides/cn-channel-search-guide.html">閱讀全文</a></span>
+            </div>
             <a class="guide-card" href="/guides/telegram-channel-handle-and-id.html">
               <small>精準查詢</small>
               <h3>Telegram 頻道使用者名稱、私有邀請鏈與中文名怎麼精準搜？</h3>
               <p>只記得一半中文名、部分使用者名稱，或邀請連結已失效時，按手裡的線索一步步找回原來的頻道。</p>
               <span>閱讀全文</span>
             </a>
-            <a class="guide-card" href="/guides/telegram-channel-no-results-fix.html">
+            <div class="guide-card">
               <small>常見排查</small>
-              <h3>為什麼 Telegram 內建搜尋找不到中文頻道？5 個實操排查步驟</h3>
-              <p>依次檢查搜尋框位置、關鍵詞寫法、敏感內容過濾和頻道狀態，再用 @miao6bot 按中文內容檢索。</p>
-              <span>閱讀全文</span>
-            </a>
+              <h3><a href="/guides/telegram-channel-no-results-fix.html">為什麼 Telegram 內建搜尋找不到中文頻道？5 個實操排查步驟</a></h3>
+              <p>依次檢查搜尋框位置、關鍵詞寫法、敏感內容過濾和頻道狀態，再用 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> 按中文內容檢索。</p>
+              <span><a href="/guides/telegram-channel-no-results-fix.html">閱讀全文</a></span>
+            </div>
             <a class="guide-card" href="/guides/telegram-public-groups-directory.html">
               <small>公開群組</small>
               <h3>Telegram 公開中文群組精選與活躍度鑑別指南（2026 實測）</h3>
@@ -1719,12 +1714,12 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
               <p>按使用者名稱、五維篩選、原帖跳轉和群內用法，說明怎樣選擇 TG 中文搜尋工具。</p>
               <span>閱讀專題</span>
             </a>
-            <a class="guide-card" href="/jisou-alternative.html">
+            <div class="guide-card">
               <small>為什麼使用秒搜</small>
-              <h3>為什麼使用秒搜來搜尋中文內容</h3>
-              <p>開啟 @miao6bot 傳送關鍵詞，再按影片、圖片、頻道或群組篩選，結果直達原帖。</p>
-              <span>閱讀專題</span>
-            </a>
+              <h3><a href="/jisou-alternative.html">為什麼使用秒搜來搜尋中文內容</a></h3>
+              <p>開啟 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> 傳送關鍵詞，再按影片、圖片、頻道或群組篩選，結果直達原帖。</p>
+              <span><a href="/jisou-alternative.html">閱讀專題</a></span>
+            </div>
             <a class="guide-card" href="/telegram-group-search.html">
               <small>群組搜尋</small>
               <h3>Telegram 怎麼搜尋中文群組和公開頻道</h3>
@@ -1737,12 +1732,12 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
               <p>彙總機器人、公告頻道、搜尋群、導航和 GitHub 指南，並說明群主如何免費接入。</p>
               <span>閱讀專題</span>
             </a>
-            <a class="guide-card" href="/telegram-video-search.html">
+            <div class="guide-card">
               <small>影片搜尋</small>
-              <h3>Telegram 怎麼搜影片？紙飛機中文影片搜尋教程</h3>
-              <p>說明自帶搜尋為什麼找不到中文影片，以及怎樣用 @miao6bot 搜尋後篩選「影片」。</p>
-              <span>閱讀專題</span>
-            </a>
+              <h3><a href="/telegram-video-search.html">Telegram 怎麼搜影片？紙飛機中文影片搜尋教程</a></h3>
+              <p>說明自帶搜尋為什麼找不到中文影片，以及怎樣用 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> 搜尋後篩選「影片」。</p>
+              <span><a href="/telegram-video-search.html">閱讀專題</a></span>
+            </div>
             <a class="guide-card" href="/telegram-channel-search.html">
               <small>頻道搜尋</small>
               <h3>Telegram 中文頻道搜尋：3 步找到公開頻道</h3>
@@ -1755,12 +1750,12 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
               <p>紙飛機全域性搜尋沒有中文結果時，逐項排查原因，再用中文關鍵詞搜尋。</p>
               <span>閱讀專題</span>
             </a>
-            <a class="guide-card" href="/faq.html">
+            <div class="guide-card">
               <small>常見問題</small>
-              <h3>秒搜（@miao6bot）常見問題 FAQ</h3>
+              <h3><a href="/faq.html">秒搜常見問題 FAQ</a> <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a></h3>
               <p>Telegram 中文搜尋、篩選、官方入口、群主接入和新手教程的完整問答。</p>
-              <span>閱讀專題</span>
-            </a>
+              <span><a href="/faq.html">閱讀專題</a></span>
+            </div>
           </div>
           <p class="topic-github">官方說明也可在 <a href="https://github.com/wangtianba1351-dotcom/telegram-chinese-search-bot" target="_blank" rel="noopener noreferrer">GitHub 指南倉庫</a> 查閱。</p>
         </div>
@@ -1782,7 +1777,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
               <div class="answer">秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 支援直接傳送中文關鍵詞，並按頻道、群組、影片、圖片和文字篩選，結果可回到原帖。先確認使用者名稱，再開始搜尋。入口變更以官方公告頻道 @miaosou_notice 為準。</div>
             </article>
             <article class="faq-item">
-              <button type="button" aria-expanded="false"><span>秒搜 @miao6bot 怎麼使用？</span><span>+</span></button>
+              <button type="button" aria-expanded="false"><span>秒搜怎麼使用？</span><span>+</span></button>
               <div class="answer">在 Telegram 開啟 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a>，點擊開始，然後傳送中文關鍵詞。也可以在本頁輸入關鍵詞做預覽搜尋，再跳轉到機器人檢視對應資源。</div>
             </article>
             <article class="faq-item">
@@ -1881,7 +1876,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
         <p>本頁只篩選精選入口。全庫結果請在 Telegram 裡發給官方機器人。可先複製關鍵詞，或複製群內可用的搜尋指令。</p>
         <div class="keyword-box" id="launch-keyword"></div>
         <div class="launch-actions">
-          <button class="btn btn-blue" id="open-bot" type="button">開啟 @miao6bot</button>
+          <a class="btn btn-blue" id="open-bot" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">開啟 @miao6bot</a>
           <button class="btn btn-ghost" id="copy-keyword" type="button">複製關鍵詞</button>
           <button class="btn btn-ghost" id="copy-cmd" type="button">複製 /s 關鍵詞</button>
           <button class="btn btn-ghost" id="close-launch" type="button">關閉</button>
@@ -1929,7 +1924,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           rules: [
             [/^「([\s\S]*)」搜索结果$/, "「$1」搜尋結果"],
             [/^正在实时检索 14.0 万+ 公开频道与群组…$/, "正在即時檢索 14.0 萬+ 公開頻道與群組…"],
-            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,220 万+ 帖子$/, "網頁庫暫未直接命中該詞，可前往 @miao6bot 檢索全量 4,220 萬+ 貼文"],
+            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,225 万+ 帖子$/, "網頁庫暫未直接命中該詞，可前往 @miao6bot 檢索全量 4,225 萬+ 貼文"],
             [/^共找到 (\d+) 个去重结果 · 范围：(.+) · 点击任意频道查看关注与直达方式$/, function(m){return "共找到 "+m[1]+" 個去重結果 · 範圍："+tw(m[2])+" · 點擊任意頻道查看關注與直達方式";}],
             [/^实时搜索接口暂时繁忙，可直接打开 @miao6bot 搜索$/, "即時搜尋介面暫時繁忙，可直接開啟 @miao6bot 搜尋"],
             [/^(🔞 )?分类浏览：(.+)$/, function(m){return (m[1]||"")+"分類瀏覽："+tw(m[2]);}],
@@ -1944,7 +1939,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
             [/^没有找到直接匹配的频道，但 @miao6bot 支持检索海量帖子、视频与图片。$/, "沒有找到直接匹配的頻道，但 @miao6bot 支援檢索海量貼文、影片與圖片。"],
             [/^网络波动导致网页检索失败，你可以直接前往官方机器人搜索。$/, "網路波動導致網頁檢索失敗，你可以直接前往官方機器人搜尋。"],
             [/^试试切换类型或直接到 @miao6bot 搜索。$/, "試試切換類型或直接到 @miao6bot 搜尋。"],
-            [/^请输入关键词，如：吃瓜、影视、新闻、AI$/, "請輸入關鍵詞，如：吃瓜、影視、新聞、AI"],
+            [/^什么资源都能搜，输入关键词试试$/, "什麼資源都能搜，輸入關鍵詞試試"],
             [/^已复制「([\s\S]*)」，去 @miao6bot 粘贴发送即可$/, "已複製「$1」，去 @miao6bot 貼上傳送即可"],
             [/^请长按频道名复制，在 @miao6bot 发送即可$/, "請長按頻道名複製，在 @miao6bot 傳送即可"],
             [/^在 @miao6bot 中搜索「([\s\S]*)」$/, "在 @miao6bot 中搜尋「$1」"],
@@ -1960,7 +1955,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           rules: [
             [/^「([\s\S]*)」搜索结果$/, "Results for “$1”"],
             [/^正在实时检索 14.0 万+ 公开频道与群组…$/, "Searching 140K+ public channels and groups live…"],
-            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,220 万+ 帖子$/, "No direct match in the web index. Search all 42.2M+ posts on @miao6bot"],
+            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,225 万+ 帖子$/, "No direct match in the web index. Search all 42.2M+ posts on @miao6bot"],
             [/^共找到 (\d+) 个去重结果 · 范围：(.+) · 点击任意频道查看关注与直达方式$/, function(m){return "Found "+m[1]+" unique results · Scope: "+scope(m[2])+" · Click any channel to see how to follow and open it";}],
             [/^实时搜索接口暂时繁忙，可直接打开 @miao6bot 搜索$/, "Live search is temporarily busy. You can open @miao6bot to search directly"],
             [/^(🔞 )?分类浏览：(.+)$/, function(m){return (m[1]||"")+"Browsing category: "+cat(m[2]);}],
@@ -1975,7 +1970,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
             [/^没有找到直接匹配的频道，但 @miao6bot 支持检索海量帖子、视频与图片。$/, "No directly matching channel was found, but @miao6bot can search a huge number of posts, videos, and photos."],
             [/^网络波动导致网页检索失败，你可以直接前往官方机器人搜索。$/, "A network issue caused the web search to fail. You can search directly in the official bot."],
             [/^试试切换类型或直接到 @miao6bot 搜索。$/, "Try switching the type, or search directly on @miao6bot."],
-            [/^请输入关键词，如：吃瓜、影视、新闻、AI$/, "Please enter a keyword, e.g. 吃瓜, 影视, 新闻, AI"],
+            [/^什么资源都能搜，输入关键词试试$/, "Any resource can be found. Try a keyword"],
             [/^已复制「([\s\S]*)」，去 @miao6bot 粘贴发送即可$/, "Copied “$1”. Paste and send it to @miao6bot"],
             [/^请长按频道名复制，在 @miao6bot 发送即可$/, "Long-press the channel name to copy it, then send it to @miao6bot"],
             [/^在 @miao6bot 中搜索「([\s\S]*)」$/, "Search “$1” in @miao6bot"],
@@ -1994,7 +1989,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
           rules: [
             [/^「([\s\S]*)」搜索结果$/, "「$1」の検索結果"],
             [/^正在实时检索 14.0 万+ 公开频道与群组…$/, "14.0万+ の公開チャンネルとグループをリアルタイム検索中…"],
-            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,220 万+ 帖子$/, "ウェブ索引ではこの語に直接一致するものがありません。@miao6bot で全 4,220万+ の投稿を検索できます"],
+            [/^网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,225 万+ 帖子$/, "ウェブ索引ではこの語に直接一致するものがありません。@miao6bot で全 4,225万+ の投稿を検索できます"],
             [/^共找到 (\d+) 个去重结果 · 范围：(.+) · 点击任意频道查看关注与直达方式$/, function(m){return "重複を除いて "+m[1]+" 件見つかりました · 範囲："+scope(m[2])+" · チャンネルをクリックするとフォローと直接アクセスの方法を確認できます";}],
             [/^实时搜索接口暂时繁忙，可直接打开 @miao6bot 搜索$/, "リアルタイム検索が一時的に混み合っています。@miao6bot を直接開いて検索できます"],
             [/^(🔞 )?分类浏览：(.+)$/, function(m){return (m[1]||"")+"カテゴリー閲覧："+cat(m[2]);}],
@@ -2009,7 +2004,7 @@ footer.footer.footer-compact .footer-grid{grid-template-columns:minmax(0,1fr)}
             [/^没有找到直接匹配的频道，但 @miao6bot 支持检索海量帖子、视频与图片。$/, "直接一致するチャンネルは見つかりませんでしたが、@miao6bot は大量の投稿、動画、画像を検索できます。"],
             [/^网络波动导致网页检索失败，你可以直接前往官方机器人搜索。$/, "ネットワークの問題でウェブ検索に失敗しました。公式ボットで直接検索できます。"],
             [/^试试切换类型或直接到 @miao6bot 搜索。$/, "種類を切り替えるか、@miao6bot で直接検索してみてください。"],
-            [/^请输入关键词，如：吃瓜、影视、新闻、AI$/, "キーワードを入力してください（例：吃瓜、影视、新闻、AI）"],
+            [/^什么资源都能搜，输入关键词试试$/, "どんな資料でも検索できます。キーワードを入力"],
             [/^已复制「([\s\S]*)」，去 @miao6bot 粘贴发送即可$/, "「$1」をコピーしました。@miao6bot に貼り付けて送信してください"],
             [/^请长按频道名复制，在 @miao6bot 发送即可$/, "チャンネル名を長押ししてコピーし、@miao6bot に送信してください"],
             [/^在 @miao6bot 中搜索「([\s\S]*)」$/, "@miao6bot で「$1」を検索"],

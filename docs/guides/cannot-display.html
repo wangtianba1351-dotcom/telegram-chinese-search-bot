@@ -16,10 +16,6 @@
           s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
           document.head.appendChild(s);
         }
-        function schedule() {
-          if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2500 });
-          else setTimeout(loadGA, 1);
-        }
         function onInteract() {
           loadGA();
           window.removeEventListener('pointerdown', onInteract);
@@ -29,8 +25,6 @@
         window.addEventListener('pointerdown', onInteract, { passive: true });
         window.addEventListener('keydown', onInteract);
         window.addEventListener('scroll', onInteract, { passive: true });
-        if (document.readyState === 'complete') schedule();
-        else window.addEventListener('load', schedule);
       })();
     </script>
     <meta charset="UTF-8" />
@@ -187,7 +181,7 @@
           <strong>问题解决后，还是找不到想看的内容？</strong>
           <ul>
             <li><a href="/guides/telegram-soupian-guide.html">刚注册纸飞机找不到片？3 步电报搜片、找福利频道教程</a></li>
-            <li><a href="/guides/telegram-fuli-channel-safety-guide.html">加入福利群前必看：电报福利频道真假鉴别与吃瓜防骗指南</a></li>
+            <li><a href="/guides/telegram-fuli-channel-safety-guide.html">加入福利群前必看：电报福利频道真假鉴别与防骗指南</a></li>
           </ul>
         </div>
         <div class="reader-cta">

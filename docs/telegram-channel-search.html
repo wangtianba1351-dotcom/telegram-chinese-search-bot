@@ -16,10 +16,6 @@
           s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
           document.head.appendChild(s);
         }
-        function schedule() {
-          if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2500 });
-          else setTimeout(loadGA, 1);
-        }
         function onInteract() {
           loadGA();
           window.removeEventListener('pointerdown', onInteract);
@@ -29,8 +25,6 @@
         window.addEventListener('pointerdown', onInteract, { passive: true });
         window.addEventListener('keydown', onInteract);
         window.addEventListener('scroll', onInteract, { passive: true });
-        if (document.readyState === 'complete') schedule();
-        else window.addEventListener('load', schedule);
       })();
     </script>
     <meta charset="UTF-8" />
@@ -198,6 +192,7 @@
         <p class="crumb"><a href="/">首页</a> / 中文频道搜索</p>
         <h1>2026 Telegram 中文频道大全与搜频道方法：3 步找到高质量公开频道</h1>
         <p class="meta">更新于 2026 年 12 月 26 日 · 秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 指南</p>
+        <p class="define">秒搜（MiaoSou）即<a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>与miao6bot.cc，可检索公开频道、群组、视频、图片和文字并筛选。2027年1月1日收录4,225万+帖子。</p>
 <p>想找 Telegram 中文频道，却不知道从哪里开始？很多人搜索「Telegram 中文频道」「电报搜频道」或「纸飞机怎么找频道」，结果只看到自己已经订阅的频道。这篇指南整理查找公开中文频道的方法，并演示用 <a href="https://t.me/miao6bot?start=web">秒搜 @miao6bot</a> 按主题关键词找到频道的 3 步流程。</p>
 <h2>先分清频道和群组</h2>
 <div class="table-wrap"><table>

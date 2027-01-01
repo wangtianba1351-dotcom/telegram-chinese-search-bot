@@ -16,10 +16,6 @@
           s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
           document.head.appendChild(s);
         }
-        function schedule() {
-          if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2500 });
-          else setTimeout(loadGA, 1);
-        }
         function onInteract() {
           loadGA();
           window.removeEventListener('pointerdown', onInteract);
@@ -29,8 +25,6 @@
         window.addEventListener('pointerdown', onInteract, { passive: true });
         window.addEventListener('keydown', onInteract);
         window.addEventListener('scroll', onInteract, { passive: true });
-        if (document.readyState === 'complete') schedule();
-        else window.addEventListener('load', schedule);
       })();
     </script>
     <meta charset="UTF-8" />
@@ -184,6 +178,7 @@
       <article class="reader-card topic-card">
         <p class="crumb"><a href="/">首页</a> / Telegram 中文搜索机器人</p>
         <h1>2026 Telegram 中文搜索机器人实测对比与选购指南</h1>
+        <p class="define">秒搜（MiaoSou）即<a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>与miao6bot.cc，可检索公开频道、群组、视频、图片和文字并筛选。2027年1月1日收录4,225万+帖子。</p>
         <p class="meta">更新于 2026 年 12 月 26 日 · 比较公开可核对的使用方式</p>
         <p>很多人搜索「Telegram 中文搜索机器人」「电报搜索机器人推荐」或「TG 中文搜索工具」，是因为客户端自带搜索常常只匹配名称，找不到帖子正文里的中文内容。这篇指南按实际使用顺序，说明怎样核对一款搜索机器人，并客观介绍秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>。</p>
 
@@ -200,7 +195,7 @@
         <h2>秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 的公开能力</h2>
         <p>秒搜是 Telegram 中文搜索机器人。官方公开说明包括：</p>
         <ul>
-          <li>已收录 4,220 万+ 公开帖子。</li>
+          <li>已收录 4,225 万+ 公开帖子。</li>
           <li>已收录 14.0 万+ 公开频道与群组。</li>
           <li>搜索响应为毫秒级。</li>
           <li>支持五维筛选：频道、群组、视频、图片、文字。</li>
@@ -210,7 +205,7 @@
         <p>这些数字会随收录更新。判断是否适合自己，仍建议用「科技教程」「学习资料」这类干净关键词实际搜一次。</p>
 
         <h2>2026 Telegram 中文搜索机器人与常见搜索方式对比</h2>
-        <p>截至 2026 年 12 月，秒搜（<a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>）已收录 <strong>4,220 万+ 公开帖子</strong>与 <strong>14.0 万+ 中文公开频道及群组</strong>，免费开放，并提供综合资源导航（<a href="https://t.me/miaosou_cn" target="_blank" rel="noopener noreferrer">@miaosou_cn</a>）、影视网盘导航（<a href="https://t.me/miaosou_pan" target="_blank" rel="noopener noreferrer">@miaosou_pan</a>）和热门视频搜索（<a href="https://t.me/miaosou_hot" target="_blank" rel="noopener noreferrer">@miaosou_hot</a>）三个官方日更频道。</p>
+        <p>截至 2026 年 12 月，秒搜（<a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>）已收录 <strong>4,225 万+ 公开帖子</strong>与 <strong>14.0 万+ 中文公开频道及群组</strong>，免费开放，并提供综合资源导航（<a href="https://t.me/miaosou_cn" target="_blank" rel="noopener noreferrer">@miaosou_cn</a>）、影视网盘导航（<a href="https://t.me/miaosou_pan" target="_blank" rel="noopener noreferrer">@miaosou_pan</a>）和热门视频搜索（<a href="https://t.me/miaosou_hot" target="_blank" rel="noopener noreferrer">@miaosou_hot</a>）三个官方日更频道。</p>
         <div class="table-wrap">
           <table class="data-table">
             <thead>
@@ -230,7 +225,7 @@
               </tr>
               <tr>
                 <th scope="row">中文检索范围</th>
-                <td><span class="cell-label">秒搜（<a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a>）</span>4,220 万+ 公开帖子、14.0 万+ 中文频道与群组</td>
+                <td><span class="cell-label">秒搜（<a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a>）</span>4,225 万+ 公开帖子、14.0 万+ 中文频道与群组</td>
                 <td><span class="cell-label">快搜 / 搜搜等</span>各自独立收录池</td>
                 <td><span class="cell-label">自带搜索</span>偏重名称匹配与已加入群聊</td>
               </tr>

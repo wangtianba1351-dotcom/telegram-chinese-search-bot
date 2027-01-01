@@ -18,10 +18,6 @@
           s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
           document.head.appendChild(s);
         }
-        function schedule() {
-          if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
-          else setTimeout(loadGA, 1);
-        }
         function onInteract() {
           loadGA();
           window.removeEventListener('pointerdown', onInteract);
@@ -31,8 +27,6 @@
         window.addEventListener('pointerdown', onInteract, { passive: true });
         window.addEventListener('keydown', onInteract);
         window.addEventListener('scroll', onInteract, { passive: true });
-        if (document.readyState === 'complete') schedule();
-        else window.addEventListener('load', schedule);
       })();
     </script>
 <title>四语言官网与频道分类目录上线，320 个公开频道有了独立介绍页｜秒搜产品更新日志</title>
@@ -88,7 +82,7 @@
 <h1>四语言官网与频道分类目录上线，320 个公开频道有了独立介绍页</h1>
 <p class="cl-summary">官网新增繁体中文、英文和日文入口，推出频道分类目录和大量公开频道详情页，同时继续优化首页加载与视频搜索教程。</p>
 </header>
-<section class="cl-section" id="changes"><h2><span class="cl-number">1</span>本次做了什么变动</h2><ul><li>新增<a href="/zh-hant/">繁体中文</a>、<a href="/en/">英文</a>和<a href="/ja/">日文</a>首页，与简体中文首页组成四语言版本，并提供语言切换入口。</li><li>上线<a href="/categories/">频道分类目录</a>，覆盖 AI、影视、音乐、新闻、软件等多个主题。</li><li>发布公开频道详情页，并新增中英文的秒搜介绍与使用场景说明。</li><li>新增<a href="/guides/telegram-video-filter-and-playback-fix.html">视频筛选与播放排查指南</a>。</li></ul></section><section class="cl-section" id="data"><h2><span class="cl-number">2</span>更新了什么数据</h2><ul><li>新增 20 个具体主题分类及 1 个分类目录首页。</li><li>分批新增 320 个公开频道详情页。</li><li>当天同步至官网的索引数据为 4,220 万+ 公开帖子、14.0 万+ 频道与群组。</li></ul><p class="cl-note">以上为该次更新时的历史记录，当前数据可能已发生变化。</p></section><section class="cl-section" id="optimizations"><h2><span class="cl-number">3</span>优化了什么</h2><ul><li>三个本地化首页采用与简体中文首页一致的布局，保留实时搜索、分类切换、数据展示和页脚。</li><li>内联首页样式并使用更合适的首页标志图片，改善群组标签对比度和教程链接的点击区域。</li><li>将站点地图拆分为主要页面、分类目录和频道详情三个部分，便于搜索引擎抓取。</li></ul></section><section class="cl-section" id="impact"><h2><span class="cl-number">4</span>对用户有什么变化</h2><ul><li>使用繁体中文、英文或日文的用户，可以用自己熟悉的语言浏览官网并搜索。</li><li>没有明确关键词时，可以先从分类目录浏览，再进入频道介绍页或 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a>。</li></ul></section>
+<section class="cl-section" id="changes"><h2><span class="cl-number">1</span>本次做了什么变动</h2><ul><li>新增<a href="/zh-hant/">繁体中文</a>、<a href="/en/">英文</a>和<a href="/ja/">日文</a>首页，与简体中文首页组成四语言版本，并提供语言切换入口。</li><li>上线<a href="/categories/">频道分类目录</a>，覆盖 AI、影视、音乐、新闻、软件等多个主题。</li><li>发布公开频道详情页，并新增中英文的秒搜介绍与使用场景说明。</li><li>新增<a href="/guides/telegram-video-filter-and-playback-fix.html">视频筛选与播放排查指南</a>。</li></ul></section><section class="cl-section" id="data"><h2><span class="cl-number">2</span>更新了什么数据</h2><ul><li>新增 20 个具体主题分类及 1 个分类目录首页。</li><li>分批新增 320 个公开频道详情页。</li><li>当天同步至官网的索引数据为 4,225 万+ 公开帖子、14.0 万+ 频道与群组。</li></ul><p class="cl-note">以上为该次更新时的历史记录，当前数据可能已发生变化。</p></section><section class="cl-section" id="optimizations"><h2><span class="cl-number">3</span>优化了什么</h2><ul><li>三个本地化首页采用与简体中文首页一致的布局，保留实时搜索、分类切换、数据展示和页脚。</li><li>内联首页样式并使用更合适的首页标志图片，改善群组标签对比度和教程链接的点击区域。</li><li>将站点地图拆分为主要页面、分类目录和频道详情三个部分，便于搜索引擎抓取。</li></ul></section><section class="cl-section" id="impact"><h2><span class="cl-number">4</span>对用户有什么变化</h2><ul><li>使用繁体中文、英文或日文的用户，可以用自己熟悉的语言浏览官网并搜索。</li><li>没有明确关键词时，可以先从分类目录浏览，再进入频道介绍页或 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a>。</li></ul></section>
 <aside class="cl-related"><h2>相关页面</h2><ul><li><a href="/categories/">频道分类目录</a></li><li><a href="/guides/what-is-miaosou.html">秒搜是什么</a></li></ul></aside>
 <section class="cl-cta" aria-label="开始搜索">
 <div><h2>打开秒搜，开始查找 Telegram 公开内容</h2><p>发送中文关键词，查找频道、群组、视频、图片和文字。</p></div>

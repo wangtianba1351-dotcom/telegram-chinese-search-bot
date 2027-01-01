@@ -18,10 +18,6 @@
           s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
           document.head.appendChild(s);
         }
-        function schedule() {
-          if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
-          else setTimeout(loadGA, 1);
-        }
         function onInteract() {
           loadGA();
           window.removeEventListener('pointerdown', onInteract);
@@ -31,13 +27,11 @@
         window.addEventListener('pointerdown', onInteract, { passive: true });
         window.addEventListener('keydown', onInteract);
         window.addEventListener('scroll', onInteract, { passive: true });
-        if (document.readyState === 'complete') schedule();
-        else window.addEventListener('load', schedule);
       })();
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Telegram 公开中文群组精选与活跃度鉴别指南（2026 实测）| 秒搜</title>
-    <meta name="description" content="2026 年实测精选 10 个真实活跃、公开、非 18+ 的 Telegram 中文群组，覆盖数码影音、电子书学习、AI 交流、开源 Linux、VPS 云服务与读书分享，附成员数、真实简介、一键直达入口及 30 秒鉴别活跃群方法。" />
+    <meta name="description" content="2026 年实测精选 10 个真实活跃、公开、非福利资源的 Telegram 中文群组，覆盖数码影音、电子书学习、AI 交流、开源 Linux、VPS 云服务与读书分享，附成员数、真实简介、一键直达入口及 30 秒鉴别活跃群方法。" />
     <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
     <link rel="canonical" href="https://miao6bot.cc/guides/telegram-public-groups-directory.html" />
     <meta name="theme-color" content="#F5F5F7" />
@@ -68,7 +62,7 @@
     {
       "@type": "Article",
       "headline": "Telegram 公开中文群组精选与活跃度鉴别指南（2026 实测）",
-      "description": "精选 10 个真实活跃、公开且非 18+ 的 Telegram 中文群组，覆盖数码影音、电子书、AI、开源技术与读书分享，附活跃度鉴别清单。",
+      "description": "精选 10 个真实活跃、公开且非福利资源的 Telegram 中文群组，覆盖数码影音、电子书、AI、开源技术与读书分享，附活跃度鉴别清单。",
       "inLanguage": "zh-CN",
       "url": "https://miao6bot.cc/guides/telegram-public-groups-directory.html",
       "mainEntityOfPage": "https://miao6bot.cc/guides/telegram-public-groups-directory.html",
@@ -109,7 +103,7 @@
         {
           "@type": "Question",
           "name": "这份公开中文群组清单的数据来源是什么？",
-          "acceptedAnswer": { "@type": "Answer", "text": "全部 10 个群组均来自秒搜实时索引库的公开群组记录，经 2026 年 12 月核验为公开可访问、通过安全过滤且非 18+ 的正常交流群。" }
+          "acceptedAnswer": { "@type": "Answer", "text": "全部 10 个群组均来自秒搜实时索引库的公开群组记录，经 2026 年 12 月核验为公开可访问、通过安全过滤且非福利资源的正常交流群。" }
         },
         {
           "@type": "Question",
@@ -146,9 +140,9 @@
       <article class="reader-card">
         <p class="crumb"><a href="/">首页</a> / <a href="/telegram-group-search.html">公开群组查找</a> / 公开中文群组精选与活跃度鉴别</p>
         <h1>Telegram 公开中文群组精选与活跃度鉴别指南（2026 实测）</h1>
-        <p class="meta">更新于 2026 年 12 月 28 日 · 基于 2026 年 12 月实时索引核验（全部公开、非 18+）</p>
+        <p class="meta">更新于 2026 年 12 月 28 日 · 基于 2026 年 12 月实时索引核验（全部公开、非福利资源）</p>
 
-        <p>知道「怎么找群」之后，新手最常踩的第二个坑是：<strong>好不容易搜到一堆群，点进去却全是机器人发广告、或者几个月没人说话</strong>。本页从秒搜索引库中筛选出 <strong>10 个真实在运、公开可直达、通过安全过滤且非 18+ 的中文公开群组</strong>，覆盖数码影音、电子书学习、AI 工具、开源 Linux、VPS 云服务与读书交流，并总结一套 30 秒判断群组质量的实操方法。</p>
+        <p>知道「怎么找群」之后，新手最常踩的第二个坑是：<strong>好不容易搜到一堆群，点进去却全是机器人发广告、或者几个月没人说话</strong>。本页从秒搜索引库中筛选出 <strong>10 个真实在运、公开可直达、通过安全过滤且非福利资源的中文公开群组</strong>，覆盖数码影音、电子书学习、AI 工具、开源 Linux、VPS 云服务与读书交流，并总结一套 30 秒判断群组质量的实操方法。</p>
 
         <p>如果你还不清楚如何按自己的关键词全网检索公开群，建议先看核心教程：<a href="/telegram-group-search.html">Telegram 公开群组怎么找？中文群组查找方法与实操步骤</a>。</p>
 
@@ -248,7 +242,7 @@
         </ul>
 
         <h2>四、想找更多细分中文群？用 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 自己搜</h2>
-        <p>以上 10 个群只是常见大类的起点。秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> 当前已收录 <strong>4,220万+ 帖子、14.0万+ 频道与群组、6.6万+ 18+ 频道与群组</strong>。想找摄影、NAS、Python、设计、考研或同城兴趣群，只要三步：</p>
+        <p>以上 10 个群只是常见大类的起点。秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> 当前已收录 <strong>4,225万+ 帖子、14.0万+ 频道与群组、6.6万+ 福利资源频道与群组</strong>。想找摄影、NAS、Python、设计、考研或同城兴趣群，只要三步：</p>
         <ol>
           <li>打开 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">秒搜 @miao6bot</a>；</li>
           <li>直接发送 2–6 字细分中文词（如 <code>NAS</code>、<code>Python</code>、<code>摄影</code>、<code>设计</code>）；</li>

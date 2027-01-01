@@ -3,6 +3,8 @@
   const API_BASE = "https://api.miao6bot.cc";
   const BOT_BASE = "https://t.me/miao6bot";
   const BOT_WEB = BOT_BASE + "?start=web";
+  const ALLOWLIST_URL = "/assets/recommend-allowlist.json";
+  let allowlist = [];
 
   const state = {
     q: "",
@@ -120,10 +122,10 @@
   function renderAvatarHtml(item, extraClass = "") {
     const initial = escHtml(pickInitial(item.title, item.username));
     const bg = avatarColor(item.username);
-    const src = escHtml(item.avatar || (API_BASE + "/api/avatar/" + encodeURIComponent(item.username || "")));
+    const src = escHtml(item.avatar || "");
     return (
       '<span class="ms-avatar ' + extraClass + '" style="background:' + bg + '" data-initial="' + initial + '">' +
-      '<img src="' + src + '" alt="" width="48" height="48" loading="lazy" decoding="async" onerror="this.remove();this.parentNode.textContent=this.parentNode.dataset.initial;" />' +
+      (src ? '<img src="' + src + '" alt="" width="48" height="48" loading="lazy" decoding="async" onerror="this.remove();this.parentNode.textContent=this.parentNode.dataset.initial;" />' : "") +
       "</span>"
     );
   }
@@ -278,18 +280,61 @@
     return out;
   }
 
+  async function loadAllowlist() {
+    if (allowlist.length) return allowlist;
+    const res = await fetch(ALLOWLIST_URL, { cache: "no-cache" });
+    if (!res.ok) throw new Error("allowlist HTTP " + res.status);
+    const data = await res.json();
+    allowlist = Array.isArray(data) ? data.filter((item) => item && item.username && !item.adult) : [];
+    return allowlist;
+  }
+
+  function shuffledAllowlist(seed) {
+    const list = allowlist.slice();
+    let s = seed || 1;
+    for (let i = list.length - 1; i > 0; i--) {
+      s = (s * 1664525 + 1013904223) >>> 0;
+      const j = s % (i + 1);
+      const tmp = list[i];
+      list[i] = list[j];
+      list[j] = tmp;
+    }
+    return list;
+  }
+
+  function allowlistCategories() {
+    const counts = {};
+    allowlist.forEach((item) => {
+      const name = item.category || "";
+      if (!name) return;
+      counts[name] = (counts[name] || 0) + 1;
+    });
+    return Object.keys(counts).map((name) => ({ name, count: counts[name] }));
+  }
+
   async function loadHome(picksOnly = false) {
     if (picksOnly && picksGrid) {
       renderSkeletons(picksGrid, 6);
     }
     try {
-      const data = await apiGet("/api/home?adult=0&seed=" + state.seed);
-      if (!data || !data.ok) throw new Error("bad home payload");
-      for (const key of ["picks", "top_channels", "top_groups"]) {
-        if (Array.isArray(data[key])) data[key] = data[key].filter((item) => !isExcludedRecommendation(item));
+      await loadAllowlist();
+      const ranked = allowlist.slice().sort((a, b) => (b.members || 0) - (a.members || 0));
+      const data = {
+        ok: true,
+        picks: shuffledAllowlist(state.seed).slice(0, 6),
+        top_channels: ranked.filter((item) => item.kind !== "group").slice(0, 8),
+        top_groups: ranked.filter((item) => item.kind === "group").slice(0, 8),
+        categories: allowlistCategories(),
+        hot_keywords: ["新闻", "影视", "科技", "AI", "软件", "电子书", "教程"],
+      };
+      try {
+        const remote = await apiGet("/api/home?adult=0&seed=" + state.seed);
+        if (remote && Array.isArray(remote.hot_keywords)) {
+          data.hot_keywords = remote.hot_keywords.filter((kw) => !excludedRecommendation.test(String(kw || "")));
+        }
+      } catch (err) {
+        // Recommendation slots stay on the local allowlist even if keyword chips cannot refresh.
       }
-      if (Array.isArray(data.categories)) data.categories = cleanRecommendationCategories(data.categories);
-      if (Array.isArray(data.hot_keywords)) data.hot_keywords = data.hot_keywords.filter((kw) => !excludedRecommendation.test(String(kw || "")));
 
       if (!picksOnly) {
         // 首页收录规模保持与全站统一口径（HTML 静态值），不再用 /api/home 的 stats 覆盖
@@ -386,7 +431,7 @@
       if (!append) resultsGrid.innerHTML = "";
 
       if (state.items.length === 0) {
-        resultsMeta.textContent = "网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,220 万+ 帖子";
+        resultsMeta.textContent = "网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,225 万+ 帖子";
         resultsGrid.innerHTML =
           '<div class="ms-empty" style="grid-column:1/-1">' +
           "<p>没有找到直接匹配的频道，但 @miao6bot 支持检索海量帖子、视频与图片。</p>" +
@@ -443,33 +488,17 @@
     }
 
     try {
-      const qs = new URLSearchParams({
-        category,
-        type: state.type,
-        sort: state.sort === "members" ? "members" : "members",
-        adult: "0",
-        page: String(page),
-        limit: "20",
-      });
-      let data;
-      if (category === seaCategory) {
-        try {
-          data = await apiGet("/api/browse?" + qs.toString());
-        } catch (err) {
-          data = null;
-        }
-        if (!data || !data.ok) {
-          const all = state.adult === "only" ? [] : seaChannels.filter((item) => state.type === "all" || item.kind === state.type);
-          const start = (page - 1) * 20;
-          data = { ok: true, total: all.length, has_more: start + 20 < all.length, items: all.slice(start, start + 20) };
-        }
-      } else {
-        data = await apiGet("/api/browse?" + qs.toString());
-      }
+      await loadAllowlist();
+      const all = allowlist.filter((item) => {
+        if (state.type !== "all" && item.kind !== state.type) return false;
+        if (category === seaCategory) return item.category === seaCategory || item.category === "东南亚全球大事件";
+        return !category || item.category === category;
+      }).sort((a, b) => (b.members || 0) - (a.members || 0));
+      const start = (page - 1) * 20;
+      const data = { ok: true, total: all.length, has_more: start + 20 < all.length, items: all.slice(start, start + 20) };
       state.total = data.total || 0;
       state.hasMore = Boolean(data.has_more);
-      const rawItems = Array.isArray(data.items) ? data.items : [];
-      const items = rawItems.filter((item) => !isExcludedRecommendation(item));
+      const items = data.items; 
       state.items = append ? state.items.concat(items) : items;
 
       if (!append) resultsGrid.innerHTML = "";
@@ -513,7 +542,7 @@
       e.preventDefault();
       const val = (inputEl && inputEl.value || "").trim();
       if (!val) {
-        showToast("请输入关键词，如：吃瓜、影视、新闻、AI");
+        showToast("什么资源都能搜，输入关键词试试");
         inputEl && inputEl.focus();
         return;
       }
