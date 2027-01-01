@@ -154,7 +154,7 @@
       '  <div class="ms-badges">' + kindBadge + adultBadge + catBadge + '<span class="ms-members">' + membersTxt + "</span></div>" +
       '  <p class="ms-desc">' + desc + "</p>" +
       "</div>";
-    btn.addEventListener("click", () => openModal(item));
+    btn.addEventListener("click", () => openChannel(item));
     return btn;
   }
 
@@ -173,8 +173,31 @@
       '  <div class="ms-rank-sub">' + adultTag + "<span>" + catTxt + "</span></div>" +
       "</div>" +
       '<span class="ms-rank-members">' + fmtNum(item.members) + "</span>";
-    btn.addEventListener("click", () => openModal(item));
+    btn.addEventListener("click", () => openChannel(item));
     return btn;
+  }
+
+  function channelPageExists(username) {
+    const u = String(username || "").toLowerCase();
+    if (!u) return false;
+    return allowlist.some((item) => String(item.username || "").toLowerCase() === u);
+  }
+
+  function openChannel(item) {
+    const username = String((item && item.username) || "").trim();
+    if (item && item.detail) {
+      window.location.href = item.detail;
+      return;
+    }
+    if (username && channelPageExists(username)) {
+      window.location.href = "/channels/" + username.toLowerCase() + ".html";
+      return;
+    }
+    if (username) {
+      window.open("https://t.me/" + username, "_blank", "noopener,noreferrer");
+      return;
+    }
+    openModal(item);
   }
 
   function openModal(item) {
@@ -252,7 +275,7 @@
   const excludedUsers = new Set(["aitoolsdaily_cn", "appdscn", "changjiangfuping", "changjianggongbing", "cmw6677", "cmw6678", "czmgby", "foundation_of_hangzhou", "gzwuk", "hangzhouribao9", "hnczyh", "hz_news_paper", "hzjjh_new", "hzjjh_verified1", "lanzhou_0931", "lwdhezu", "nanjingfp", "nft899", "nn_xcdd", "szdbbang", "szxglyh", "taiwaneseinvietnam", "txybh", "whointheworldami", "whointheworldareu", "wuhanzhandi", "xpanelsell", "xsovo88", "xue302", "zx_vps_chat"]);
   const seaCategory = "东南亚全球大事件";
   const seaAliases = new Set(["招聘求职", "招聘求職", "jobs", "Jobs", "求人", seaCategory]);
-  const seaChannels = [{"id": 119, "username": "tnews365", "title": "竹新社", "description": "编译国内外媒体新闻，涵盖国际时事与热点事件。", "kind": "channel", "members": 168022, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/tnews365", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 8126, "username": "ashuang1", "title": "各国新闻大事件", "description": "追踪全球重大事件、国际峰会、地区冲突及科技体育热点。", "kind": "channel", "members": 132000, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/ashuang1", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 7899, "username": "dnyxwdasj", "title": "东南亚地区新闻-大事件", "description": "分享泰国、越南、印尼、新加坡、柬埔寨、缅甸及马来西亚的地区新闻。", "kind": "channel", "members": 70370, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/dnyxwdasj", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 42, "username": "zaobaosg", "title": "zaobao.sg 早报", "description": "新加坡《联合早报》相关新闻频道，关注新加坡与国际时事。", "kind": "channel", "members": 46409, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/zaobaosg", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 642, "username": "sinchewtelegram", "title": "星洲日报 Sin Chew Daily", "description": "马来西亚《星洲日报》新闻频道，发布马来西亚与国际即时新闻。", "kind": "channel", "members": 39404, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/sinchewtelegram", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 156, "username": "niuyueshibao_rss", "title": "纽约时报 全文 实时推送", "description": "《纽约时报》新闻的中文 RSS 推送。", "kind": "channel", "members": 34329, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/niuyueshibao_rss", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 183, "username": "bbczhongwen_rss", "title": "BBC中文 全文 实时推送", "description": "BBC 中文新闻的 RSS 推送，关注国际与地区动态。", "kind": "channel", "members": 27258, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/bbczhongwen_rss", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 17377, "username": "cn789", "title": "缅甸新闻 ‖ 亚太新闻 ‖ 东南亚新闻", "description": "每日更新缅甸、亚太及东南亚地区新闻。", "kind": "channel", "members": 20000, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/cn789", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 219, "username": "meiguozhiyin_rss", "title": "美国之音 全文 实时推送", "description": "美国之音相关 RSS 频道，分享国际新闻与全球动态。", "kind": "channel", "members": 13325, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/meiguozhiyin_rss", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 18095, "username": "gj912", "title": "新闻热点速报-东南亚-全球", "description": "整理主流国际媒体与公开渠道的海外新闻和国际热点。", "kind": "channel", "members": 12000, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/gj912", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 460, "username": "lutouzhongwen_rss", "title": "路透中文 全文 实时推送", "description": "路透社新闻的中文 RSS 推送，涵盖国际政经动态。", "kind": "channel", "members": 11612, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/lutouzhongwen_rss", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 44256, "username": "hy_cctv8", "title": "全球头条新闻播报台", "description": "汇总全球新闻网站的头条新闻，涵盖东南亚与其他地区。", "kind": "channel", "members": 5750, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/hy_cctv8", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 373, "username": "allzhnews", "title": "全球主流新闻媒体中文速览", "description": "全球主流新闻媒体的中文速览。", "kind": "channel", "members": 2674, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/allzhnews", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}];
+  const seaChannels = [{"id": 119, "username": "tnews365", "title": "竹新社", "description": "编译国内外媒体新闻，涵盖国际时事与热点事件。", "kind": "channel", "members": 168022, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/tnews365", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 8126, "username": "ashuang1", "title": "各国新闻大事件", "description": "追踪全球重大事件、国际峰会、地区冲突及科技体育热点。", "kind": "channel", "members": 132000, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/ashuang1", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 42, "username": "zaobaosg", "title": "zaobao.sg 早报", "description": "新加坡《联合早报》相关新闻频道，关注新加坡与国际时事。", "kind": "channel", "members": 46409, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/zaobaosg", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 642, "username": "sinchewtelegram", "title": "星洲日报 Sin Chew Daily", "description": "马来西亚《星洲日报》新闻频道，发布马来西亚与国际即时新闻。", "kind": "channel", "members": 39404, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/sinchewtelegram", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 156, "username": "niuyueshibao_rss", "title": "纽约时报 全文 实时推送", "description": "《纽约时报》新闻的中文 RSS 推送。", "kind": "channel", "members": 34329, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/niuyueshibao_rss", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 183, "username": "bbczhongwen_rss", "title": "BBC中文 全文 实时推送", "description": "BBC 中文新闻的 RSS 推送，关注国际与地区动态。", "kind": "channel", "members": 27258, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/bbczhongwen_rss", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 17377, "username": "cn789", "title": "缅甸新闻 ‖ 亚太新闻 ‖ 东南亚新闻", "description": "每日更新缅甸、亚太及东南亚地区新闻。", "kind": "channel", "members": 20000, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/cn789", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 219, "username": "meiguozhiyin_rss", "title": "美国之音 全文 实时推送", "description": "美国之音相关 RSS 频道，分享国际新闻与全球动态。", "kind": "channel", "members": 13325, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/meiguozhiyin_rss", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 18095, "username": "gj912", "title": "新闻热点速报-东南亚-全球", "description": "整理主流国际媒体与公开渠道的海外新闻和国际热点。", "kind": "channel", "members": 12000, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/gj912", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 460, "username": "lutouzhongwen_rss", "title": "路透中文 全文 实时推送", "description": "路透社新闻的中文 RSS 推送，涵盖国际政经动态。", "kind": "channel", "members": 11612, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/lutouzhongwen_rss", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 44256, "username": "hy_cctv8", "title": "全球头条新闻播报台", "description": "汇总全球新闻网站的头条新闻，涵盖东南亚与其他地区。", "kind": "channel", "members": 5750, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/hy_cctv8", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}, {"id": 373, "username": "allzhnews", "title": "全球主流新闻媒体中文速览", "description": "全球主流新闻媒体的中文速览。", "kind": "channel", "members": 2674, "verified": 0, "adult": 0, "category": "东南亚全球大事件", "avatar": "https://api.miao6bot.cc/api/avatar/allzhnews", "bot_url": "https://t.me/miao6bot?start=web", "bot_search_url": "https://t.me/miao6bot?start=web"}];
 
   function isExcludedRecommendation(item) {
     const username = String(item.username || "").toLowerCase();
@@ -314,16 +337,16 @@
 
   async function loadHome(picksOnly = false) {
     if (picksOnly && picksGrid) {
-      renderSkeletons(picksGrid, 6);
+      renderSkeletons(picksGrid, 12);
     }
     try {
       await loadAllowlist();
       const ranked = allowlist.slice().sort((a, b) => (b.members || 0) - (a.members || 0));
       const data = {
         ok: true,
-        picks: shuffledAllowlist(state.seed).slice(0, 6),
-        top_channels: ranked.filter((item) => item.kind !== "group").slice(0, 8),
-        top_groups: ranked.filter((item) => item.kind === "group").slice(0, 8),
+        picks: shuffledAllowlist(state.seed).slice(0, 12),
+        top_channels: ranked.filter((item) => item.kind !== "group").slice(0, 20),
+        top_groups: ranked.filter((item) => item.kind === "group").slice(0, 20),
         categories: allowlistCategories(),
         hot_keywords: ["新闻", "影视", "科技", "AI", "软件", "电子书", "教程"],
       };
