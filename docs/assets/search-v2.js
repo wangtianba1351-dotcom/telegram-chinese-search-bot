@@ -8,7 +8,7 @@
     q: "",
     type: "all",       // all | channel | group
     sort: "rel",       // rel | members
-    adult: "1",        // 1 (全部含成人，默认) | only (仅成人) | 0 (常规频道)
+    adult: "1",        // 1 (全部含福利资源，默认) | only (福利资源) | 0 (常规频道)
     category: "",
     mode: "idle",      // idle | search | browse
     page: 1,
@@ -139,10 +139,10 @@
       ? '<span class="ms-badge ms-badge-gp">群组</span>'
       : '<span class="ms-badge ms-badge-ch">频道</span>';
     const adultBadge = item.adult
-      ? '<span class="ms-badge ms-badge-adult">🔞 成人</span>'
+      ? '<span class="ms-badge ms-badge-adult">福利资源</span>'
       : "";
     const catBadge = item.category && item.category !== "成人"
-      ? '<span class="ms-badge ms-badge-cat">' + escHtml(item.category) + "</span>"
+      ? '<span class="ms-badge ms-badge-cat">' + escHtml(item.category === "成人" ? "福利资源" : item.category) + "</span>"
       : "";
     const membersTxt = fmtNum(item.members) + (isGroup ? " 成员" : " 订阅");
     const desc = item.description ? escHtml(item.description) : "点击查看如何通过 @miao6bot 直达该" + (isGroup ? "群组" : "频道");
@@ -163,8 +163,8 @@
 
   function renderRankRow(item, idx) {
     const isGroup = item.kind === "group";
-    const adultTag = item.adult ? '<span class="ms-badge ms-badge-adult">🔞</span>' : "";
-    const catTxt = escHtml(item.category || (isGroup ? "群组" : "频道"));
+    const adultTag = item.adult && item.category !== "成人" ? '<span class="ms-badge ms-badge-adult">福利资源</span>' : "";
+    const catTxt = escHtml(item.category === "成人" ? "福利资源" : (item.category || (isGroup ? "群组" : "频道")));
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "ms-rank-row";
@@ -187,8 +187,8 @@
     const kindBadge = isGroup
       ? '<span class="ms-badge ms-badge-gp">群组</span>'
       : '<span class="ms-badge ms-badge-ch">频道</span>';
-    const adultBadge = item.adult ? '<span class="ms-badge ms-badge-adult">🔞 成人</span>' : "";
-    const catBadge = item.category ? '<span class="ms-badge ms-badge-cat">' + escHtml(item.category) + "</span>" : "";
+    const adultBadge = item.adult ? '<span class="ms-badge ms-badge-adult">福利资源</span>' : "";
+    const catBadge = item.category ? '<span class="ms-badge ms-badge-cat">' + escHtml(item.category === "成人" ? "福利资源" : item.category) + "</span>" : "";
     const memBadge = '<span class="ms-badge ms-badge-cat">' + fmtNum(item.members) + (isGroup ? " 成员" : " 订阅") + "</span>";
 
     modalAvatar.innerHTML = renderAvatarHtml(item, "ms-modal-avatar");
@@ -318,11 +318,8 @@
             b.type = "button";
             b.className = "ms-cat-chip" + (c.name === "成人" ? " is-adult-cat" : "");
             b.dataset.msCat = c.name;
-            b.innerHTML = (c.name === "成人" ? "🔞 " : "") + escHtml(c.name) + " <small>" + fmtNum(c.count) + "</small>";
-            b.addEventListener("click", () => {
-              if (c.name === "成人") requireAgeConfirmation(b, () => runBrowse(c.name, 1, false));
-              else runBrowse(c.name, 1, false);
-            });
+            b.innerHTML = escHtml(c.name === "成人" ? "福利资源" : c.name) + " <small>" + fmtNum(c.count) + "</small>";
+            b.addEventListener("click", () => runBrowse(c.name, 1, false));
             catChipsWrap.appendChild(b);
           });
         }
@@ -401,7 +398,7 @@
           "</div>";
         resultsMoreWrap.hidden = true;
       } else {
-        const modeLabel = state.adult === "only" ? "仅成人" : state.adult === "0" ? "常规频道" : "全部（含成人）";
+        const modeLabel = state.adult === "only" ? "福利资源" : state.adult === "0" ? "常规频道" : "全部（含福利资源）";
         resultsMeta.textContent = "共找到 " + state.total + " 个去重结果 · 范围：" + modeLabel + " · 点击任意频道查看关注与直达方式";
         items.forEach((item) => resultsGrid.appendChild(renderChannelCard(item)));
         resultsMoreWrap.hidden = !state.hasMore;
@@ -436,7 +433,7 @@
     syncFilterUI();
 
     resultsWrap.hidden = false;
-    resultsTitle.textContent = (category === "成人" ? "🔞 " : "") + "分类浏览：" + category;
+    resultsTitle.textContent = "分类浏览：" + (category === "成人" ? "福利资源" : category);
     resultsMeta.textContent = "正在加载该主题下的热门频道与群组…";
     if (botFallbackBtn) botFallbackBtn.href = encodeBotSearch(category);
 
@@ -571,222 +568,14 @@
     });
   });
 
-  // 18+ confirmation for the adult-only filter (remembered for this browser session).
-  const AGE_KEY = "miaosou_age_18_confirmed";
-  let ageConfirmedMemory = false;
-  let activeAgeGate = null;
-
-  const ageGateLocales = {
-    "zh-Hans": {
-      home: "/",
-      title: "年满 18 岁访问确认与免责声明",
-      body: "「仅成人」分类包含面向成年人的公开频道与索引信息。本站仅提供公开信息索引工具，不托管或制作第三方内容。请确认您已年满 18 周岁，并遵守所在地法律法规；未满 18 周岁请立即离开。",
-      link: "查看完整免责条款",
-      confirm: "我已年满 18 岁，继续访问",
-      decline: "未满 18 岁，返回首页"
-    },
-    "zh-Hant": {
-      home: "/zh-hant/",
-      title: "年滿 18 歲存取確認與免責聲明",
-      body: "「僅成人」分類包含面向成年人的公開頻道與索引資訊。本站僅提供公開資訊索引工具，不託管或製作第三方內容。請確認您已年滿 18 歲，並遵守所在地法律法規；未滿 18 歲請立即離開。",
-      link: "查看完整免責條款",
-      confirm: "我已年滿 18 歲，繼續存取",
-      decline: "未滿 18 歲，返回首頁"
-    },
-    en: {
-      home: "/en/",
-      title: "18+ Age Confirmation and Disclaimer",
-      body: "The “Adult only” category contains public channels and indexed information intended for adults. This site only provides an index of public information and does not host or produce third-party content. Please confirm that you are at least 18 years old and comply with the laws of your location. If you are under 18, please leave immediately.",
-      link: "Read the full disclaimer",
-      confirm: "I am 18 or older, continue",
-      decline: "I am under 18, return to homepage"
-    },
-    ja: {
-      home: "/ja/",
-      title: "18歳以上の年齢確認と免責事項",
-      body: "「成人のみ」カテゴリには、成人向けの公開チャンネルとインデックス情報が含まれています。本サイトは公開情報の検索ツールを提供するのみで、第三者のコンテンツをホストまたは制作していません。18歳以上であることを確認し、お住まいの地域の法令を遵守してください。18歳未満の方は、直ちにこのページを離れてください。",
-      link: "免責事項の全文を見る",
-      confirm: "18歳以上です。続ける",
-      decline: "18歳未満です。ホームに戻る"
-    }
-  };
-
-  function ageGateLocale() {
-    const lang = (document.documentElement.lang || "").toLowerCase();
-    const path = window.location.pathname.toLowerCase();
-    if (lang === "zh-hant" || lang === "zh-tw" || lang === "zh-hk" || lang.startsWith("zh-hant-")) return "zh-Hant";
-    if (lang === "en" || lang.startsWith("en-")) return "en";
-    if (lang === "ja" || lang.startsWith("ja-")) return "ja";
-    if (/^\/zh-hant(?:\/|$)/.test(path)) return "zh-Hant";
-    if (/^\/en(?:\/|$)/.test(path)) return "en";
-    if (/^\/ja(?:\/|$)/.test(path)) return "ja";
-    return "zh-Hans";
-  }
-
-  function isAgeConfirmed() {
-    if (ageConfirmedMemory) return true;
-    try {
-      return window.sessionStorage.getItem(AGE_KEY) === "1";
-    } catch {
-      return false;
-    }
-  }
-
-  function requireAgeConfirmation(trigger, proceed) {
-    if (isAgeConfirmed()) {
-      proceed();
-      return;
-    }
-    if (activeAgeGate) return;
-    const locale = ageGateLocale();
-    const t = ageGateLocales[locale];
-
-    if (!document.getElementById("ms-age-gate-style")) {
-      const style = document.createElement("style");
-      style.id = "ms-age-gate-style";
-      style.textContent = 
-        "#ms-age-gate{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.42);-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);animation:msAgeFade .2s ease-out;box-sizing:border-box;}" +
-        "#ms-age-gate *{box-sizing:border-box;}" +
-        "#ms-age-gate .ms-age-dialog{width:100%;max-width:440px;max-height:calc(100vh - 40px);max-height:calc(100dvh - 32px);overflow-y:auto;padding:34px 30px 26px;border:1px solid rgba(255,255,255,.7);border-radius:26px;background:rgba(255,255,255,.98);color:#1d1d1f;text-align:center;box-shadow:0 30px 90px rgba(0,0,0,.24);font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','PingFang SC','PingFang TC','Hiragino Sans','Noto Sans',sans-serif;outline:none;animation:msAgeRise .26s cubic-bezier(.2,.8,.2,1);}" +
-        "#ms-age-gate .ms-age-badge{display:flex;align-items:center;justify-content:center;width:52px;height:52px;margin:0 auto 18px;border-radius:50%;background:#f5f5f7;color:#1d1d1f;font-size:17px;font-weight:650;letter-spacing:-.03em;}" +
-        "#ms-age-gate .ms-age-title{margin:0 0 14px;padding:0;color:#1d1d1f;font-size:22px;line-height:1.35;font-weight:650;letter-spacing:-.02em;}" +
-        "#ms-age-gate .ms-age-body{margin:0 0 14px;padding:0;color:#515154;font-size:15px;line-height:1.7;text-align:left;}" +
-        "#ms-age-gate .ms-age-link{display:inline-block;margin:0 0 24px;color:#0066cc;font-size:14px;line-height:1.5;text-decoration:none;}" +
-        "#ms-age-gate .ms-age-link:hover{text-decoration:underline;}" +
-        "#ms-age-gate .ms-age-actions{display:flex;flex-direction:column;gap:10px;}" +
-        "#ms-age-gate .ms-age-actions button{display:block;width:100%;min-height:46px;margin:0;padding:11px 16px;border:0;border-radius:999px;font-family:inherit;font-size:15px;line-height:1.4;font-weight:500;cursor:pointer;transition:background .15s ease,transform .15s ease;}" +
-        "#ms-age-gate .ms-age-confirm{background:#0071e3;color:#fff;}" +
-        "#ms-age-gate .ms-age-confirm:hover{background:#0077ed;}" +
-        "#ms-age-gate .ms-age-decline{background:#f5f5f7;color:#1d1d1f;}" +
-        "#ms-age-gate .ms-age-decline:hover{background:#e8e8ed;}" +
-        "#ms-age-gate button:active{transform:scale(.985);}" +
-        "#ms-age-gate a:focus-visible,#ms-age-gate button:focus-visible{outline:3px solid rgba(0,113,227,.4);outline-offset:3px;}" +
-        "@keyframes msAgeFade{from{opacity:0}to{opacity:1}}" +
-        "@keyframes msAgeRise{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}" +
-        "@media(max-width:480px){#ms-age-gate{padding:16px}#ms-age-gate .ms-age-dialog{padding:28px 22px 22px;border-radius:22px}#ms-age-gate .ms-age-title{font-size:20px}}" +
-        "@media(prefers-reduced-motion:reduce){#ms-age-gate,#ms-age-gate .ms-age-dialog{animation:none}#ms-age-gate button{transition:none}}";
-      document.head.appendChild(style);
-    }
-
-    const overlay = document.createElement("div");
-    overlay.id = "ms-age-gate";
-    overlay.setAttribute("translate", "no");
-    overlay.lang = locale;
-    overlay.innerHTML =
-      '<div class="ms-age-dialog" role="dialog" aria-modal="true" aria-labelledby="ms-age-gate-title" aria-describedby="ms-age-gate-body" tabindex="-1">' +
-      '<div class="ms-age-badge" aria-hidden="true">18+</div>' +
-      '<h2 class="ms-age-title" id="ms-age-gate-title"></h2>' +
-      '<p class="ms-age-body" id="ms-age-gate-body"></p>' +
-      '<a class="ms-age-link" href="/disclaimer.html" target="_blank" rel="noopener noreferrer"></a>' +
-      '<div class="ms-age-actions">' +
-      '<button type="button" class="ms-age-confirm"></button>' +
-      '<button type="button" class="ms-age-decline"></button>' +
-      '</div></div>';
-
-    const dialog = overlay.querySelector(".ms-age-dialog");
-    const link = overlay.querySelector(".ms-age-link");
-    const confirmBtn = overlay.querySelector(".ms-age-confirm");
-    const declineBtn = overlay.querySelector(".ms-age-decline");
-    overlay.querySelector(".ms-age-title").textContent = t.title;
-    overlay.querySelector(".ms-age-body").textContent = t.body;
-    link.textContent = t.link;
-    confirmBtn.textContent = t.confirm;
-    declineBtn.textContent = t.decline;
-
-    const previousOverflow = document.body.style.overflow;
-    const previousFocus = trigger || document.activeElement;
-    const hiddenBackground = [];
-    [...document.body.children].forEach((el) => {
-      if (el instanceof HTMLElement && !el.inert && !["SCRIPT", "STYLE"].includes(el.tagName)) {
-        hiddenBackground.push(el);
-        el.inert = true;
-      }
-    });
-
-    function close(restoreFocus = true) {
-      if (activeAgeGate !== overlay) return;
-      activeAgeGate = null;
-      overlay.remove();
-      document.removeEventListener("keydown", onKeyDown, true);
-      document.body.style.overflow = previousOverflow;
-      hiddenBackground.forEach((el) => { el.inert = false; });
-      if (restoreFocus && previousFocus && typeof previousFocus.focus === "function") {
-        previousFocus.focus({ preventScroll: true });
-      }
-    }
-
-    function onKeyDown(e) {
-      if (e.key === "Escape" || e.key === "Esc") {
-        e.preventDefault();
-        e.stopImmediatePropagation();
-        close();
-      } else if (e.key === "Tab") {
-        const focusable = [link, confirmBtn, declineBtn];
-        const index = focusable.indexOf(document.activeElement);
-        if (e.shiftKey && index <= 0) {
-          e.preventDefault();
-          focusable[focusable.length - 1].focus();
-        } else if (!e.shiftKey && (index === -1 || index === focusable.length - 1)) {
-          e.preventDefault();
-          focusable[0].focus();
-        }
-      }
-    }
-
-    let backdropPressed = false;
-    overlay.addEventListener("pointerdown", (e) => { backdropPressed = e.target === overlay; });
-    overlay.addEventListener("click", (e) => {
-      if (e.target === overlay && backdropPressed) close();
-      backdropPressed = false;
-    });
-
-    confirmBtn.addEventListener("click", () => {
-      ageConfirmedMemory = true;
-      try {
-        window.sessionStorage.setItem(AGE_KEY, "1");
-      } catch {
-        // Keep the in-memory confirmation if browser storage is unavailable.
-      }
-      close();
-      proceed();
-    });
-
-    declineBtn.addEventListener("click", () => {
-      ageConfirmedMemory = false;
-      try {
-        window.sessionStorage.removeItem(AGE_KEY);
-      } catch {
-        // The redirect still resets the page if browser storage is unavailable.
-      }
-      state.adult = "1";
-      syncFilterUI();
-      close(false);
-      window.location.href = t.home;
-    });
-
-    activeAgeGate = overlay;
-    document.body.appendChild(overlay);
-    document.body.style.overflow = "hidden";
-    document.addEventListener("keydown", onKeyDown, true);
-    dialog.focus({ preventScroll: true });
-  }
-
   $$("[data-ms-adult]").forEach((btn) => {
-    btn.addEventListener("click", (e) => {
-      const activate = () => {
-        state.adult = btn.dataset.msAdult || "1";
-        state.seed += 1;
-        syncFilterUI();
-        loadHome(false);
-        if (state.mode === "search" && state.q) runSearch(state.q, 1, false);
-        else if (state.mode === "browse" && state.category) runBrowse(state.category, 1, false);
-      };
-      if (btn.dataset.msAdult === "only" && !isAgeConfirmed()) {
-        e.preventDefault();
-        requireAgeConfirmation(btn, activate);
-      } else {
-        activate();
-      }
+    btn.addEventListener("click", () => {
+      state.adult = btn.dataset.msAdult || "1";
+      state.seed += 1;
+      syncFilterUI();
+      loadHome(false);
+      if (state.mode === "search" && state.q) runSearch(state.q, 1, false);
+      else if (state.mode === "browse" && state.category) runBrowse(state.category, 1, false);
     });
   });
 
