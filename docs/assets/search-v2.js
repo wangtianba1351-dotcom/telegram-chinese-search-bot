@@ -431,7 +431,7 @@
       if (!append) resultsGrid.innerHTML = "";
 
       if (state.items.length === 0) {
-        resultsMeta.textContent = "网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,225 万+ 帖子";
+        resultsMeta.textContent = "网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,240 万+ 帖子";
         resultsGrid.innerHTML =
           '<div class="ms-empty" style="grid-column:1/-1">' +
           "<p>没有找到直接匹配的频道，但 @miao6bot 支持检索海量帖子、视频与图片。</p>" +
