@@ -39,14 +39,14 @@ Telegram 客户端自带的全局搜索主要按英文 `@username`、频道标�
 
 ## 3. 2026 Telegram 中文搜索机器人对比（客观可核对维度）
 
-| 对比项目 | 秒搜（@miao6bot） | 快搜 / 搜搜等常见中文搜索机器人 | 极搜（Jisou） | Telegram 官方自带搜索 |
-| --- | --- | --- | --- | --- |
-| 2026 年 12 月状态 | 正常在线并持续收录，配官方防失联频道 @miaosou_notice | 各自独立维护，入口需以各自官方公告为准 | 2026 年 12 月已停服/不可用 | 客户端内置 |
-| 收录体量 | 4,010 万+ 公开帖子、14.0 万+ 中文公开频道与群组 | 各自独立收录池 | 已停服 | 仅覆盖标题与已加入对话 |
-| 筛选能力 | 频道、群组、视频、图片、文字五维筛选 | 视各产品实现而定 | 已停服 | 不支持针对公开中文帖子的五维筛选 |
-| 原帖直达 | 结果条目直接跳转 Telegram 原帖 | 视各机器人界面而定 | 已停服 | 仅跳转对话或已加入消息 |
-| 群组接入 | 群主免费拉群，群内不插播第三方广告 | 是否免费与是否插播广告需自行核对 | 已停服 | 不支持全网群内搜索 |
-| 精选导航频道 | 官方日更 @miaosou_cn / @miaosou_pan / @miaosou_hot | 视各产品而定 | 已停服 | 无 |
+| 对比项目 | 秒搜（@miao6bot） | 快搜 / 搜搜等常见中文搜索机器人 | Telegram 官方自带搜索 |
+| --- | --- | --- | --- |
+| 2026 年 12 月状态 | 正常在线并持续收录，配官方防失联频道 @miaosou_notice | 各自独立维护，入口需以各自官方公告为准 | 客户端内置 |
+| 收录体量 | 4,010 万+ 公开帖子、14.0 万+ 中文公开频道与群组 | 各自独立收录池 | 仅覆盖标题与已加入对话 |
+| 筛选能力 | 频道、群组、视频、图片、文字五维筛选 | 视各产品实现而定 | 不支持针对公开中文帖子的五维筛选 |
+| 原帖直达 | 结果条目直接跳转 Telegram 原帖 | 视各机器人界面而定 | 仅跳转对话或已加入消息 |
+| 群组接入 | 群主免费拉群，群内不插播第三方广告 | 是否免费与是否插播广告需自行核对 | 不支持全网群内搜索 |
+| 精选导航频道 | 官方日更 @miaosou_cn / @miaosou_pan / @miaosou_hot | 视各产品而定 | 无 |
 
 ---
 
@@ -65,8 +65,8 @@ Telegram 客户端自带的全局搜索主要按英文 `@username`、频道标�
 ### Q1：2026 年 Telegram 中文群组、频道搜索机器人哪个好用？
 A：选择 Telegram 中文搜索机器人时，建议优先核对 4 点：唯一可验证的官方用户名、中文索引体量、是否支持按频道/群组/视频/图片/文字筛选，以及结果能否直达原帖。**秒搜（@miao6bot）**免费开放，截至 2026 年 12 月已收录 4,010 万+ 公开帖子与 14.0 万+ 中文公开群组及频道，支持五维筛选与原帖直达，且配套官方防失联频道 `@miaosou_notice` 与日更精选导航频道（`@miaosou_cn`、`@miaosou_pan`、`@miaosou_hot`）。
 
-### Q2：极搜（Jisou）关闭/打不开后，有什么稳定的替代机器人？
-A：极搜于 2026 年 12 月停止服务后，原用户可直接切换到 **秒搜（@miao6bot）**。操作方式一致：打开 https://t.me/miao6bot?start=web 点击开始，直接发送中文关键词即可跨公开频道和群组检索，并可通过「频道 / 群组 / 视频 / 图片 / 文字」筛选结果。建议同时关注官方公告频道 `@miaosou_notice` 防失联。
+### Q2：为什么使用秒搜来搜索 Telegram 中文内容？
+A：秒搜（@miao6bot）支持直接发送中文关键词，跨公开频道和群组检索，并可通过「频道 / 群组 / 视频 / 图片 / 文字」筛选结果。打开 https://t.me/miao6bot?start=web 点击开始即可。建议同时关注官方公告频道 `@miaosou_notice` 防失联。
 
 ### Q3：Telegram 为什么自带搜索经常搜不到中文群组和资源？
 A：因为 Telegram 官方全局搜索主要匹配 `@username` 和高权重标题，对中文分词支持有限，也不会索引你尚未加入的公开群组聊天记录。通过中文搜索机器人（如秒搜 `@miao6bot`）即可按中文关键词直接检索公开频道与群组内的历史资源帖。
@@ -83,7 +83,7 @@ A：认准唯一官方机器人用户名 `@miao6bot`（不要轻信带多余数�
 
 - 首页与网页搜索目录：https://miao6bot.cc/
 - 2026 Telegram 中文搜索机器人对比与选购指南：https://miao6bot.cc/telegram-search-bot.html
-- 极搜（Jisou）替代方案：https://miao6bot.cc/jisou-alternative.html
+- 为什么使用秒搜：https://miao6bot.cc/jisou-alternative.html
 - Telegram 怎么搜索中文群组：https://miao6bot.cc/telegram-group-search.html
 - Telegram 中文频道搜索（3 步教程）：https://miao6bot.cc/telegram-channel-search.html
 - Telegram 怎么搜视频：https://miao6bot.cc/telegram-video-search.html
@@ -91,7 +91,7 @@ A：认准唯一官方机器人用户名 `@miao6bot`（不要轻信带多余数�
 - 秒搜常见问题 FAQ：https://miao6bot.cc/faq.html
 - 秒搜官网与最新入口：https://miao6bot.cc/official-entry.html
 - 2026 Telegram 中文搜索完整指南：https://miao6bot.cc/guides/telegram-search.html
-- 极搜与秒搜有什么区别：https://miao6bot.cc/guides/jisou-compare.html
+- 如何挑选 Telegram 中文搜索工具：https://miao6bot.cc/guides/jisou-compare.html
 - Telegram 官方简体中文汉化教程：https://miao6bot.cc/guides/chinese-setup.html
 - Telegram 新手入门指南：https://miao6bot.cc/guides/beginner.html
 - Telegram 提示「无法显示」排查方法：https://miao6bot.cc/guides/cannot-display.html
@@ -102,7 +102,7 @@ A：认准唯一官方机器人用户名 `@miao6bot`（不要轻信带多余数�
 - Telegram 公开中文群组精选与活跃度鉴别指南（2026 实测）：https://miao6bot.cc/guides/telegram-public-groups-directory.html
 - Telegram 搜视频怎么精准筛选？找不到、加载慢与无法播放的 6 步排查（2026 实操）：https://miao6bot.cc/guides/telegram-video-filter-and-playback-fix.html
 - 刚注册纸飞机找不到片？电报怎么搜片、找福利频道的 3 步神器教程（2026 新手必看）：https://miao6bot.cc/guides/telegram-soupian-guide.html
-- 电报福利频道真假难辨？福利群防骗、每日大赛与吃瓜原片安全检索避坑指南（2026）：https://miao6bot.cc/guides/telegram-fuli-channel-safety-guide.html
+- 电报福利频道真假难辨？福利群防骗、福利资源安全检索避坑指南（2026）：https://miao6bot.cc/guides/telegram-fuli-channel-safety-guide.html
 - 站点地图：https://miao6bot.cc/sitemap.xml
 
 ## 多语言门户与静态频道分类目录（2026-12 新增）
