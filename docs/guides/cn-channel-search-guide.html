@@ -22,6 +22,15 @@
           if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
           else setTimeout(loadGA, 1);
         }
+        function onInteract() {
+          loadGA();
+          window.removeEventListener('pointerdown', onInteract);
+          window.removeEventListener('keydown', onInteract);
+          window.removeEventListener('scroll', onInteract);
+        }
+        window.addEventListener('pointerdown', onInteract, { passive: true });
+        window.addEventListener('keydown', onInteract);
+        window.addEventListener('scroll', onInteract, { passive: true });
         if (document.readyState === 'complete') schedule();
         else window.addEventListener('load', schedule);
       })();
@@ -212,7 +221,7 @@
           <li>看结果下方的筛选标签，按需要选择「频道」「群组」「视频」「图片」或「文字」。</li>
           <li>点击结果回到原频道或原帖，核对后再订阅。</li>
         </ol>
-        <p>秒搜目前收录 3,200 万+ 公开帖子、1,100 万+ 视频，覆盖 13.5 万+ 频道与群组。因为能检索帖子内容，所以即使频道名称里没有你输入的中文词，只要帖子里出现过，也有机会被找到。</p>
+        <p>秒搜目前收录 4,220 万+ 公开帖子、公开视频，覆盖 14.0 万+ 频道与群组。因为能检索帖子内容，所以即使频道名称里没有你输入的中文词，只要帖子里出现过，也有机会被找到。</p>
 
         <h2>关键词组合：从宽到窄</h2>
         <p>关键词太宽，结果杂；太窄，可能一个都没有。建议按下面的顺序调整：</p>

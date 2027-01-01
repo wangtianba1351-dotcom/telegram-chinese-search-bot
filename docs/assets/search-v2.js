@@ -123,7 +123,7 @@
     const src = escHtml(item.avatar || (API_BASE + "/api/avatar/" + encodeURIComponent(item.username || "")));
     return (
       '<span class="ms-avatar ' + extraClass + '" style="background:' + bg + '" data-initial="' + initial + '">' +
-      '<img src="' + src + '" alt="" loading="lazy" decoding="async" onerror="this.remove();this.parentNode.textContent=this.parentNode.dataset.initial;" />' +
+      '<img src="' + src + '" alt="" width="48" height="48" loading="lazy" decoding="async" onerror="this.remove();this.parentNode.textContent=this.parentNode.dataset.initial;" />' +
       "</span>"
     );
   }
@@ -355,7 +355,7 @@
 
     resultsWrap.hidden = false;
     resultsTitle.textContent = "「" + q + "」搜索结果";
-    resultsMeta.textContent = "正在实时检索 13.5 万+ 公开频道与群组…";
+    resultsMeta.textContent = "正在实时检索 14.0 万+ 公开频道与群组…";
     if (botFallbackBtn) botFallbackBtn.href = encodeBotSearch(q);
 
     if (!append) {
@@ -385,7 +385,7 @@
       if (!append) resultsGrid.innerHTML = "";
 
       if (state.items.length === 0) {
-        resultsMeta.textContent = "网页库暂未直接命中该词，可前往 @miao6bot 检索全量 3,200 万+ 帖子";
+        resultsMeta.textContent = "网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,220 万+ 帖子";
         resultsGrid.innerHTML =
           '<div class="ms-empty" style="grid-column:1/-1">' +
           "<p>没有找到直接匹配的频道，但 @miao6bot 支持检索海量帖子、视频与图片。</p>" +

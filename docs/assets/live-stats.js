@@ -10,24 +10,7 @@
   function comma(n) { return String(Math.floor(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
   function pad(n) { return n < 10 ? "0" + n : String(n); }
   function updateDate() {
-    var d = new Date(Date.now() + 8 * 60 * 60 * 1000);
-    var y = d.getUTCFullYear(), m = d.getUTCMonth() + 1, day = d.getUTCDate();
-    document.querySelectorAll("footer").forEach(function (footer) {
-      var walker = document.createTreeWalker(footer, NodeFilter.SHOW_TEXT);
-      var node;
-      while ((node = walker.nextNode())) {
-        var old = node.nodeValue;
-        var next = old.replace(LABEL, function (all, label, sep, date) {
-          var value;
-          if (/^\d{4}-/.test(date)) value = y + "-" + pad(m) + "-" + pad(day);
-          else if (/^[A-Z]/.test(date)) value = MONTHS[m - 1] + " " + day + ", " + y;
-          else if (date.indexOf(" ") === -1) value = y + "年" + m + "月" + day + "日";
-          else value = y + " 年 " + m + " 月 " + day + " 日";
-          return label + sep + value;
-        });
-        if (next !== old) node.nodeValue = next;
-      }
-    });
+    // Footer dates stay as the page's real last content update.
   }
   var POLL_MS = 45000;
   var WINDOW_SEC = 45;

@@ -21,6 +21,15 @@
           if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
           else setTimeout(loadGA, 1);
         }
+        function onInteract() {
+          loadGA();
+          window.removeEventListener('pointerdown', onInteract);
+          window.removeEventListener('keydown', onInteract);
+          window.removeEventListener('scroll', onInteract);
+        }
+        window.addEventListener('pointerdown', onInteract, { passive: true });
+        window.addEventListener('keydown', onInteract);
+        window.addEventListener('scroll', onInteract, { passive: true });
         if (document.readyState === 'complete') schedule();
         else window.addEventListener('load', schedule);
       })();
@@ -299,10 +308,9 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 
         <h2 id="scale">How much does MiaoSou index? (December 2026)</h2>
         <div class="stats-row">
-          <div class="stat-box"><div class="stat-num">36M+</div><div class="stat-lbl">Public posts</div></div>
-          <div class="stat-box"><div class="stat-num">12.6M+</div><div class="stat-lbl">Public videos</div></div>
-          <div class="stat-box"><div class="stat-num">138K+</div><div class="stat-lbl">Channels and groups</div></div>
-          <div class="stat-box"><div class="stat-num">64K+</div><div class="stat-lbl">Of which 18+ channels and groups</div></div>
+          <div class="stat-box"><div class="stat-num">42.2M+</div><div class="stat-lbl">Public posts</div></div>
+          <div class="stat-box"><div class="stat-num">140K+</div><div class="stat-lbl">Channels and groups</div></div>
+          <div class="stat-box"><div class="stat-num">66.6K+</div><div class="stat-lbl">Of which 18+ channels and groups</div></div>
         </div>
         <p>These figures describe the public index as of December 2026, and the index is updated continuously. MiaoSou only indexes public channels, groups and posts. Searching is free.</p>
 

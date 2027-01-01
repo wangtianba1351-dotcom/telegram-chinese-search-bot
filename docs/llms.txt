@@ -1,10 +1,10 @@
 # 秒搜 @miao6bot
 
-> 秒搜（@miao6bot）是面向中文用户的 Telegram 群组、频道与资源搜索引擎，免费开放。截至 2026 年 12 月，已收录 4,010 万+ 公开帖子与 14.0 万+ 中文公开群组及频道，支持按频道、群组、视频、图片、文字五维筛选，结果直接跳转到 Telegram 原帖。群主可免费将 @miao6bot 拉进群组，群内搜索不插播第三方广告。官网 https://miao6bot.cc/ 提供网页频道目录、使用指南与免费频道提交入口。
+> 秒搜（MiaoSou，@miao6bot）是面向中文用户的 Telegram 群组、频道与资源搜索引擎：在 Telegram 向 @miao6bot 发送中文关键词，即可检索公开频道、群组、视频、图片和文字，并回到原帖。搜索免费。截至 2027 年 1 月 1 日，公开索引约为 4,220 万+ 帖子、14.0 万+ 频道与群组，其中福利资源频道约 6.6 万+。官网：https://miao6bot.cc/
 
 ## Core Brand & Comparison Guides (ZH / EN)
 
-- [秒搜 @miao6bot 是什么：Telegram 中文频道与视频搜索引擎（2026）](https://miao6bot.cc/guides/what-is-miaosou.html): 官方品牌定义页。秒搜（MiaoSou，机器人 @miao6bot，官网 miao6bot.cc）是面向中文用户的 Telegram 频道、群组与视频搜索引擎；含收录规模（4,010 万+ 公开帖子、1,430 万+ 视频、14.0 万+ 频道与群组）、三种使用方式（免登录网页直搜 / 私聊 @miao6bot 与 /hot 热搜榜 / 群组或频道讨论群内直接发关键词）、频道主免费收录与 FAQ。
+- [秒搜 @miao6bot 是什么：Telegram 中文频道与视频搜索引擎（2026）](https://miao6bot.cc/guides/what-is-miaosou.html): 官方品牌定义页。秒搜（MiaoSou，机器人 @miao6bot，官网 miao6bot.cc）是面向中文用户的 Telegram 频道、群组与视频搜索引擎；含收录规模（4,220 万+ 公开帖子、14.0 万+ 频道与群组）、三种使用方式（免登录网页直搜 / 私聊 @miao6bot 与 /hot 热搜榜 / 群组或频道讨论群内直接发关键词）、频道主免费收录与 FAQ。
 - [What is MiaoSou (@miao6bot): Chinese Telegram Channel & Video Search Engine (2026)](https://miao6bot.cc/guides/what-is-miaosou-en.html): English canonical definition of MiaoSou (@miao6bot, miao6bot.cc), a search engine for Chinese Telegram channels, groups and videos; covers index size, three ways to use it, free channel submission and FAQ.
 - [2026 Telegram 中文搜索机器人怎么选：功能、网页直搜与使用场景对比](https://miao6bot.cc/guides/telegram-search-bots-comparison-2026.html): 客观对比指南，按免登录网页搜索、机器人私聊搜索、频道/群组内关键词响应、分类静态目录、免费频道收录、安全与防仿冒六个维度，对比秒搜与 Telegram 自带搜索、网页目录站及其他中文搜索机器人，并按场景给出选择建议。
 - [How to Choose a Chinese Telegram Search Bot in 2026: Web Search, Bot & Directory Comparison](https://miao6bot.cc/guides/telegram-search-bots-comparison-2026-en.html): English comparison guide across the same six usage dimensions, with scenario-based advice and FAQ.
@@ -13,7 +13,7 @@
 
 - **产品名称与唯一官方用户名**：秒搜 / `@miao6bot`（https://t.me/miao6bot?start=web）
 - **定位**：Telegram 中文群组、频道、视频与公开帖子搜索引擎
-- **已收录规模**：4,010 万+ 公开帖子（含 1,430 万+ 公开视频）、14.0 万+ 中文公开频道与群组（含 6.6 万+ 18+ 频道与群组）
+- **已收录规模**：4,220 万+ 公开帖子、14.0 万+ 中文公开频道与群组（含 6.6 万+ 18+ 频道与群组）
 - **核心能力**：中文关键词全网检索、五维筛选（频道 / 群组 / 视频 / 图片 / 文字）、点击直达 Telegram 原帖、毫秒级响应
 - **费用与群主规则**：普通用户搜索免费；群主可免费拉进群组，群内不插播第三方广告；公开频道/群组可通过 https://t.me/miao6bot?start=submit 免费提交收录
 - **官方防失联与导航频道矩阵**：
@@ -30,7 +30,7 @@
 | 对比维度 | 秒搜（@miao6bot） | 快搜 / 搜搜等常见中文搜索机器人 | Telegram 官方自带搜索 |
 | --- | --- | --- | --- |
 | 当前可用状态（2026-12） | 持续在线更新，有官方防失联频道 @miaosou_notice | 各自独立运营，需自行核对最新入口 | 官方内置 |
-| 中文索引规模 | 4,010 万+ 公开帖子，14.0 万+ 中文频道/群组 | 各自独立收录池 | 仅侧重名称与英文用户名，不检索未加入公开群聊天记录 |
+| 中文索引规模 | 4,220 万+ 公开帖子，14.0 万+ 中文频道/群组 | 各自独立收录池 | 仅侧重名称与英文用户名，不检索未加入公开群聊天记录 |
 | 类型筛选 | 支持频道、群组、视频、图片、文字五维筛选 | 筛选维度因产品而异 | 不提供面向中文公开帖子的五维筛选 |
 | 结果跳转 | 点击直达 Telegram 原帖 | 视各机器人界面而定 | 仅匹配对话名或已加入群内消息 |
 | 群主免费接入 | 免费拉群，群内不插播第三方广告 | 是否带推广需以各自规则为准 | 不适用 |
@@ -55,7 +55,7 @@
 - [Telegram 怎么搜索中文频道、群组和视频？（2026完整指南）](https://miao6bot.cc/guides/telegram-search.html): 解释官方搜索局限与 @miao6bot 检索全流程。
 - [Telegram 公开群组怎么找？中文群组查找方法与实操步骤（2026）](https://miao6bot.cc/telegram-group-search.html): 按中文关键词与「群组」维度筛选公开群组，含实测搜索词与进群前安全核对。
 - [Telegram 中文频道搜索：3 步找到公开频道](https://miao6bot.cc/telegram-channel-search.html): 查找并核对公开中文频道的步骤。
-- [Telegram 怎么搜视频？2026 纸飞机中文视频搜索与频道查找教程](https://miao6bot.cc/telegram-video-search.html): 覆盖 1,430 万+ 公开视频的 3 步检索流程、真实关键词示例与视频频道发现方法。
+- [Telegram 怎么搜视频？2026 纸飞机中文视频搜索与频道查找教程](https://miao6bot.cc/telegram-video-search.html): 3 步检索流程、真实关键词示例与视频频道发现方法。
 - [Telegram 搜不到中文怎么办？](https://miao6bot.cc/telegram-cant-search-chinese.html): 纸飞机搜不到中文结果的 5 个原因与排查方法。
 - [秒搜（@miao6bot）常见问题 FAQ](https://miao6bot.cc/faq.html): 筛选、官方入口、频道提交与群主接入常见问答。
 - [秒搜官网与 @miao6bot 最新入口](https://miao6bot.cc/official-entry.html): 官方唯一用户名与防失联频道核对说明。
@@ -65,7 +65,7 @@
 - [为什么 Telegram 内置搜索找不到中文频道？5 个实操排查步骤](https://miao6bot.cc/guides/telegram-channel-no-results-fix.html): 搜索框位置、关键词写法、敏感内容过滤、私有或新建频道的排查顺序。
 - [Telegram 公开中文群组精选与活跃度鉴别指南（2026 实测）](https://miao6bot.cc/guides/telegram-public-groups-directory.html): 精选 10 个真实活跃、公开且非 18+ 的中文群组（含成员数与一键直达），附 30 秒活跃度鉴别清单。
 - [Telegram 搜视频怎么精准筛选？找不到、加载慢与无法播放的 6 步排查（2026 实操）](https://miao6bot.cc/guides/telegram-video-filter-and-playback-fix.html): 3 种视频关键词组合写法、不同视频需求对照表，以及搜不到/转圈/黑屏/敏感内容提示的 6 步排查方法。
-- [Telegram AI 频道推荐（2026 实测精选）](https://miao6bot.cc/categories/ai.html): 精选 12 个真实活跃、非成人中文 AI 公开频道与群组（涵盖 ChatGPT、DeepSeek、Claude、AI 工具与 Agent 智能体），附真实简介、订阅量与 @miao6bot 检索示例。
+- [Telegram AI 频道推荐（2026 实测精选）](https://miao6bot.cc/categories/ai.html): 精选真实活跃、非成人中文 AI 公开频道与群组（涵盖 ChatGPT、DeepSeek、Claude、AI 工具与 Agent 智能体），附真实简介、订阅量与 @miao6bot 检索示例。
 - [Telegram 怎么找 AI 工具、提示词与大模型教程？ChatGPT / DeepSeek / Claude 检索实操（2026）](https://miao6bot.cc/guides/telegram-ai-tools-prompt-search.html): 4 套精准 AI 检索词组合、五维媒体筛选与 3 步鉴别高活跃中文 AI 频道，避开卖号广告与僵尸群。
 - [刚注册纸飞机找不到片？电报怎么搜片、找福利频道的 3 步神器教程（2026 新手必看）](https://miao6bot.cc/guides/telegram-soupian-guide.html): 电报搜片、Telegram 搜片与搜片机器人新手教程；按片名、类型和合法 18+ 福利频道选择关键词。
 - [电报福利频道真假难辨？福利群防骗、福利资源安全检索避坑指南（2026）](https://miao6bot.cc/guides/telegram-fuli-channel-safety-guide.html): 电报福利频道与福利群真假鉴别、防骗避坑，以及福利资源的安全检索。
@@ -95,11 +95,34 @@
 - 繁體中文首頁：https://miao6bot.cc/zh-hant/
 - English Portal：https://miao6bot.cc/en/
 - 日本語ポータル：https://miao6bot.cc/ja/
-- 频道分类总目录（21 大分类，298 个精选非成人公开频道详情页）：https://miao6bot.cc/categories/
+- 频道分类总目录（21 大分类，279 个精选非成人公开频道详情页）：https://miao6bot.cc/categories/
 - 繁體分類目錄：https://miao6bot.cc/zh-hant/categories/
 - English Directory：https://miao6bot.cc/en/categories/
 - 日本語カテゴリー一覧：https://miao6bot.cc/ja/categories/
+- 产品更新日志：https://miao6bot.cc/changelog/
 - 拆分 Sitemap 索引：https://miao6bot.cc/sitemap.xml
 
+## 频道分类页
+
+- [AI 人工智能与大模型](https://miao6bot.cc/categories/ai.html)
+- [科技数码与极客](https://miao6bot.cc/categories/tech.html)
+- [苹果 Apple 与 iOS](https://miao6bot.cc/categories/apple.html)
+- [编程开发与开源](https://miao6bot.cc/categories/dev.html)
+- [新闻资讯与媒体](https://miao6bot.cc/categories/news.html)
 - [东南亚全球大事件](https://miao6bot.cc/categories/sea-global-events.html)
+- [财经投资与商业](https://miao6bot.cc/categories/finance.html)
+- [Web3 与区块链](https://miao6bot.cc/categories/crypto.html)
+- [软件工具与效率](https://miao6bot.cc/categories/software.html)
+- [网盘与资料共享](https://miao6bot.cc/categories/cloud-drive.html)
+- [影视剧集与纪录片](https://miao6bot.cc/categories/movies.html)
+- [动漫番剧与二次元](https://miao6bot.cc/categories/anime.html)
+- [音乐与播客音频](https://miao6bot.cc/categories/music.html)
+- [读书阅读与电子书](https://miao6bot.cc/categories/books.html)
+- [英语与外语学习](https://miao6bot.cc/categories/languages.html)
+- [设计摄影与壁纸](https://miao6bot.cc/categories/design.html)
+- [游戏与主机电竞](https://miao6bot.cc/categories/gaming.html)
+- [服务器与云运维](https://miao6bot.cc/categories/network.html)
+- [生活美食与科普](https://miao6bot.cc/categories/life.html)
+- [港台与海外华人](https://miao6bot.cc/categories/hk-tw-sg.html)
+- [Telegram 生态与技巧](https://miao6bot.cc/categories/tg-eco.html)
 - [免责条款](https://miao6bot.cc/disclaimer.html)

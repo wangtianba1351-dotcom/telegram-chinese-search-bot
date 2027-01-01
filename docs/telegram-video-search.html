@@ -21,6 +21,15 @@
           if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
           else setTimeout(loadGA, 1);
         }
+        function onInteract() {
+          loadGA();
+          window.removeEventListener('pointerdown', onInteract);
+          window.removeEventListener('keydown', onInteract);
+          window.removeEventListener('scroll', onInteract);
+        }
+        window.addEventListener('pointerdown', onInteract, { passive: true });
+        window.addEventListener('keydown', onInteract);
+        window.addEventListener('scroll', onInteract, { passive: true });
         if (document.readyState === 'complete') schedule();
         else window.addEventListener('load', schedule);
       })();
@@ -28,7 +37,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Telegram 怎么搜视频？2026 纸飞机中文视频搜索方法与实测示例 — 秒搜 @miao6bot</title>
-    <meta name="description" content="Telegram 怎么搜视频？纸飞机内置搜索只匹配频道名称，找不到帖子里的中文视频。本文用实测关键词演示通过秒搜 @miao6bot（已收录 1,260 万+ 公开视频、3,600 万+ 公开帖子、13.8 万+ 频道与群组）3 步筛选公开视频并直达原帖。" />
+    <meta name="description" content="Telegram 怎么搜视频？纸飞机内置搜索只匹配频道名称，找不到帖子里的中文视频。本文用实测关键词演示通过秒搜 @miao6bot（已收录 4,220 万+ 公开帖子、14.0 万+ 频道与群组）3 步筛选公开视频并直达原帖。" />
     <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
     <link rel="canonical" href="https://miao6bot.cc/telegram-video-search.html" />
     <meta name="theme-color" content="#F5F5F7" />
@@ -38,7 +47,7 @@
     <meta property="og:locale" content="zh_CN" />
     <meta property="og:url" content="https://miao6bot.cc/telegram-video-search.html" />
     <meta property="og:title" content="Telegram 怎么搜视频？2026 纸飞机中文视频搜索方法与实测示例 — 秒搜 @miao6bot" />
-    <meta property="og:description" content="纸飞机内置搜索搜不到帖子里的中文视频？用秒搜 @miao6bot 检索 1,260 万+ 公开视频，按「视频」类型一键筛选并直达 Telegram 原帖，附真实搜索词示例。" />
+    <meta property="og:description" content="纸飞机内置搜索搜不到帖子里的中文视频？用秒搜 @miao6bot 按「视频」类型一键筛选并直达 Telegram 原帖，附真实搜索词示例。" />
     <meta property="og:image" content="https://miao6bot.cc/og.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
@@ -46,7 +55,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@miao6bot" />
     <meta name="twitter:title" content="Telegram 怎么搜视频？2026 纸飞机中文视频搜索方法与实测示例 — 秒搜 @miao6bot" />
-    <meta name="twitter:description" content="用秒搜 @miao6bot 检索 1,260 万+ 公开视频，按「视频」筛选并直达 Telegram 原帖，附真实中文搜索词示例与避坑说明。" />
+    <meta name="twitter:description" content="用秒搜 @miao6bot 按「视频」筛选并直达 Telegram 原帖，附真实中文搜索词示例与避坑说明。" />
     <meta name="twitter:image" content="https://miao6bot.cc/og.jpg" />
     <script type="application/ld+json">
       {
@@ -55,7 +64,7 @@
           {
             "@type": "HowTo",
             "name": "Telegram 怎么搜视频：用秒搜 @miao6bot 3 步找到中文公开视频",
-            "description": "在 Telegram 中通过秒搜 @miao6bot 按中文关键词检索 1,260 万+ 公开视频，切换到「视频」筛选标签并点击直达原帖。",
+            "description": "在 Telegram 中通过秒搜 @miao6bot 按中文关键词切换到「视频」筛选标签并点击直达原帖。",
             "inLanguage": "zh-CN",
             "url": "https://miao6bot.cc/telegram-video-search.html",
             "image": "https://miao6bot.cc/og.jpg",
@@ -108,10 +117,10 @@
               },
               {
                 "@type": "Question",
-                "name": "秒搜 @miao6bot 目前收录了多少公开视频？",
+                "name": "秒搜 @miao6bot 目前收录了多少公开内容？",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "截至 2026 年 12 月 29 日，秒搜 @miao6bot 已收录 1,260 万+ 公开视频、3,600 万+ 公开帖子与 13.8 万+ 中文公开频道与群组（含 6.4 万+ 18+ 频道与群组），并持续同步更新。"
+                  "text": "截至 2026 年 12 月 29 日，秒搜 @miao6bot 已收录 4,220 万+ 公开帖子与 14.0 万+ 中文公开频道与群组（含 6.6 万+ 18+ 频道与群组），并持续同步更新。"
                 }
               },
               {
@@ -164,13 +173,13 @@
       <article class="reader-card topic-card">
         <p class="crumb"><a href="/">首页</a> / Telegram 视频搜索</p>
         <h1>Telegram 怎么搜视频？2026 纸飞机中文视频搜索方法与实测示例</h1>
-        <p class="meta">更新于 2026 年 12 月 29 日 · 秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 实操专题 · 当前索引 1,260 万+ 公开视频</p>
+        <p class="meta">更新于 2026 年 12 月 29 日 · 秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 实操专题 · 可按「视频」筛选</p>
 
         <div class="callout">
           <strong>先说结论：</strong>Telegram 顶部自带搜索只能搜<strong>频道/群组名</strong>和<strong>你已加入的对话</strong>，搜不到未加入频道正文里的中文视频。想在纸飞机里按中文关键词直接找视频，最快的方法是打开 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>，发关键词后点底部的<strong>「视频」</strong>筛选，直达原帖播放。
         </div>
 
-        <p>截至 2026 年 12 月 29 日，秒搜 <strong><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a></strong> 已收录 <strong>3,600 万+ 公开帖子</strong>（其中 <strong>1,260 万+ 为公开视频</strong>）与 <strong>13.8 万+ 中文公开频道与群组</strong>（含 6.4 万+ 18+ 频道与群组）。搜索全程免费、免注册，点击结果直接跳转 Telegram 原帖。</p>
+        <p>截至 2026 年 12 月 29 日，秒搜 <strong><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a></strong> 已收录 <strong>4,220 万+ 公开帖子</strong>（其中 <strong>公开视频</strong>）与 <strong>14.0 万+ 中文公开频道与群组</strong>（含 6.6 万+ 18+ 频道与群组）。搜索全程免费、免注册，点击结果直接跳转 Telegram 原帖。</p>
 
         <div class="cta-row">
           <a class="btn btn-blue" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">立即打开 @miao6bot 搜视频</a>
@@ -193,7 +202,7 @@
         </ol>
 
         <h2>三、真实中文视频搜索词示例（按场景照抄）</h2>
-        <p>在 <strong>1,260 万+ 公开视频</strong>索引里，关键词越具体、越少废话，命中率越高。以下是不同需求的实测搜索写法：</p>
+        <p>在公开视频结果里，关键词越具体、越少废话，命中率越高。以下是不同需求的实测搜索写法：</p>
         <table>
           <thead>
             <tr>
@@ -233,7 +242,7 @@
 
         <h2>四、机器人内搜视频 vs 官网网页目录，怎么配合最高效？</h2>
         <ul>
-          <li><strong>找单条具体视频 -> 用 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>：</strong>直接命中 1,260 万+ 公开视频帖子，支持「视频 / 频道 / 群组 / 图片 / 文字」五维切换，适合按片名、教程名精准定位。</li>
+          <li><strong>找单条具体视频 -> 用 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>：</strong>直接检索公开视频帖子，支持「视频 / 频道 / 群组 / 图片 / 文字」五维切换，适合按片名、教程名精准定位。</li>
           <li><strong>找长期稳定更新的视频频道 -> 用 <a href="/#search">秒搜官网 miao6bot.cc</a>：</strong>在浏览器里先按「订阅最多」筛选活跃中文频道，核对简介与更新频率后再一键跳进 Telegram 订阅。</li>
           <li><strong>想看视频演示 -> 84 秒实操教程：</strong>也可以先看官方 YouTube 演示 <a href="https://youtu.be/_KDz8LN6Qz8" target="_blank" rel="noopener noreferrer">用 /hot 热搜榜 + 官网筛选 3 步找活跃频道</a>，或 5 分钟 <a href="https://youtu.be/4MCXi9enR84" target="_blank" rel="noopener noreferrer">萌新完整搜中文教程</a>。</li>
         </ul>
@@ -275,7 +284,7 @@
         <div class="footer-grid">
           <div>
             <h2>秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a></h2>
-            <p class="legal">面向中文用户的 Telegram 群组、频道与公开视频搜索引擎。截至 2026 年 12 月 29 日已收录 3,600 万+ 公开帖子（含 1,260 万+ 视频）与 13.8 万+ 公开频道与群组。</p>
+            <p class="legal">面向中文用户的 Telegram 群组、频道与公开视频搜索引擎。截至 2026 年 12 月 29 日已收录 4,220 万+ 公开帖子（含 公开视频）与 14.0 万+ 公开频道与群组。</p>
           </div>
           <div>
             <h2>官方入口</h2>

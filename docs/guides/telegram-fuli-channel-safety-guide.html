@@ -20,6 +20,15 @@
           if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
           else setTimeout(loadGA, 1);
         }
+        function onInteract() {
+          loadGA();
+          window.removeEventListener('pointerdown', onInteract);
+          window.removeEventListener('keydown', onInteract);
+          window.removeEventListener('scroll', onInteract);
+        }
+        window.addEventListener('pointerdown', onInteract, { passive: true });
+        window.addEventListener('keydown', onInteract);
+        window.addEventListener('scroll', onInteract, { passive: true });
         if (document.readyState === 'complete') schedule();
         else window.addEventListener('load', schedule);
       })();
@@ -166,13 +175,13 @@
       <article class="reader-card topic-card">
         <p class="crumb"><a href="/">首页</a> / 福利频道防骗指南</p>
         <h1>电报福利频道真假难辨？福利群防骗、福利资源安全检索避坑指南（2026）</h1>
-        <p class="meta">发布于 2026 年 12 月 31 日 · 秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 实战指南 · 全库 4,010 万+ 公开帖子</p>
+        <p class="meta">发布于 2026 年 12 月 31 日 · 秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 实战指南 · 全库 4,220 万+ 公开帖子</p>
 
         <div class="callout">
           <strong>「最后 10 个名额」「付 9.9 元解锁全部」——电报福利频道里最诱人的提示，往往最值得警惕。</strong>别急着加群：先核对用户名、历史内容和进群条件。只要对方要求预付费、安装陌生程序或提供验证码，立刻退出。下面这套检查方法，同样适用于福利资源的检索。
         </div>
 
-        <p>截至 2026 年 12 月 31 日，秒搜已收录 <strong>4,010 万+ 公开帖子</strong>（含 <strong>1,430 万+ 公开视频</strong>）和 <strong>14.0 万+ 公开频道与群组</strong>，其中 <strong>6.6 万+ 18+ 频道与群组</strong>。 收录数量只说明公开来源很多，并不代表秒搜为每个频道或群组做了担保。本篇只讲<strong>已经搜到候选频道之后如何辨真假、避风险</strong>；如果你还不知道第一次该搜什么，请先看 <a href="/guides/telegram-soupian-guide.html">电报搜片与福利频道发现教程</a>。</p>
+        <p>截至 2026 年 12 月 31 日，秒搜已收录 <strong>4,220 万+ 公开帖子</strong>和 <strong>14.0 万+ 公开频道与群组</strong>，其中 <strong>6.6 万+ 18+ 频道与群组</strong>。 收录数量只说明公开来源很多，并不代表秒搜为每个频道或群组做了担保。本篇只讲<strong>已经搜到候选频道之后如何辨真假、避风险</strong>；如果你还不知道第一次该搜什么，请先看 <a href="/guides/telegram-soupian-guide.html">电报搜片与福利频道发现教程</a>。</p>
         <div class="callout"><strong>18+ 提示：</strong>本文为非露骨的文字搜索教程。涉及 18+ 的内容仅面向成年人，且只限合法、所有参与者均同意发布的内容；严禁涉及未成年人、非自愿或私密泄露内容，以及血腥暴力内容。</div>
 
         <h2>一、加入前 30 秒：电报福利频道真假鉴别对照表</h2>
@@ -220,7 +229,12 @@
         <p>如果某个频道显示「无法显示」，不要安装别人推荐的解锁工具，先按 <a href="/guides/cannot-display.html">Telegram「无法显示」安全排查</a> 判断原因。只想找正常影视内容的话，可以浏览 <a href="/categories/movies.html">精选影视与纪录片频道</a>；寻找单条视频的方法见 <a href="/telegram-video-search.html">Telegram 怎么搜视频</a>。</p>
 
         <h2>五、常见问题</h2>
-        {FAQ}
+        <div class="topic-faq">
+        <details open><summary>福利频道订阅人数很多，就一定是真的吗？</summary><p>不一定。订阅数和播放量只能作为参考。更有价值的是核对用户名、置顶公告、历史更新，以及管理员是否要求你离开 Telegram 付款或安装程序。</p></details>
+        <details><summary>福利资源这类热词搜出来的内容可以直接转发吗？</summary><p>不建议。热门标题可能拼接旧闻或盗用他人内容。先找原始发布来源，再用可信媒体核实；涉及私人影像、个人联系方式或当事人未同意传播的内容，不要保存、转发或付费购买，应直接举报。</p></details>
+        <details><summary>已经给可疑福利群付了钱，或者发出了验证码，怎么办？</summary><p>立即停止继续付款，保留聊天记录和付款凭证并联系支付平台。若泄露了登录验证码，进入 Telegram「设置 → 设备」终止不认识的会话，并开启两步验证；安装过可疑程序的，断开其权限并卸载，必要时用另一台可信设备处理账号。</p></details>
+        <details><summary>加入福利群后，怎么减少陌生人打扰？</summary><p>在 Telegram 的「设置 → 隐私与安全」中，把手机号码、最后上线时间设为「没有人」或「我的联系人」，并限制谁能邀请你加入群组。遇到主动私聊的所谓客服，直接拉黑并举报。</p></details>
+        </div>
 
         <div class="cta-row" style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap">
           <a class="btn btn-blue" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">打开 @miao6bot 搜索公开来源</a>
@@ -247,7 +261,7 @@
         <div class="footer-grid">
           <div>
             <h2>秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a></h2>
-            <p>免费开放的 Telegram 中文频道、群组与资源搜索引擎，实时覆盖 4,010 万+ 公开帖子、1,430 万+ 公开视频与 14.0 万+ 公开频道与群组。</p>
+            <p>免费开放的 Telegram 中文频道、群组与资源搜索引擎，实时覆盖 4,220 万+ 公开帖子与 14.0 万+ 公开频道与群组。</p>
           </div>
           <div>
             <h2>官方入口</h2>

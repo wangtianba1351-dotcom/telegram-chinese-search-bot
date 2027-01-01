@@ -20,6 +20,15 @@
           if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
           else setTimeout(loadGA, 1);
         }
+        function onInteract() {
+          loadGA();
+          window.removeEventListener('pointerdown', onInteract);
+          window.removeEventListener('keydown', onInteract);
+          window.removeEventListener('scroll', onInteract);
+        }
+        window.addEventListener('pointerdown', onInteract, { passive: true });
+        window.addEventListener('keydown', onInteract);
+        window.addEventListener('scroll', onInteract, { passive: true });
         if (document.readyState === 'complete') schedule();
         else window.addEventListener('load', schedule);
       })();
@@ -166,13 +175,13 @@
       <article class="reader-card topic-card">
         <p class="crumb"><a href="/">首页</a> / 电报搜片教程</p>
         <h1>刚注册纸飞机找不到片？电报怎么搜片、找福利频道的 3 步神器教程（2026 新手必看）</h1>
-        <p class="meta">发布于 2026 年 12 月 31 日 · 秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 实战指南 · 全库 4,010 万+ 公开帖子</p>
+        <p class="meta">发布于 2026 年 12 月 31 日 · 秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 实战指南 · 全库 4,220 万+ 公开帖子</p>
 
         <div class="callout">
           <strong>刚注册纸飞机，别人都在看片，你却连一个频道都找不到？</strong>别再一条条翻了。电报搜片最快的办法是打开搜片机器人 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">秒搜 @miao6bot</a>，点击「开始」，直接发送短关键词（如 <code>电影</code>、<code>纪录片</code>），再按<strong>「频道」</strong>或<strong>「群组」</strong>筛选。先找到长期更新的来源，再进频道搜你要的那一部。
         </div>
 
-        <p>截至 2026 年 12 月 31 日，秒搜已收录 <strong>4,010 万+ 公开帖子</strong>（含 <strong>1,430 万+ 公开视频</strong>）和 <strong>14.0 万+ 公开频道与群组</strong>，其中 <strong>6.6 万+ 18+ 频道与群组</strong>。 这些公开来源分散在 Telegram 各处，像一座平时不容易逛到的隐形资源库。本篇专门讲 Telegram 搜片与福利频道的发现方法；如果你只想按条件找某一条视频，请看 <a href="/telegram-video-search.html">Telegram 怎么搜视频</a>。</p>
+        <p>截至 2026 年 12 月 31 日，秒搜已收录 <strong>4,220 万+ 公开帖子</strong>和 <strong>14.0 万+ 公开频道与群组</strong>，其中 <strong>6.6 万+ 18+ 频道与群组</strong>。 这些公开来源分散在 Telegram 各处，像一座平时不容易逛到的隐形资源库。本篇专门讲 Telegram 搜片与福利频道的发现方法；如果你只想按条件找某一条视频，请看 <a href="/telegram-video-search.html">Telegram 怎么搜视频</a>。</p>
         <div class="callout"><strong>18+ 提示：</strong>本文为非露骨的文字搜索教程。涉及 18+ 的内容仅面向成年人，且只限合法、所有参与者均同意发布的内容；严禁涉及未成年人、非自愿或私密泄露内容，以及血腥暴力内容。</div>
 
         <h2>一、电报搜片 3 步：从搜不到资源到锁定常更频道</h2>
@@ -213,7 +222,12 @@
         <p>如果你是因为福利资源等热门话题找过来，先别急着相信「完整版」之类的标题。更完整的辨别方法见 <a href="/guides/telegram-fuli-channel-safety-guide.html">电报福利频道真假鉴别、福利群防骗与福利资源安全检索指南</a>。如果频道能搜到却提示无法显示，请参考 <a href="/guides/cannot-display.html">Telegram「无法显示」排查教程</a>。</p>
 
         <h2>五、常见问题</h2>
-        {FAQ}
+        <div class="topic-faq">
+        <details open><summary>纸飞机注册后怎么搜片？一定要先加很多群吗？</summary><p>不需要。打开 @miao6bot 点击「开始」，发送一个短关键词，再切换到「频道」或「群组」。先收藏两三个持续更新的来源，比一次加入几十个群更容易找到内容。</p></details>
+        <details><summary>搜片机器人和福利频道有什么区别？</summary><p>搜片机器人是用来检索的工具：你发一个关键词，它返回多个公开频道、群组或帖子。福利频道则是单一发布来源，只能看到该频道自己发过的内容。先用机器人发现来源，再进频道追更，两者配合使用。</p></details>
+        <details><summary>电报看片安全吗？</summary><p>只看公开内容、使用官方 Telegram 客户端，可以降低风险。陌生人以解锁为由索要付款、登录验证码或要求安装文件时，立即停止。详细判断方法见电报福利频道真假鉴别与防骗指南。</p></details>
+        <details><summary>换了好几个词还是搜不到资源，怎么办？</summary><p>先删掉年份、画质等附加条件，只保留片名或类型中最核心的一个词；仍没有结果时，再试英文原名或拆开词分别搜索。成人相关结果被隐藏时，可查看无法显示排查教程。</p></details>
+        </div>
 
         <div class="cta-row" style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap">
           <a class="btn btn-blue" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">打开 @miao6bot，马上找常更频道</a>
@@ -240,7 +254,7 @@
         <div class="footer-grid">
           <div>
             <h2>秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a></h2>
-            <p>免费开放的 Telegram 中文频道、群组与资源搜索引擎，实时覆盖 4,010 万+ 公开帖子、1,430 万+ 公开视频与 14.0 万+ 公开频道与群组。</p>
+            <p>免费开放的 Telegram 中文频道、群组与资源搜索引擎，实时覆盖 4,220 万+ 公开帖子与 14.0 万+ 公开频道与群组。</p>
           </div>
           <div>
             <h2>官方入口</h2>

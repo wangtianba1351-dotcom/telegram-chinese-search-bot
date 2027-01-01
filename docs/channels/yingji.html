@@ -20,6 +20,15 @@
           if ('requestIdleCallback' in window) requestIdleCallback(loadGA, { timeout: 2000 });
           else setTimeout(loadGA, 1);
         }
+        function onInteract() {
+          loadGA();
+          window.removeEventListener('pointerdown', onInteract);
+          window.removeEventListener('keydown', onInteract);
+          window.removeEventListener('scroll', onInteract);
+        }
+        window.addEventListener('pointerdown', onInteract, { passive: true });
+        window.addEventListener('keydown', onInteract);
+        window.addEventListener('scroll', onInteract, { passive: true });
         if (document.readyState === 'complete') schedule();
         else window.addEventListener('load', schedule);
       })();
@@ -163,7 +172,7 @@ h3{margin:0 0 8px;font-size:17px;line-height:1.35}
           <h2 style="margin:0">同分类推荐：影视剧集与纪录片</h2>
           <a href="/categories/movies.html" style="font-weight:600;font-size:14px">查看该分类全部 16 个频道 →</a>
         </div>
-        <div class="grid"><div class="card"><div class="card-title"><a href="/channels/aliyun_4k_movies.html">阿里、夸克、百度网盘4K影视资源</a></div><div class="meta-row"><span>@aliyun_4k_movies</span><span>22.2 万 订阅</span></div><p class="card-desc">欢迎你来到4K影视频道，频道管理都是影视爱好者，主要分享以4K画质为主的电影、电视剧、纪录片、动画等影视资源。当然也有其他画质资源：如1080P、720P的稀缺资源。</p></div><div class="card"><div class="card-title"><a href="/channels/quark_movies.html">夸克云盘影视资源频道</a></div><div class="meta-row"><span>@quark_movies</span><span>10.8 万 订阅</span></div><p class="card-desc">此频道未开放投稿。因为开放投稿，不是盗发他人资源，就是夹杂广告，懒得管理，故不开放投稿。。。</p></div><div class="card"><div class="card-title"><a href="/channels/videoshd0.html">高清修复三级经典电影分享</a></div><div class="meta-row"><span>@videoshd0</span><span>8.6 万 订阅</span></div><p class="card-desc">广告自助 @ysgsplan_bot ​🎬 这里是您的专属影视库，致力于为您筛选全球优质内容。 ✅ 高清画质：只分享高质量资源，拒绝模糊。 🔄 定期更新：每日/每周保持活跃，带你发现最新热…</p></div><div class="card"><div class="card-title"><a href="/channels/oscar_4kmovies.html">奥斯卡4K蓝光(精品)影视磁力站🍟</a></div><div class="meta-row"><span>@oscar_4kmovies</span><span>8.4 万 订阅</span></div><p class="card-desc">奥斯卡主要分享 4K蓝光 影视原盘、Remux、电影资讯、磁力、影视网盘 影迷交流群组: @Oscarono 广告/合作： @XiangxiuerBot</p></div><div class="card"><div class="card-title"><a href="/channels/movies_metamm.html">Youxiu 全球影视搜索</a></div><div class="meta-row"><span>@movies_metamm</span><span>7.8 万 订阅</span></div><p class="card-desc">最新影视发布频道👉 https://t.me/Macau_movie 👈 影视预告解说频道👉 https://t.me/youxiu_movie 👈 Youxiu影视铁粉打卡群👉 t.me…</p></div><div class="card"><div class="card-title"><a href="/channels/ahmufa18.html">经典电影|影视天地|影视精选</a></div><div class="meta-row"><span>@ahmufa18</span><span>7.1 万 订阅</span></div><p class="card-desc">经典电影，专注分享国内外优秀经典影片，汇集香港经典、国产老片、欧美佳作及世界影史名作。无论是令人难忘的精彩剧情，还是深入人心的经典角色，都带你重温那些值得反复回味的电影时光。 #港片经典…</p></div></div>
+        <div class="grid"><div class="card"><div class="card-title"><a href="/channels/aliyun_4k_movies.html">阿里、夸克、百度网盘4K影视资源</a></div><div class="meta-row"><span>@aliyun_4k_movies</span><span>22.2 万 订阅</span></div><p class="card-desc">欢迎你来到4K影视频道，频道管理都是影视爱好者，主要分享以4K画质为主的电影、电视剧、纪录片、动画等影视资源。当然也有其他画质资源：如1080P、720P的稀缺资源。</p></div><div class="card"><div class="card-title"><a href="/channels/quark_movies.html">夸克云盘影视资源频道</a></div><div class="meta-row"><span>@quark_movies</span><span>10.8 万 订阅</span></div><p class="card-desc">此频道未开放投稿。因为开放投稿，不是盗发他人资源，就是夹杂广告，懒得管理，故不开放投稿。。。</p></div>
       </section>
     </main>
     <footer class="footer">
