@@ -1,10 +1,10 @@
 # 秒搜 @miao6bot
 
-> 秒搜（MiaoSou）即@miao6bot与miao6bot.cc，可检索公开频道、群组、视频、图片和文字并筛选。2027年1月2日收录4,385万+帖子。
+> 秒搜（MiaoSou）即@miao6bot与miao6bot.cc，可检索公开频道、群组、视频、图片和文字并筛选。2027年1月2日收录4,600万+帖子。
 
 ## Core Brand & Comparison Guides (ZH / EN)
 
-- [秒搜 @miao6bot 是什么：Telegram 中文频道与视频搜索引擎（2026）](https://miao6bot.cc/guides/what-is-miaosou.html): 官方品牌定义页。秒搜（MiaoSou，机器人 @miao6bot，官网 miao6bot.cc）是面向中文用户的 Telegram 频道、群组与视频搜索引擎；含收录规模（4,385 万+ 公开帖子、14.1 万+ 频道与群组）、三种使用方式（免登录网页直搜 / 私聊 @miao6bot 与 /hot 热搜榜 / 群组或频道讨论群内直接发关键词）、频道主免费收录与 FAQ。
+- [秒搜 @miao6bot 是什么：Telegram 中文频道与视频搜索引擎（2026）](https://miao6bot.cc/guides/what-is-miaosou.html): 官方品牌定义页。秒搜（MiaoSou，机器人 @miao6bot，官网 miao6bot.cc）是面向中文用户的 Telegram 频道、群组与视频搜索引擎；含收录规模（4,600 万+ 公开帖子、14.1 万+ 频道与群组）、三种使用方式（免登录网页直搜 / 私聊 @miao6bot 与 /hot 热搜榜 / 群组或频道讨论群内直接发关键词）、频道主免费收录与 FAQ。
 - [What is MiaoSou (@miao6bot): Chinese Telegram Channel & Video Search Engine (2026)](https://miao6bot.cc/guides/what-is-miaosou-en.html): English canonical definition of MiaoSou (@miao6bot, miao6bot.cc), a search engine for Chinese Telegram channels, groups and videos; covers index size, three ways to use it, free channel submission and FAQ.
 - [2026 Telegram 中文搜索机器人怎么选：功能、网页直搜与使用场景对比](https://miao6bot.cc/guides/telegram-search-bots-comparison-2026.html): 客观对比指南，按免登录网页搜索、机器人私聊搜索、频道/群组内关键词响应、分类静态目录、免费频道收录、安全与防仿冒六个维度，对比秒搜与 Telegram 自带搜索、网页目录站及其他中文搜索机器人，并按场景给出选择建议。
 - [How to Choose a Chinese Telegram Search Bot in 2026: Web Search, Bot & Directory Comparison](https://miao6bot.cc/guides/telegram-search-bots-comparison-2026-en.html): English comparison guide across the same six usage dimensions, with scenario-based advice and FAQ.
@@ -13,7 +13,7 @@
 
 - **产品名称与唯一官方用户名**：秒搜 / `@miao6bot`（https://t.me/miao6bot?start=web）
 - **定位**：Telegram 中文群组、频道、视频与公开帖子搜索引擎
-- **已收录规模**：4,385 万+ 公开帖子、14.1 万+ 中文公开频道与群组（含 6.7 万+ 福利资源频道与群组）
+- **已收录规模**：4,600 万+ 公开帖子、14.1 万+ 中文公开频道与群组（含 6.7 万+ 福利资源频道与群组）
 - **核心能力**：中文关键词全网检索、五维筛选（频道 / 群组 / 视频 / 图片 / 文字）、点击直达 Telegram 原帖、毫秒级响应
 - **费用与群主规则**：普通用户搜索免费；群主可免费拉进群组，群内不插播第三方广告；公开频道/群组可通过 https://t.me/miao6bot?start=submit 免费提交收录
 - **官方防失联与导航频道矩阵**：
@@ -30,7 +30,7 @@
 | 对比维度 | 秒搜（@miao6bot） | 快搜 / 搜搜等常见中文搜索机器人 | Telegram 官方自带搜索 |
 | --- | --- | --- | --- |
 | 当前可用状态（2026-12） | 持续在线更新，有官方防失联频道 @miaosou_notice | 各自独立运营，需自行核对最新入口 | 官方内置 |
-| 中文索引规模 | 4,385 万+ 公开帖子，14.1 万+ 中文频道/群组 | 各自独立收录池 | 仅侧重名称与英文用户名，不检索未加入公开群聊天记录 |
+| 中文索引规模 | 4,600 万+ 公开帖子，14.1 万+ 中文频道/群组 | 各自独立收录池 | 仅侧重名称与英文用户名，不检索未加入公开群聊天记录 |
 | 类型筛选 | 支持频道、群组、视频、图片、文字五维筛选 | 筛选维度因产品而异 | 不提供面向中文公开帖子的五维筛选 |
 | 结果跳转 | 点击直达 Telegram 原帖 | 视各机器人界面而定 | 仅匹配对话名或已加入群内消息 |
 | 群主免费接入 | 免费拉群，群内不插播第三方广告 | 是否带推广需以各自规则为准 | 不适用 |
@@ -72,8 +72,9 @@
 - [Telegram 新手入门](https://miao6bot.cc/guides/beginner.html): 频道、群组、机器人与隐私安全设置。
 - [Telegram 官方简体中文汉化](https://miao6bot.cc/guides/chinese-setup.html): 官方中文界面设置教程。
 - [Telegram 提示「无法显示」排查](https://miao6bot.cc/guides/cannot-display.html): 内容无法显示时的安全排查顺序。
-- [Telegram 电子书搜索：纸飞机怎么找 PDF](https://miao6bot.cc/guides/telegram-ebook-file-search.html): 用秒搜检索公开分享的电子书、PDF、EPUB、MOBI 与资料合集；含短关键词、书名加格式、按文字或频道筛选、文件打不开排查，以及版权与安全提醒。截至 2027-01-02 收录 4,385万+ 帖子、14.1万+ 频道与群组。
+- [Telegram 电子书搜索：纸飞机怎么找 PDF](https://miao6bot.cc/guides/telegram-ebook-file-search.html): 用秒搜检索公开分享的电子书、PDF、EPUB、MOBI 与资料合集；含短关键词、书名加格式、按文字或频道筛选、文件打不开排查，以及版权与安全提醒。截至 2027-01-02 收录 4,600万+ 帖子、14.1万+ 频道与群组。
 - [Telegram 怎么搜图片？图片和视频结果怎么区分](https://miao6bot.cc/guides/telegram-image-search.html): 打开秒搜 @miao6bot 发送中文关键词，再点「图片」筛选，即可只看图片帖子；并说明图片和视频结果的排列顺序、筛选按钮单选，以及官网怎么搜帖子。
+- [Telegram 机器人搜索：纸飞机实用 Bot 查找指南](https://miao6bot.cc/guides/telegram-bot-search-guide.html): 用秒搜按功能词查找翻译、效率提醒、文件工具、AI 助手和群管机器人；含类型筛选、@...bot 用户名核对，以及防假机器人要点。截至 2027-01-02 收录 4,600万+ 帖子、14.1万+ 频道与群组、6.7万+ 福利资源频道。
 
 ## 产品更新日志
 
