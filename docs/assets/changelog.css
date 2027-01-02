@@ -116,6 +116,15 @@ a:focus-visible,button:focus-visible{outline:2px solid #4f86f7;outline-offset:3p
 .cl-detail li::marker{color:#8eabef}
 .cl-detail a,.cl-end a{color:#3474df}
 .cl-note{font-size:13px;color:#858b9c;line-height:1.7}
+.cl-detail p{font-size:16px;line-height:1.9;color:#414756;margin:0 0 14px;overflow-wrap:anywhere}
+.cl-define{font-size:16px;line-height:1.9;color:#414756;margin:0 0 22px;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.72);border:1px solid rgba(140,153,184,.18)}
+.cl-section h2{align-items:flex-start}
+.cl-h2-text{display:block;min-width:0}
+.cl-h2-sub{display:block;margin-top:4px;font-size:13px;line-height:1.5;font-weight:500;color:#6d7690}
+.cl-section h3{font-size:17px;line-height:1.5;margin:18px 0 8px;color:#202330}
+.cl-compare{width:100%;border-collapse:collapse;margin:0 0 16px;font-size:15px}
+.cl-compare th,.cl-compare td{border-bottom:1px solid rgba(155,166,194,.28);padding:10px 8px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.cl-compare th{color:#202330;font-weight:650;background:rgba(233,239,255,.7)}
 .cl-related{margin:32px 0}
 .cl-related h2{font-size:16px;margin:0 0 12px}
 .cl-related ul{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
@@ -163,7 +172,12 @@ a:focus-visible,button:focus-visible{outline:2px solid #4f86f7;outline-offset:3p
  .cl-summary{font-size:16px;padding-bottom:24px;margin-bottom:24px}
  .cl-section{padding:22px 20px;border-radius:16px}
  .cl-section h2{font-size:19px}
- .cl-detail li{font-size:15px}
+ .cl-detail li,.cl-detail p,.cl-define{font-size:15px}
+ .cl-compare,.cl-compare tbody,.cl-compare tr,.cl-compare td{display:block;width:100%}
+ .cl-compare thead{display:none}
+ .cl-compare tr{padding:10px 0;border-bottom:1px solid rgba(155,166,194,.28)}
+ .cl-compare td{border:0;padding:4px 0}
+ .cl-compare td::before{content:attr(data-label);display:block;color:#858b9c;font-size:12px;font-weight:650}
  .cl-cta{padding:24px 20px;align-items:flex-start;flex-direction:column;gap:16px}
  .cl-pager{grid-template-columns:1fr}
  .cl-pager .older{grid-column:1;text-align:left}
