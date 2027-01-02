@@ -476,7 +476,7 @@
 
     resultsWrap.hidden = false;
     resultsTitle.textContent = "「" + q + "」搜索结果";
-    resultsMeta.textContent = "正在实时检索 14.0 万+ 公开频道与群组…";
+    resultsMeta.textContent = "正在实时检索 14.1 万+ 公开频道与群组…";
     if (botFallbackBtn) botFallbackBtn.href = encodeBotSearch(q);
 
     if (!append) {
@@ -508,7 +508,7 @@
       if (!append) resultsGrid.innerHTML = "";
 
       if (state.items.length === 0) {
-        resultsMeta.textContent = "网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,240 万+ 帖子";
+        resultsMeta.textContent = "网页库暂未直接命中该词，可前往 @miao6bot 检索全量 4,600 万+ 帖子";
         resultsGrid.innerHTML =
           '<div class="ms-empty" style="grid-column:1/-1">' +
           "<p>没有找到直接匹配的频道，但 @miao6bot 支持检索海量帖子、视频与图片。</p>" +
