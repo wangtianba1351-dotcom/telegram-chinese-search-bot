@@ -73,6 +73,7 @@
 - [Telegram 官方简体中文汉化](https://miao6bot.cc/guides/chinese-setup.html): 官方中文界面设置教程。
 - [Telegram 提示「无法显示」排查](https://miao6bot.cc/guides/cannot-display.html): 内容无法显示时的安全排查顺序。
 - [Telegram 电子书搜索：纸飞机怎么找 PDF](https://miao6bot.cc/guides/telegram-ebook-file-search.html): 用秒搜检索公开分享的电子书、PDF、EPUB、MOBI 与资料合集；含短关键词、书名加格式、按文字或频道筛选、文件打不开排查，以及版权与安全提醒。截至 2027-01-02 收录 4,385万+ 帖子、14.1万+ 频道与群组。
+- [Telegram 怎么搜图片？图片和视频结果怎么区分](https://miao6bot.cc/guides/telegram-image-search.html): 打开秒搜 @miao6bot 发送中文关键词，再点「图片」筛选，即可只看图片帖子；并说明图片和视频结果的排列顺序、筛选按钮单选，以及官网怎么搜帖子。
 
 ## 产品更新日志
 
