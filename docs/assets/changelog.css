@@ -133,8 +133,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #4f86f7;outline-offset:3p
 .cl-cta{margin:42px 0 28px;padding:30px 32px;border-radius:20px;background:linear-gradient(120deg,rgba(226,233,255,.95),rgba(241,245,255,.92));border:1px solid #fff;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .cl-cta h2{font-size:21px;margin:0 0 6px;color:#202330}
 .cl-cta p{margin:0;color:#656d80;font-size:15px}
-.cl-cta .cl-cta-button,.cl-end .cl-cta-button{display:inline-flex;align-items:center;justify-content:center;background:#4f86f7;color:#fff;padding:12px 24px;border-radius:999px;font-weight:600;white-space:nowrap;text-decoration:none;transition:background .2s ease}
-.cl-cta .cl-cta-button:hover,.cl-end .cl-cta-button:hover{background:#4078e8}
+.cl-cta .cl-cta-button,.cl-end .cl-cta-button{display:inline-flex;align-items:center;justify-content:center;background:#1d4ed8;color:#fff;padding:12px 24px;border-radius:999px;font-weight:600;white-space:nowrap;text-decoration:none;transition:background .2s ease}
+.cl-cta .cl-cta-button:hover,.cl-end .cl-cta-button:hover{background:#1a46c4;color:#fff}
 .cl-end{margin-top:56px;padding-left:26px;color:#7d8495;font-size:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .cl-pager{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:30px 0}
 .cl-detail .cl-pager a{padding:18px 20px;border:1px solid rgba(140,153,184,.22);border-radius:14px;background:rgba(255,255,255,.5);font-size:15px;color:#303544;transition:border-color .2s ease,background .2s ease}
