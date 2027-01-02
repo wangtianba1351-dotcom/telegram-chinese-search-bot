@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-4GR9GLRYGH');
+      (function () {
+        var loaded = false;
+        function loadGA() {
+          if (loaded) return;
+          loaded = true;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-4GR9GLRYGH';
+          document.head.appendChild(s);
+        }
+        function onInteract() {
+          loadGA();
+          window.removeEventListener('pointerdown', onInteract);
+          window.removeEventListener('keydown', onInteract);
+          window.removeEventListener('scroll', onInteract);
+        }
+        window.addEventListener('pointerdown', onInteract, { passive: true });
+        window.addEventListener('keydown', onInteract);
+        window.addEventListener('scroll', onInteract, { passive: true });
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Telegram 怎么搜图片？图片和视频结果怎么区分</title>
+    <meta name="description" content="Telegram 怎么搜图片？打开秒搜 @miao6bot，发送中文关键词，再点「图片」筛选即可。本文讲清图片和视频结果的排列顺序、筛选按钮单选、「最新」叠加，以及官网怎么搜帖子。" />
+    <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+    <link rel="canonical" href="https://miao6bot.cc/guides/telegram-image-search.html" />
+    <meta name="theme-color" content="#F5F5F7" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="秒搜 @miao6bot" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://miao6bot.cc/guides/telegram-image-search.html" />
+    <meta property="og:title" content="Telegram 怎么搜图片？图片和视频结果怎么区分" />
+    <meta property="og:description" content="Telegram 怎么搜图片？打开秒搜 @miao6bot，发送中文关键词，再点「图片」筛选即可。本文讲清图片和视频结果的排列顺序、筛选按钮单选、「最新」叠加，以及官网怎么搜帖子。" />
+    <meta property="og:image" content="https://miao6bot.cc/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="article:published_time" content="2027-01-02" />
+    <meta property="article:modified_time" content="2027-01-02" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Telegram 怎么搜图片？图片和视频结果怎么区分" />
+    <meta name="twitter:description" content="打开秒搜 @miao6bot 发送中文关键词，再点「图片」筛选，就能在 Telegram 里只看图片帖子。" />
+    <meta name="twitter:image" content="https://miao6bot.cc/og.jpg" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://miao6bot.cc/guides/telegram-image-search.html#article",
+      "headline": "Telegram 怎么搜图片？图片和视频结果怎么区分，一篇讲清楚",
+      "description": "讲解如何在 Telegram 中用秒搜搜索图片，以及图片和视频结果如何按顺序区分、筛选按钮如何单选使用。",
+      "inLanguage": "zh-CN",
+      "url": "https://miao6bot.cc/guides/telegram-image-search.html",
+      "mainEntityOfPage": "https://miao6bot.cc/guides/telegram-image-search.html",
+      "image": "https://miao6bot.cc/og.jpg",
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://miao6bot.cc/#organization",
+        "name": "秒搜编辑部",
+        "url": "https://miao6bot.cc/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://miao6bot.cc/#organization",
+        "name": "秒搜",
+        "url": "https://miao6bot.cc/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://miao6bot.cc/og.jpg"
+        }
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "秒搜",
+        "alternateName": "@miao6bot",
+        "url": "https://t.me/miao6bot?start=web",
+        "applicationCategory": "UtilitiesApplication"
+      },
+      "keywords": [
+        "Telegram 怎么搜图片",
+        "Telegram 图片搜索",
+        "Telegram 中文搜索",
+        "图片和视频结果区分"
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://miao6bot.cc/guides/telegram-image-search.html#howto",
+      "name": "在 Telegram 里用秒搜搜索图片",
+      "description": "打开秒搜机器人，发送中文关键词，点「图片」筛选，再回到原帖核对。",
+      "inLanguage": "zh-CN",
+      "totalTime": "PT1M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "打开机器人",
+          "text": "进入 https://t.me/miao6bot?start=web，核对用户名是 @miao6bot，点击「开始」。",
+          "url": "https://miao6bot.cc/guides/telegram-image-search.html#telegram-怎么搜图片"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "发送关键词",
+          "text": "发送一个简短的中文关键词，比如「壁纸」「头像」「摄影」。口语说法也可以，比如「找壁纸」。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "点「图片」筛选",
+          "text": "在结果下方点「图片」，结果里就只显示图片帖子。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "回到原帖核对",
+          "text": "点开图片帖子回到原帖，看清楚来源频道和发布日期，再决定要不要保存或订阅。"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://miao6bot.cc/guides/telegram-image-search.html#faq",
+      "inLanguage": "zh-CN",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Telegram 怎么搜图片最快？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在 Telegram 里搜图片最快的方法，是打开秒搜 @miao6bot，发送简短的中文关键词，再点结果下方的「图片」筛选，就能只看图片帖子。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么搜出来先是频道，图片在后面？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "秒搜默认先列出全部频道和群组，然后是视频，接着是图片，最后是文件和文字，所以不筛选时图片排在频道和视频后面。点「图片」筛选就能直接只看图片结果。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "视频结果是按什么排序的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "秒搜的视频结果按视频时长排序，长的排在前面。即使短视频发布得更晚，也排在长视频后面。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "筛选按钮可以同时选图片和视频吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不可以。秒搜的筛选按钮一次只能选一个，点了「图片」，「视频」会自动取消。「最新」是附加开关，可以和选中的那一项一起用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "输入「找图片」这样的口语能搜到吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "能。秒搜支持带「搜、找、查」前缀的口语搜索，句子太长时会自动放宽匹配。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "在网页上能搜 Telegram 图片吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "能。在秒搜官网 miao6bot.cc 输入关键词就能搜帖子，图片帖子的卡片上带「图片」标签。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "秒搜收录了多少内容？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "根据秒搜统计接口，截至 2027 年 1 月 2 日，秒搜收录 4,382 万+ 条帖子、14.1 万+ 个频道与群组。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://miao6bot.cc/guides/telegram-image-search.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://miao6bot.cc/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "使用教程",
+          "item": "https://miao6bot.cc/guides/telegram-search.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Telegram 怎么搜图片",
+          "item": "https://miao6bot.cc/guides/telegram-image-search.html"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <script type="module" crossorigin src="/assets/styles-CoaCUbDT.js"></script>
+    <script type="module" crossorigin src="/assets/article-Cm7ZqN2q.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/styles-uR9a61_X.css">
+    <style>
+      .meta, .footer .legal { color: #555558 !important; }
+      main.reader a:not(.btn) { color: #0056b3 !important; text-decoration: underline; text-underline-offset: 2px; }
+      main.reader .table-wrap { max-width: 100%; }
+      @media (max-width: 720px) {
+        main.reader .table-wrap { overflow-x: hidden; }
+        main.reader .table-wrap table { min-width: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#content">跳到正文</a>
+    <header class="nav">
+      <div class="shell nav-inner">
+        <a class="brand" href="/">
+          <span class="logo-wrap"><img src="/miaosou-mark.jpg" alt="秒搜" width="40" height="40" /></span>
+          <span class="brand-name">秒搜</span>
+          <span class="brand-pill">@miao6bot</span>
+        </a>
+        <nav class="nav-links" aria-label="主导航">
+          <a href="/#search">首页搜索</a>
+          <a href="/guides/telegram-search.html">使用教程</a>
+          <a href="/official-entry.html">官方入口</a>
+          <a href="/telegram-video-search.html">视频搜索</a>
+          <a href="#faq">常见问题</a>
+        </nav>
+        <div class="nav-cta"><a class="btn btn-blue" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">打开 @miao6bot</a></div>
+      </div>
+    </header>
+
+    <main class="reader" id="content">
+      <article class="reader-card topic-card">
+        <p class="crumb"><a href="/">首页</a> / <a href="/guides/telegram-search.html">使用教程</a> / Telegram 怎么搜图片</p>
+        <h1>Telegram 怎么搜图片？图片和视频结果怎么区分，一篇讲清楚</h1>
+        <p class="meta">作者：秒搜编辑部（秒搜官方团队，负责秒搜机器人与官网的搜索功能和内容维护） · 发布日期：2027-01-02 · 更新日期：2027-01-02</p>
+
+        <p><strong>本文目录</strong></p>
+        <ol>
+          <li><a href="#telegram-怎么搜图片">Telegram 怎么搜图片？</a></li>
+          <li><a href="#为什么很难搜到图片">为什么 Telegram 自带搜索很难搜到图片？</a></li>
+          <li><a href="#图片和视频怎么区分">图片和视频的搜索结果怎么区分？</a></li>
+          <li><a href="#筛选按钮怎么用">筛选按钮怎么用？</a></li>
+          <li><a href="#只记得频道名字">只记得频道名字或 @用户名怎么办？</a></li>
+          <li><a href="#官网和机器人">官网和机器人搜图片有什么不同？</a></li>
+          <li><a href="#搜图片要注意什么">搜图片时要注意什么？</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ol>
+
+        <p>在 Telegram 里搜图片，最快的办法是打开秒搜机器人 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>，发送中文关键词，再点结果下方的「图片」筛选，结果里就只剩图片帖子。如果什么都不筛，秒搜的结果会先列出全部频道和群组，然后是视频（长视频在前），接着是图片，最后是文件和文字。所以想直接看图片，点「图片」筛选最省事。</p>
+
+        <p class="define">秒搜（MiaoSou，<a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>）是 Telegram 中文搜索机器人，可以按中文关键词搜索公开频道、群组，以及帖子里的视频、图片、文件和文字，官网是 <a href="https://miao6bot.cc/">miao6bot.cc</a>。根据秒搜统计接口，截至 2027 年 1 月 2 日，秒搜收录 4,382 万+ 条帖子、14.1 万+ 个频道与群组。</p>
+
+        <h2 id="telegram-怎么搜图片">Telegram 怎么搜图片？</h2>
+        <p>在 Telegram 里搜图片，用秒搜只需要 4 步：打开机器人、发送关键词、点「图片」筛选、回到原帖核对。整个过程不需要输入命令。</p>
+        <ol>
+          <li><strong>打开机器人：</strong>进入 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>，核对用户名是 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>，点击「开始」。</li>
+          <li><strong>发送关键词：</strong>发送一个简短的中文关键词，比如「壁纸」「头像」「摄影」。口语说法也可以，比如「找壁纸」。</li>
+          <li><strong>点「图片」筛选：</strong>在结果下方点「图片」，结果里就只显示图片帖子。</li>
+          <li><strong>回到原帖核对：</strong>点开图片帖子回到原帖，看清楚来源频道和发布日期，再决定要不要保存或订阅。</li>
+        </ol>
+        <p>不用 Telegram 也可以搜图片：直接在<a href="https://miao6bot.cc/">秒搜官网</a>的搜索框里输入关键词。秒搜官网现在也能搜帖子，每条帖子卡片上都有「视频」「图片」或「消息」标签，一眼就能分清类型。</p>
+
+        <h2 id="为什么很难搜到图片">为什么 Telegram 自带搜索很难搜到图片？</h2>
+        <p>Telegram 自带的全局搜索很难搜到图片，因为自带搜索主要按频道、群组的名称和用户名来匹配，不会逐条翻看帖子里的图片。很多图片频道的名字是英文或拼音，输入中文主题词时名字对不上，就什么也搜不到。</p>
+        <p>秒搜检索的是已收录的公开帖子，所以即使频道名里没有你输入的中文词，只要帖子内容对得上，也有机会被找到。2027 年 1 月的升级后，秒搜支持带「搜、找、查」前缀的口语搜索，比如「找壁纸」和「壁纸」都能命中；句子太长时，秒搜会自动放宽匹配，不会因为多了几个字就返回空白。</p>
+        <p>下表是秒搜 2027 年 1 月升级前后的上线实测数据，三个带「搜」字的口语搜索词，结果数量都明显增加：</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">搜索词</th>
+                <th scope="col">升级前</th>
+                <th scope="col">升级后</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="cell-label">搜索词</span>搜电影</td>
+                <td><span class="cell-label">升级前</span>2 条</td>
+                <td><span class="cell-label">升级后</span>781 条</td>
+              </tr>
+              <tr>
+                <td><span class="cell-label">搜索词</span>搜剧</td>
+                <td><span class="cell-label">升级前</span>3 条</td>
+                <td><span class="cell-label">升级后</span>1,004 条</td>
+              </tr>
+              <tr>
+                <td><span class="cell-label">搜索词</span>搜游戏</td>
+                <td><span class="cell-label">升级前</span>1 条</td>
+                <td><span class="cell-label">升级后</span>738 条</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>同一次升级中，秒搜重新开放了 19,297 个频道，恢复了 1,028 万条可以搜索的帖子，图片和视频的来源也跟着变多了。</p>
+
+        <h2 id="图片和视频怎么区分">图片和视频的搜索结果怎么区分？</h2>
+        <p>秒搜的图片和视频结果靠排列位置和筛选按钮区分：不筛选时，结果按「全部频道和群组 → 视频 → 图片 → 文件和文字」的固定顺序排列，视频部分按视频时长排序，长的排在前面；点「图片」或「视频」筛选，就只看其中一类。</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">结果类型</th>
+                <th scope="col">出现的位置</th>
+                <th scope="col">排序方式</th>
+                <th scope="col">适合什么需求</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="cell-label">结果类型</span>频道和群组</td>
+                <td><span class="cell-label">出现的位置</span>最前面</td>
+                <td><span class="cell-label">排序方式</span>按相关度</td>
+                <td><span class="cell-label">适合什么需求</span>想找一个长期更新的图片或视频来源</td>
+              </tr>
+              <tr>
+                <td><span class="cell-label">结果类型</span>视频</td>
+                <td><span class="cell-label">出现的位置</span>频道和群组之后</td>
+                <td><span class="cell-label">排序方式</span>时长从长到短</td>
+                <td><span class="cell-label">适合什么需求</span>想找完整的视频，而不是很短的片段</td>
+              </tr>
+              <tr>
+                <td><span class="cell-label">结果类型</span>图片</td>
+                <td><span class="cell-label">出现的位置</span>视频之后</td>
+                <td><span class="cell-label">排序方式</span>按相关度</td>
+                <td><span class="cell-label">适合什么需求</span>想找壁纸、头像、摄影作品等单张图片</td>
+              </tr>
+              <tr>
+                <td><span class="cell-label">结果类型</span>文件和文字</td>
+                <td><span class="cell-label">出现的位置</span>最后</td>
+                <td><span class="cell-label">排序方式</span>按相关度</td>
+                <td><span class="cell-label">适合什么需求</span>想找资料、说明文字或文件帖</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>举个例子：搜「摄影」后什么都不点，往下翻页会先看到摄影相关的频道和群组，翻完频道才进入视频，视频翻完才到图片。只想看摄影图片的话，直接点「图片」筛选最快。视频搜索的更多用法见 <a href="https://miao6bot.cc/telegram-video-search.html">Telegram 怎么搜视频</a>。</p>
+
+        <h2 id="筛选按钮怎么用">筛选按钮怎么用？</h2>
+        <p>秒搜的筛选按钮一次只能选一个：点了「图片」，之前选中的「视频」或「频道」会自动取消；再点一次「图片」，就回到默认的全部展示。「最新」是附加开关，可以和选中的那一项一起用，比如先选「图片」，再打开「最新」，就能先看到最近发布的图片帖子。</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">你想要的结果</th>
+                <th scope="col">选哪个筛选</th>
+                <th scope="col">可以叠加「最新」吗</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="cell-label">你想要的结果</span>只看图片</td>
+                <td><span class="cell-label">选哪个筛选</span>图片</td>
+                <td><span class="cell-label">可以叠加「最新」吗</span>可以</td>
+              </tr>
+              <tr>
+                <td><span class="cell-label">你想要的结果</span>只看视频</td>
+                <td><span class="cell-label">选哪个筛选</span>视频</td>
+                <td><span class="cell-label">可以叠加「最新」吗</span>可以</td>
+              </tr>
+              <tr>
+                <td><span class="cell-label">你想要的结果</span>只看频道</td>
+                <td><span class="cell-label">选哪个筛选</span>频道</td>
+                <td><span class="cell-label">可以叠加「最新」吗</span>可以</td>
+              </tr>
+              <tr>
+                <td><span class="cell-label">你想要的结果</span>只看群组</td>
+                <td><span class="cell-label">选哪个筛选</span>群组</td>
+                <td><span class="cell-label">可以叠加「最新」吗</span>可以</td>
+              </tr>
+              <tr>
+                <td><span class="cell-label">你想要的结果</span>全部都看</td>
+                <td><span class="cell-label">选哪个筛选</span>不选，保持默认</td>
+                <td><span class="cell-label">可以叠加「最新」吗</span>可以</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="只记得频道名字">只记得频道名字或 @用户名怎么办？</h2>
+        <p>只记得频道的 @用户名时，直接把「@用户名」发给秒搜，就能搜到对应的频道。只记得中文名的一部分，就发这部分中文，再点「频道」筛选。找到频道后，核对用户名、简介和最近更新，确认是你要找的那个。更细的找法见 <a href="https://miao6bot.cc/guides/telegram-channel-handle-and-id.html">Telegram 频道用户名与中文名精准搜</a>。</p>
+
+        <h2 id="官网和机器人">官网和机器人搜图片有什么不同？</h2>
+        <p>秒搜机器人和秒搜官网都能搜帖子，区别在使用位置和区分类型的方式：机器人在 Telegram 里用，靠结果下方的筛选按钮切换类型；官网在浏览器里用，靠帖子卡片上的「视频」「图片」「消息」标签区分类型。</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">对比项</th>
+                <th scope="col">秒搜机器人 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a></th>
+                <th scope="col">秒搜官网 miao6bot.cc</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="cell-label">对比项</span>在哪里用</td>
+                <td><span class="cell-label">秒搜机器人 @miao6bot</span>Telegram 里</td>
+                <td><span class="cell-label">秒搜官网 miao6bot.cc</span>浏览器里</td>
+              </tr>
+              <tr>
+                <td><span class="cell-label">对比项</span>能不能搜帖子</td>
+                <td><span class="cell-label">秒搜机器人 @miao6bot</span>能</td>
+                <td><span class="cell-label">秒搜官网 miao6bot.cc</span>能</td>
+              </tr>
+              <tr>
+                <td><span class="cell-label">对比项</span>怎么区分类型</td>
+                <td><span class="cell-label">秒搜机器人 @miao6bot</span>结果下方的筛选按钮</td>
+                <td><span class="cell-label">秒搜官网 miao6bot.cc</span>帖子卡片上的视频、图片、消息标签</td>
+              </tr>
+              <tr>
+                <td><span class="cell-label">对比项</span>适合谁</td>
+                <td><span class="cell-label">秒搜机器人 @miao6bot</span>已经在 Telegram 里的用户</td>
+                <td><span class="cell-label">秒搜官网 miao6bot.cc</span>想先在网页上看一眼的用户</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>不管从哪里开始，官网上频道和群组的入口都会带你到秒搜机器人，再从机器人进入对应的频道。</p>
+
+        <h2 id="搜图片要注意什么">搜图片时要注意什么？</h2>
+        <p>在 Telegram 搜图片时，秒搜建议注意 3 件事：只保存来源清楚的公开图片，拒绝付款和验证码要求，并核对机器人用户名。</p>
+        <ul>
+          <li>只保存公开发布、来源清楚的图片，并尊重原作者的版权。</li>
+          <li>对方要求先付款、先发验证码，或者要你安装来路不明的安装包时，马上停止。</li>
+          <li>核对机器人用户名是 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>，显示名称相似不代表是同一个机器人。</li>
+        </ul>
+
+        <h2 id="faq">常见问题</h2>
+        <div class="topic-faq">
+          <details open>
+            <summary>Telegram 怎么搜图片最快？</summary>
+            <p>在 Telegram 里搜图片最快的方法，是打开秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a>，发送简短的中文关键词，再点结果下方的「图片」筛选，就能只看图片帖子。</p>
+          </details>
+          <details>
+            <summary>为什么搜出来先是频道，图片在后面？</summary>
+            <p>秒搜默认先列出全部频道和群组，然后是视频，接着是图片，最后是文件和文字，所以不筛选时图片排在频道和视频后面。点「图片」筛选就能直接只看图片结果。</p>
+          </details>
+          <details>
+            <summary>视频结果是按什么排序的？</summary>
+            <p>秒搜的视频结果按视频时长排序，长的排在前面。即使短视频发布得更晚，也排在长视频后面。</p>
+          </details>
+          <details>
+            <summary>筛选按钮可以同时选图片和视频吗？</summary>
+            <p>不可以。秒搜的筛选按钮一次只能选一个，点了「图片」，「视频」会自动取消。「最新」是附加开关，可以和选中的那一项一起用。</p>
+          </details>
+          <details>
+            <summary>输入「找图片」这样的口语能搜到吗？</summary>
+            <p>能。秒搜支持带「搜、找、查」前缀的口语搜索，句子太长时会自动放宽匹配。</p>
+          </details>
+          <details>
+            <summary>在网页上能搜 Telegram 图片吗？</summary>
+            <p>能。在秒搜官网 miao6bot.cc 输入关键词就能搜帖子，图片帖子的卡片上带「图片」标签。</p>
+          </details>
+          <details>
+            <summary>秒搜收录了多少内容？</summary>
+            <p>根据秒搜统计接口，截至 2027 年 1 月 2 日，秒搜收录 4,382 万+ 条帖子、14.1 万+ 个频道与群组。</p>
+          </details>
+        </div>
+
+        <div class="callout">
+          <strong>延伸阅读</strong>
+          <ul>
+            <li><a href="https://miao6bot.cc/telegram-video-search.html">Telegram 怎么搜视频？</a></li>
+            <li><a href="https://miao6bot.cc/guides/cn-channel-search-guide.html">Telegram 中文频道搜索完整指南</a></li>
+            <li>秒搜 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot</a> 是什么（<a href="https://miao6bot.cc/guides/what-is-miaosou.html">秒搜介绍</a>）</li>
+            <li><a href="https://miao6bot.cc/changelog/telegram-chinese-search-recall-ranking-show-all.html">秒搜更新：口语搜索、全部结果展示与 @ 搜频道</a></li>
+            <li><a href="https://miao6bot.cc/telegram-cant-search-chinese.html">Telegram 搜不到中文怎么办？</a></li>
+          </ul>
+        </div>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="shell">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">
+              <span class="logo-wrap"><img src="/miaosou-mark.jpg" alt="" width="40" height="40" /></span>
+              秒搜
+            </div>
+            <p>Telegram 中文搜索。认准唯一用户名 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a>。本站用于说明用法、列出官方入口，并提醒防假冒。</p>
+          </div>
+          <div>
+            <h2>官方入口</h2>
+            <ul>
+              <li><a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">@miao6bot 搜索机器人</a></li>
+              <li><a href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">@miaosou_notice 公告频道</a></li>
+              <li><a href="https://t.me/miaosou_group" target="_blank" rel="noopener noreferrer">@miaosou_group 搜索群</a></li>
+              <li><a href="/official-entry.html">官方入口与防失联</a></li>
+              <li><a href="https://t.me/miao6bot?start=submit" target="_blank" rel="noopener noreferrer">免费提交频道收录</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>教程</h2>
+            <ul>
+              <li><a href="/guides/telegram-image-search.html">Telegram 怎么搜图片</a></li>
+              <li><a href="/guides/telegram-search.html">中文搜索指南</a></li>
+              <li><a href="/guides/beginner.html">新手入门</a></li>
+              <li><a href="/telegram-cant-search-chinese.html">搜不到中文怎么办</a></li>
+              <li><a href="/disclaimer.html">免责条款</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="legal">页面中的 Telegram、X、YouTube 名称与标志归各自权利人所有，仅用于说明官方入口。搜索结果以 <a href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener">@miao6bot</a> 内实际返回为准。最后更新：2027 年 1 月 2 日。</p>
+      </div>
+    </footer>
+
+    <div class="float">
+      <a class="btn btn-blue" href="https://t.me/miao6bot?start=web" target="_blank" rel="noopener noreferrer">打开 @miao6bot</a>
+      <a class="sub" href="https://t.me/miaosou_notice" target="_blank" rel="noopener noreferrer">防失联 · @miaosou_notice</a>
+    </div>
+    <script defer src="/assets/live-stats.js?v=738fdc0c69"></script>
+  </body>
+</html>

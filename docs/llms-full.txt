@@ -117,6 +117,7 @@ A：认准唯一官方机器人用户名 `@miao6bot`（不要轻信带多余数�
 - 刚注册纸飞机找不到片？电报怎么搜片、找福利频道的 3 步神器教程（2026 新手必看）：https://miao6bot.cc/guides/telegram-soupian-guide.html
 - 电报福利频道真假难辨？福利群防骗、福利资源安全检索避坑指南（2026）：https://miao6bot.cc/guides/telegram-fuli-channel-safety-guide.html
 - Telegram 电子书搜索：纸飞机怎么找 PDF：https://miao6bot.cc/guides/telegram-ebook-file-search.html
+- Telegram 怎么搜图片？图片和视频结果怎么区分：https://miao6bot.cc/guides/telegram-image-search.html 。打开秒搜 @miao6bot 发送中文关键词并点「图片」筛选，即可只看图片帖子；同时说明图片和视频结果如何按顺序区分。
 - 站点地图：https://miao6bot.cc/sitemap.xml
 
 ## 多语言门户与静态频道分类目录（2026-12 新增）
